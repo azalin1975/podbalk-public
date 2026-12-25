@@ -29,7 +29,7 @@ home:
   time: Geschatte luistertijd
   time_text: Weet of je de treinreis nog haalt. Podbalk begint met de opgave van Apple of een schatting en leert daarna van je eigen verbruik. Op Android gebeurt dat met een rechtstreekse verbinding. Op Windows zie je een vaste schatting, alleen bij AirPods 5 met draadloos oplaaddoosje.
   sound: Geluid bedienen
-  sound_text: Kies ruisonderdrukking, transparantie, adaptief of uit, op Ubuntu en op Android. Op Ubuntu en Windows kan je muziek pauzeren als je een oortje uitdoet. Een geluidsmodus kiezen kan op Windows niet.
+  sound_text: Kies ruisonderdrukking, transparantie, adaptief of uit, op Ubuntu en op Android. Je muziek kan pauzeren als je een oortje uitdoet. Een geluidsmodus kiezen kan op Windows niet.
   look: Een kijkje in de app
   look_text: De schermafbeeldingen gebruiken voorbeeldgegevens.
   choose: Kies een voorbeeld

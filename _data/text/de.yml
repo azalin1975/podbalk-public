@@ -31,7 +31,7 @@ home:
   time: Geschätzte Hörzeit
   time_text: So weißt du, ob der Akku für die Zugfahrt reicht. Podbalk beginnt mit den Angaben von Apple oder einer Schätzung und lernt dann aus deinem eigenen Verbrauch. Unter Android ist dafür eine direkte Verbindung nötig. Unter Windows siehst du eine feste Schätzung, nur bei AirPods 5 mit kabellosem Ladecase.
   sound: Klang steuern
-  sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus, unter Ubuntu und unter Android. Unter Ubuntu und Windows pausiert deine Musik auf Wunsch, wenn du einen AirPod herausnimmst. Einen Klangmodus wählen kannst du unter Windows nicht.
+  sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus, unter Ubuntu und unter Android. Deine Musik pausiert auf Wunsch, wenn du einen AirPod herausnimmst. Einen Klangmodus wählen kannst du unter Windows nicht.
   look: Ein Blick in die App
   look_text: Die Screenshots der Ubuntu-Version sind noch auf Niederländisch. Alle Screenshots zeigen Beispieldaten.
   choose: Beispiel auswählen

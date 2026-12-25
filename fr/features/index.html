@@ -23,7 +23,7 @@ permalink: /fr/features/
       <tr><th scope="row">Choisir le mode sonore</th><td data-label="Ubuntu">Oui</td><td data-label="Windows">Non</td><td data-label="Android">Oui</td></tr>
       <tr><th scope="row">Détection des conversations</th><td data-label="Ubuntu">Oui</td><td data-label="Windows">Non</td><td data-label="Android">Oui</td></tr>
       <tr><th scope="row">Numéros de série et firmware</th><td data-label="Ubuntu">Oui</td><td data-label="Windows">Non</td><td data-label="Android">Oui</td></tr>
-      <tr><th scope="row">Pause au retrait</th><td data-label="Ubuntu">Oui</td><td data-label="Windows">Oui, avec les lecteurs qui réagissent aux touches multimédias</td><td data-label="Android">Non</td></tr>
+      <tr><th scope="row">Pause au retrait</th><td data-label="Ubuntu">Oui</td><td data-label="Windows">Oui, avec les lecteurs qui réagissent aux touches multimédias</td><td data-label="Android">Oui, avec une connexion directe et des lecteurs qui réagissent aux boutons d’un casque</td></tr>
       <tr><th scope="row">Notification de batterie faible</th><td data-label="Ubuntu">À 20 % et à 10 %</td><td data-label="Windows">Non</td><td data-label="Android">Non</td></tr>
     </tbody>
   </table>
@@ -76,11 +76,12 @@ permalink: /fr/features/
   <h2 id="android">Podbalk pour Android</h2>
   <p><strong>Disponible dès maintenant en APK. La version pour Google Play est en cours de test.</strong> Rendez-vous sur la <a href="{{ '/fr/downloads/' | relative_url }}#android">page des téléchargements</a> ou <a href="{{ '/fr/downloads/' | relative_url }}#testers">participez au test</a>.</p>
   <img class="my-3" src="{{ '/assets/img/android-widget-' | append: page.lang | append: '.webp' | relative_url }}" width="396" height="198" loading="lazy" alt="Le widget 4 par 2 avec gauche 85 %, droite 82 % et boîtier 64 %">
-  <p>L’APK s’appelle Podbalk volledig (« volledig » signifie « complet » en néerlandais). L’application testée via Google Play s’appelle Podbalk et a les mêmes fonctions :</p>
+  <p>L’APK s’appelle Podbalk volledig (« volledig » signifie « complet » en néerlandais). Une nouvelle version peut paraître plus tard sur Google Play que sur ce site. L’application testée via Google Play s’appelle Podbalk et a les mêmes fonctions :</p>
   <ul>
     <li><strong>Batterie.</strong> Gauche, droite et boîtier à 1 % près quand l’application est connectée directement à vos AirPods. Sinon, par paliers de 10 %. Vous voyez aussi ce qui est en charge.</li>
     <li><strong>Mode sonore.</strong> Passez de désactivé à réduction du bruit, transparence ou adaptatif. En mode adaptatif, vous choisissez parmi trois niveaux de son ambiant.</li>
     <li><strong>Détection des conversations.</strong> Le son baisse quand vous commencez à parler, puis revient.</li>
+    <li><strong>Pause au retrait.</strong> À partir de la version 0.7.0, votre musique ou votre vidéo se met en pause quand vous retirez un AirPod. La lecture reprend si vous le remettez dans les dix minutes, même si les AirPods ont été rangés dans le boîtier. Cette fonction est activée par défaut et vous la désactivez avec une option. Elle marche avec une connexion directe et avec les lecteurs qui réagissent aux boutons d’un casque, et seulement si le son va vers vos AirPods. Les jeux ne se mettent pas en pause.</li>
     <li><strong>Clé pour Windows.</strong> À partir de la version 0.6.0, avec une connexion directe, vous pouvez enregistrer un fichier de clé grâce auquel <a href="{{ '/fr/downloads/' | relative_url }}#sleutel">Podbalk sur Windows</a> affiche la batterie à 1 % près.</li>
     <li><strong>Notification avec boutons.</strong> Tant que vos AirPods sont connectés, une notification affiche la batterie et des boutons pour la réduction du bruit, la transparence et le mode adaptatif.</li>
     <li><strong>Temps d’écoute.</strong> Avec les AirPods 5 à boîtier de charge sans fil, Podbalk part des chiffres d’Apple. Avec une connexion directe, l’application les adapte à la consommation mesurée, séparément pour chaque mode sonore. Sans cette connexion, vous voyez une fourchette.</li>
@@ -91,7 +92,7 @@ permalink: /fr/features/
     <li><strong>Les couleurs de votre téléphone.</strong> L’application et les widgets suivent vos couleurs et le mode clair ou sombre.</li>
     <li><strong>Cinq langues.</strong> L’application est disponible en néerlandais, anglais, allemand, français et espagnol et suit la langue de votre téléphone.</li>
   </ul>
-  <p>La connexion directe utilise une fonction cachée d’Android et ne marche donc pas sur tous les appareils. Sans elle, la batterie s’affiche par paliers de 10 % et les modes sonores, la détection des conversations, la notification, les numéros de série et le firmware ne sont pas disponibles. Lisez d’abord <a href="{{ '/fr/downloads/' | relative_url }}#vooraf">ce qu’il faut savoir avant l’installation</a>.</p>
+  <p>La connexion directe utilise une fonction cachée d’Android et ne marche donc pas sur tous les appareils. Sans elle, la batterie s’affiche par paliers de 10 % et les modes sonores, la détection des conversations, la pause au retrait, la notification, les numéros de série et le firmware ne sont pas disponibles. Lisez d’abord <a href="{{ '/fr/downloads/' | relative_url }}#vooraf">ce qu’il faut savoir avant l’installation</a>.</p>
 
   <h2 id="limitations">Limites</h2>
   <ul>

@@ -23,7 +23,7 @@ permalink: /de/features/
       <tr><th scope="row">Klangmodus wählen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nein</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Gesprächserkennung</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nein</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Seriennummern und Firmware</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nein</td><td data-label="Android">Ja</td></tr>
-      <tr><th scope="row">Pause beim Herausnehmen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Ja, mit Playern, die auf die Medientasten reagieren</td><td data-label="Android">Nein</td></tr>
+      <tr><th scope="row">Pause beim Herausnehmen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Ja, mit Playern, die auf die Medientasten reagieren</td><td data-label="Android">Ja, mit direkter Verbindung und Playern, die auf Kopfhörertasten reagieren</td></tr>
       <tr><th scope="row">Hinweis bei niedrigem Akkustand</th><td data-label="Ubuntu">Bei 20 % und 10 %</td><td data-label="Windows">Nein</td><td data-label="Android">Nein</td></tr>
     </tbody>
   </table>
@@ -76,11 +76,12 @@ permalink: /de/features/
   <h2 id="android">Podbalk für Android</h2>
   <p><strong>Jetzt als APK verfügbar. Die Version für Google Play wird getestet.</strong> Zur <a href="{{ '/de/downloads/' | relative_url }}#android">Downloadseite</a> oder <a href="{{ '/de/downloads/' | relative_url }}#testers">jetzt mittesten</a>.</p>
   <img class="my-3" src="{{ '/assets/img/android-widget-' | append: page.lang | append: '.webp' | relative_url }}" width="396" height="198" loading="lazy" alt="Das Widget im Format 4 mal 2 mit links 85 %, rechts 82 % und Case 64 %">
-  <p>Die APK heißt Podbalk volledig („volledig“ ist Niederländisch für „vollständig“). Die App, die über Google Play getestet wird, heißt Podbalk und hat dieselben Funktionen:</p>
+  <p>Die APK heißt Podbalk volledig („volledig“ ist Niederländisch für „vollständig“). Eine neue Version kann bei Google Play später erscheinen als auf dieser Website. Die App, die über Google Play getestet wird, heißt Podbalk und hat dieselben Funktionen:</p>
   <ul>
     <li><strong>Akku.</strong> Links, rechts und Case auf 1 % genau, wenn die App direkt mit deinen AirPods verbunden ist. Sonst in Schritten von 10 %. Du siehst auch, was gerade lädt.</li>
     <li><strong>Klangmodus.</strong> Wechsle zwischen Aus, Geräuschunterdrückung, Transparenz und Adaptiv. Bei Adaptiv wählst du aus drei Stufen für Umgebungsgeräusche.</li>
     <li><strong>Gesprächserkennung.</strong> Der Ton wird leiser, wenn du zu sprechen beginnst, und kommt danach zurück.</li>
+    <li><strong>Pause beim Herausnehmen.</strong> Ab Version 0.7.0 pausiert deine Musik oder dein Video, wenn du einen AirPod herausnimmst. Die Wiedergabe läuft weiter, wenn du ihn innerhalb von zehn Minuten wieder einsetzt, auch wenn die AirPods im Ladecase waren. Das ist standardmäßig eingeschaltet und du schaltest es mit einem Schalter aus. Es funktioniert mit einer direkten Verbindung und mit Playern, die auf Kopfhörertasten reagieren, und nur, wenn der Ton an deine AirPods geht. Spiele pausieren nicht.</li>
     <li><strong>Schlüssel für Windows.</strong> Ab Version 0.6.0 kannst du bei direkter Verbindung eine Schlüsseldatei speichern, mit der <a href="{{ '/de/downloads/' | relative_url }}#sleutel">Podbalk unter Windows</a> den Akkustand auf 1 % genau zeigt.</li>
     <li><strong>Benachrichtigung mit Tasten.</strong> Solange deine AirPods verbunden sind, zeigt eine Benachrichtigung den Akkustand und Tasten für Geräuschunterdrückung, Transparenz und Adaptiv.</li>
     <li><strong>Hörzeit.</strong> Bei AirPods 5 mit kabellosem Ladecase beginnt Podbalk mit den Angaben von Apple. Bei direkter Verbindung passt die App sie an den gemessenen Verbrauch an, für jeden Klangmodus einzeln. Ohne diese Verbindung siehst du eine Spanne.</li>
@@ -91,7 +92,7 @@ permalink: /de/features/
     <li><strong>Farben deines Telefons.</strong> App und Widgets richten sich nach deinen Farben und dem hellen oder dunklen Modus.</li>
     <li><strong>Fünf Sprachen.</strong> Die App gibt es auf Niederländisch, Englisch, Deutsch, Französisch und Spanisch. Sie richtet sich nach der Sprache deines Telefons.</li>
   </ul>
-  <p>Die direkte Verbindung nutzt eine versteckte Android-Funktion und klappt deshalb nicht auf jedem Gerät. Ohne sie siehst du den Akkustand in Schritten von 10 %. Klangmodi, Gesprächserkennung, Benachrichtigung, Seriennummern und Firmware gibt es dann nicht. Lies zuerst, <a href="{{ '/de/downloads/' | relative_url }}#vooraf">was du vorab wissen solltest</a>.</p>
+  <p>Die direkte Verbindung nutzt eine versteckte Android-Funktion und klappt deshalb nicht auf jedem Gerät. Ohne sie siehst du den Akkustand in Schritten von 10 %. Klangmodi, Gesprächserkennung, Pause beim Herausnehmen, Benachrichtigung, Seriennummern und Firmware gibt es dann nicht. Lies zuerst, <a href="{{ '/de/downloads/' | relative_url }}#vooraf">was du vorab wissen solltest</a>.</p>
 
   <h2 id="limitations">Einschränkungen</h2>
   <ul>

@@ -31,7 +31,7 @@ home:
   time: Estimated listening time
   time_text: Know whether your AirPods will last the train ride. Podbalk starts with Apple’s figures or an estimate and then learns from your own use. On Android, this needs a direct connection. On Windows you see a fixed estimate, only with AirPods 5 with a wireless charging case.
   sound: Sound controls
-  sound_text: Choose noise cancellation, transparency, adaptive or off, on Ubuntu and on Android. On Ubuntu and Windows, your music can pause when you take an AirPod out. You cannot choose a sound mode on Windows.
+  sound_text: Choose noise cancellation, transparency, adaptive or off, on Ubuntu and on Android. Your music can pause when you take an AirPod out. You cannot choose a sound mode on Windows.
   look: A look inside the app
   look_text: The screenshots of the Ubuntu version are still in Dutch. All screenshots show sample data.
   choose: Choose an example

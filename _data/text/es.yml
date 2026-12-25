@@ -31,7 +31,7 @@ home:
   time: Tiempo de escucha estimado
   time_text: Comprueba si te durarán todo el viaje en tren. Podbalk parte de las cifras de Apple o de una estimación y después aprende de tu propio consumo. En Android hace falta para ello una conexión directa. En Windows ves una estimación fija, solo con los AirPods 5 con estuche de carga inalámbrica.
   sound: Control del sonido
-  sound_text: Elige cancelación de ruido, transparencia, adaptativo o desactivado, en Ubuntu y en Android. En Ubuntu y Windows, la música puede pausarse cuando te quitas un AirPod. En Windows no se puede elegir el modo de sonido.
+  sound_text: Elige cancelación de ruido, transparencia, adaptativo o desactivado, en Ubuntu y en Android. La música puede pausarse cuando te quitas un AirPod. En Windows no se puede elegir el modo de sonido.
   look: Un vistazo a la aplicación
   look_text: Las capturas de pantalla de la versión para Ubuntu siguen en neerlandés. Todas las capturas muestran datos de ejemplo.
   choose: Elige un ejemplo
