@@ -8,7 +8,10 @@
   gewijzigd.py --begin          zet alle tijden opnieuw, uit de git-geschiedenis
 
 Inhoud is wat de bezoeker in <main> ziet: tekst, links en afbeeldingen, plus titel en omschrijving. Teksten en
-downloadgegevens uit _data tellen dus mee. Menu, footer, opmaak en de regel met de tijd zelf tellen niet mee.
+downloadgegevens uit _data tellen dus mee. Menu, footer, opmaak en de tijd zelf tellen niet mee.
+
+De tijd staat onder de titel en de inleiding, vóór de inhoud. Op de homepage en de 404-pagina staat hij in de footer.
+--controleer en --geschiedenis bewaken ook die plek.
 Nodig: python3 met jinja2 en yaml.
 """
 import datetime as dt, hashlib, io, pathlib, re, subprocess, sys, tarfile, tempfile, zoneinfo
@@ -18,6 +21,7 @@ import jinja2, yaml
 ZONE = zoneinfo.ZoneInfo('Europe/Amsterdam')
 BESTAND = '_data/gewijzigd.yml'
 KOP = '# Gemaakt door _gereedschap/gewijzigd.py. Niet met de hand wijzigen.\n'
+IN_FOOTER = {'home', 'notfound'}   # ook in _layouts/default.html
 SPELING = dt.timedelta(minutes=10)   # tussen het bijwerken en de commit
 MAANDEN = dict(
     nl='januari februari maart april mei juni juli augustus september oktober november december',
@@ -41,18 +45,25 @@ def tekst(t, taal):
 
 
 class Inhoud(HTMLParser):
-    """Verzamelt tekst, links en afbeeldingen, zonder elementen met class="gewijzigd"."""
+    """Verzamelt tekst, links en afbeeldingen. Van class="gewijzigd" telt alleen de plek mee, niet de tijd."""
     LEEG = {'img', 'br', 'hr', 'input', 'path', 'circle', 'rect', 'source', 'meta', 'link', 'wbr'}
 
     def __init__(self, bron):
         super().__init__()
         self.bron, self.uit, self.diep = bron, [], 0
+        self.volgorde = []   # titel, inleiding, tijd en de rest, in de volgorde van de pagina
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if self.diep or 'gewijzigd' in (a.get('class') or '').split():
+        soort = (a.get('class') or '').split()
+        if self.diep or 'gewijzigd' in soort:
+            if not self.diep:
+                self.uit.append('[laatst gewijzigd]')
+                self.volgorde.append('tijd')
             self.diep += tag not in self.LEEG
             return
+        if tag == 'h1' or 'lead' in soort: self.volgorde.append('kop')
+        elif tag in ('p', 'h2', 'h3', 'nav', 'table', 'ul', 'ol', 'section', 'img'): self.volgorde.append('inhoud')
         if a.get('href'): self.uit.append(a['href'])
         if a.get('alt'): self.uit.append(a['alt'])
         if tag == 'img' and a.get('src', '').startswith('/'):
@@ -77,8 +88,16 @@ def naar_jinja(t):
     return re.sub(r"\{\{ ('[^']*'(?: ~ [\w.']+(?:-?[\w.]*')?)+) \|", r'{{ (\1) |', t)
 
 
-def paginas(bron):
-    """Geeft per adres (taal, vingerafdruk van de inhoud)."""
+def plek_goed(sleutel, volgorde):
+    """Staat de tijd precies één keer in de inhoud, na de titel en de inleiding en vóór de rest? In de footer: nul keer."""
+    if sleutel in IN_FOOTER: return 'tijd' not in volgorde
+    if volgorde.count('tijd') != 1: return False
+    i = volgorde.index('tijd')
+    return i > 0 and set(volgorde[:i]) == {'kop'} and 'kop' not in volgorde[i:]
+
+
+def paginas(bron, verkeerd=None):
+    """Geeft per adres (taal, vingerafdruk van de inhoud). In verkeerd komen de adressen met de tijd op de verkeerde plek."""
     site = yaml.safe_load((bron / '_config.yml').read_text())
     data = {f.stem: yaml.safe_load(f.read_text()) for f in (bron / '_data').glob('*.yml')}
     if (bron / '_data/text').is_dir():
@@ -102,6 +121,7 @@ def paginas(bron):
         p = Inhoud(bron)
         p.feed(env.from_string(naar_jinja(body)).render(site=site, page=page, jekyll={'environment': 'production'}))
         p.close()
+        if verkeerd is not None and not plek_goed(str(page.get('key')), p.volgorde): verkeerd.append(adres)
         ruw = ' '.join(' '.join([page.get('title', ''), page.get('description', ''), *p.uit]).split())
         uit[adres] = (page.get('lang', 'nl'), hashlib.sha256(ruw.encode()).hexdigest()[:16])
     return uit
@@ -135,13 +155,22 @@ def werk_bij(bron, vorige=None):
 
 
 def controleer(bron):
-    oud, p, fout = lees(bron), paginas(bron), []
+    verkeerd = []
+    oud, p = lees(bron), paginas(bron, verkeerd)
+    fout = [f'{a}: de tijd staat op de verkeerde plek' for a in verkeerd]
     for adres, (taal, vorm) in p.items():
         g = oud.get(adres)
         if not g: fout.append(f'{adres}: geen tijd')
         elif g['inhoud'] != vorm: fout.append(f'{adres}: inhoud gewijzigd, maar de tijd niet')
         elif g != regel(dt.datetime.fromisoformat(g['tijd']), taal, vorm): fout.append(f'{adres}: tijd en tekst verschillen')
     return fout + [f'{a}: bestaat niet meer' for a in oud.keys() - p.keys()]
+
+
+def in_commit(bron, commit, functie):
+    with tempfile.TemporaryDirectory() as d:
+        r = subprocess.run(['git', '-C', bron, 'archive', commit], check=True, capture_output=True)
+        tarfile.open(fileobj=io.BytesIO(r.stdout)).extractall(d, filter='data')
+        return functie(pathlib.Path(d))
 
 
 def geschiedenis(bron):
@@ -151,9 +180,7 @@ def geschiedenis(bron):
     for r in git('log', '--first-parent', '--reverse', '--format=%H %cI %aI').decode().split('\n'):
         if not r: continue
         commit, *tijden = r.split()
-        with tempfile.TemporaryDirectory() as d:
-            tarfile.open(fileobj=io.BytesIO(git('archive', commit))).extractall(d, filter='data')
-            nu = paginas(pathlib.Path(d))
+        nu = in_commit(bron, commit, paginas)
         uit = {a: (*v, *uit[a][2:]) if a in uit and uit[a][1] == v[1]
                else (*v, *map(dt.datetime.fromisoformat, tijden), commit[:7]) for a, v in nu.items()}
     return uit
@@ -168,9 +195,10 @@ def main():
         schrijf(bron, {a: regel(t, taal, vorm) for a, (taal, vorm, t, *_) in geschiedenis(bron).items()})
         werk_bij(bron)
     elif args == ['--commit']:
-        # Een tijd die al voor de commit was gezet, telt niet: vergelijk met de vorige commit.
-        r = subprocess.run(['git', 'show', 'HEAD:' + BESTAND], capture_output=True, text=True)
-        werk_bij(bron, yaml.safe_load(r.stdout) if r.returncode == 0 else None)
+        # Een tijd die al voor de commit was gezet, telt niet: vergelijk met de vorige commit. De vingerafdrukken daarvan
+        # maken we opnieuw, zodat een andere rekenwijze hier geen tijden wijzigt.
+        tijden, vormen = in_commit('.', 'HEAD', lambda d: (lees(d), paginas(d)))
+        werk_bij(bron, {a: g | {'inhoud': vormen[a][1]} for a, g in tijden.items() if a in vormen})
     elif args == ['--geschiedenis']:
         nu, fout = lees(bron), controleer(bron)
         for a, (_, _, t, geschreven, commit) in sorted(geschiedenis(bron).items()):

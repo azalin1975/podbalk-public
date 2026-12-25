@@ -38,13 +38,15 @@ Die heeft geen versienummer en geen ingangsdatum: de tijd bij "Laatst gewijzigd"
 
 ## Laatst gewijzigd
 
-Elke pagina toont wanneer haar inhoud voor het laatst is gewijzigd, in Nederlandse tijd. Op de privacypagina's en bij Wijzigingen
-staat dat bovenaan, op de andere pagina's in de footer. Het is de tijd per pagina, niet de bouwtijd van de site.
+Elke pagina toont wanneer haar inhoud voor het laatst is gewijzigd, in Nederlandse tijd. Dat staat bovenaan,
+onder de titel en de inleiding en vóór de inhoud. Alleen op de homepage en de 404-pagina staat het in de footer. Het is de tijd per pagina, niet de bouwtijd van de site.
 
 - Inhoud is wat de bezoeker ziet: tekst, links, afbeeldingen, titel en omschrijving. Teksten en downloadgegevens uit `_data`
-  tellen dus mee. Menu, footer, opmaak en deze regel zelf tellen niet mee.
+  tellen dus mee. Menu, footer, opmaak en de tijd zelf tellen niet mee. De plek van de tijd telt wel mee.
 - Zet na het klonen één keer de git-hooks aan: `git config core.hooksPath _gereedschap/hooks`. Daarna werkt elke commit
   de tijden zelf bij. Een push gaat niet door als er een tijd niet klopt.
+- Zet op een nieuwe pagina `{% include gewijzigd.html %}` onder de titel en de inleiding. De controle faalt als de tijd
+  ontbreekt of ergens anders staat.
 - GitHub controleert elke push ook, voor wie de hooks niet gebruikt of in de browser wijzigt.
 - Zonder hooks: voer `python3 _gereedschap/gewijzigd.py` uit voor je commit. Wijzig `_data/gewijzigd.yml` niet met de hand.
 - `python3 _gereedschap/gewijzigd.py --geschiedenis` vergelijkt alle tijden met de git-geschiedenis.
