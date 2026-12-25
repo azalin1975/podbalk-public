@@ -33,14 +33,14 @@ home:
   sound: Réglage du son
   sound_text: Choisissez réduction du bruit, transparence, adaptatif ou désactivé, sur Ubuntu et sur Android. Sur Ubuntu, la musique peut aussi se mettre en pause quand vous retirez un AirPod.
   look: Aperçu de l’application
-  look_text: La version pour Ubuntu n’existe pour l’instant qu’en néerlandais, ses captures d’écran sont donc en néerlandais. La prochaine version sera disponible en cinq langues. Les captures montrent des données d’exemple.
+  look_text: Les captures d’écran de la version pour Ubuntu sont encore en néerlandais. Toutes les captures montrent des données d’exemple.
   choose: Choisir un exemple
   tab1: Ubuntu, fenêtre
   tab2: Android, application
   tab3: Android, widgets
   alt1: La fenêtre de Podbalk sur Ubuntu avec les niveaux de batterie, quatre modes sonores et des réglages
   ex1: La fenêtre sur Ubuntu
-  ex1_a: 'Tout est réuni au même endroit : la batterie à 1 % près, le mode sonore, la détection des conversations et la pause au retrait. Sous <strong lang="nl">Alle informatie</strong> (Toutes les informations), vous trouvez entre autres le modèle et le firmware.'
+  ex1_a: 'Tout est réuni au même endroit : la batterie à 1 % près, le mode sonore, la détection des conversations et la pause au retrait. Sous <strong>Toutes les informations</strong>, vous trouvez entre autres le modèle et le firmware.'
   ex1_b: Le widget de la barre supérieure propose les mêmes commandes. Il apparaît dès que vos AirPods sont connectés.
   alt2: L’application Android avec les niveaux de batterie, le temps d’écoute, les modes sonores et la détection des conversations
   ex2: L’application sur Android
@@ -54,7 +54,7 @@ home:
   available: Disponibilité
   android_status: Disponible en APK. Bientôt aussi sur Google Play.
   android_needs: Pour Android 12 ou version ultérieure, sur un appareil doté du Bluetooth Low Energy.
-  ubuntu_status: La version 1.1.0 est disponible.
+  ubuntu_status: La version 1.2.0 est disponible.
   ubuntu_needs: Podbalk est conçu pour Ubuntu 25.04 ou version ultérieure, avec GNOME 48, 49 ou 50.
   ubuntu_link: Aller au téléchargement
   faq: Bon à savoir

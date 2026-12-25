@@ -33,14 +33,14 @@ home:
   sound: Klang steuern
   sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus, unter Ubuntu und unter Android. Unter Ubuntu pausiert deine Musik auf Wunsch auch, wenn du einen AirPod herausnimmst.
   look: Ein Blick in die App
-  look_text: Die Ubuntu-Version gibt es derzeit nur auf Niederländisch, deshalb sind auch ihre Screenshots niederländisch. Die nächste Version kommt in fünf Sprachen. Die Screenshots zeigen Beispieldaten.
+  look_text: Die Screenshots der Ubuntu-Version sind noch auf Niederländisch. Alle Screenshots zeigen Beispieldaten.
   choose: Beispiel auswählen
   tab1: Ubuntu, App-Fenster
   tab2: Android, App
   tab3: Android, Widgets
   alt1: Das Podbalk-Fenster unter Ubuntu mit Akkuständen, vier Klangmodi und Einstellungen
   ex1: Das Fenster unter Ubuntu
-  ex1_a: 'Hier findest du alles an einem Ort: den Akkustand auf 1 % genau, den Klangmodus, die Gesprächserkennung und das Pausieren beim Herausnehmen. Unter <strong lang="nl">Alle informatie</strong> (Alle Informationen) stehen zum Beispiel Modell und Firmware.'
+  ex1_a: 'Hier findest du alles an einem Ort: den Akkustand auf 1 % genau, den Klangmodus, die Gesprächserkennung und das Pausieren beim Herausnehmen. Unter <strong>Alle Informationen</strong> stehen zum Beispiel Modell und Firmware.'
   ex1_b: Das Widget in der oberen Leiste bietet dieselbe Bedienung. Es erscheint, sobald deine AirPods verbunden sind.
   alt2: Die Android-App mit Akkuständen, Hörzeit, Klangmodi und Gesprächserkennung
   ex2: Die App unter Android
@@ -54,7 +54,7 @@ home:
   available: Verfügbarkeit
   android_status: Als APK verfügbar. Demnächst auch bei Google Play.
   android_needs: Für Android 12 oder neuer, auf einem Gerät mit Bluetooth Low Energy.
-  ubuntu_status: Version 1.1.0 ist verfügbar.
+  ubuntu_status: Version 1.2.0 ist verfügbar.
   ubuntu_needs: Podbalk ist für Ubuntu 25.04 oder neuer mit GNOME 48, 49 oder 50 gemacht.
   ubuntu_link: Zum Download
   faq: Gut zu wissen

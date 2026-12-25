@@ -11,25 +11,26 @@ permalink: /de/downloads/
   <p class="lead">Hier findest du Podbalk für Ubuntu und Podbalk volledig für Android. Die Version für Google Play folgt demnächst.</p>
 
   <h2 id="ubuntu">Podbalk für Ubuntu</h2>
-  <p class="notice">Diesen Download gibt es nur auf Niederländisch. Die nächste Version kommt in fünf Sprachen.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">.deb-Paket herunterladen</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">Datei</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Größe</th><td>18,9 kB (18.850 Bytes)</td></tr>
+      <tr><th scope="row">Größe</th><td>23,4 kB (23.350 Bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
+      <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Ubuntu 25.04 oder neuer, mit GNOME 48, 49 oder 50. Neuere Versionen von GNOME unterstützt das Widget noch nicht.</td></tr>
-      <tr><th scope="row">Getestet auf</th><td>Ubuntu 26.04 mit GNOME 50, mit AirPods 5 mit kabellosem Ladecase</td></tr>
+      <tr><th scope="row">Getestet auf</th><td>Ubuntu 26.04 mit GNOME 50, mit AirPods 5 mit kabellosem Ladecase. Das Paket der Version 1.2.0 wurde noch nicht gesondert getestet.</td></tr>
     </tbody>
   </table>
+  <p>Widget, Fenster und Benachrichtigungen richten sich nach der Sprache von Ubuntu. Unterstützt Podbalk diese Sprache nicht, erscheinen sie auf Englisch.</p>
 
   <h3>Installieren</h3>
   <ol>
     <li>Kopple deine AirPods in den Bluetooth-Einstellungen von Ubuntu, falls du das noch nicht getan hast.</li>
     <li>Öffne ein Terminal im Ordner mit der heruntergeladenen Datei und führe diesen Befehl aus:<pre><code>sudo apt install ./{{ site.data.deb.file }}</code></pre></li>
     <li>Melde dich ab und wieder an.</li>
-    <li>Öffne <strong>Podbalk</strong> und klicke oben auf <strong lang="nl">Aanzetten</strong> (Einschalten), um das Widget in der oberen Leiste anzuzeigen. Erscheint es dann noch nicht, melde dich noch einmal ab und wieder an.</li>
+    <li>Öffne <strong>Podbalk</strong> und klicke oben auf <strong>Einschalten</strong>, um das Widget in der oberen Leiste anzuzeigen. Erscheint es dann noch nicht, melde dich noch einmal ab und wieder an.</li>
   </ol>
 
   <h3>Datei prüfen</h3>
@@ -37,7 +38,8 @@ permalink: /de/downloads/
   <pre><code>sha256sum {{ site.data.deb.file }}</code></pre>
 
   <h3>Aktualisieren und entfernen</h3>
-  <p>Podbalk aktualisiert sich nicht selbst. Neue Versionen erscheinen auf dieser Seite. Zum Entfernen führst du diesen Befehl aus:</p>
+  <p>Podbalk aktualisiert sich nicht selbst. Neue Versionen erscheinen auf dieser Seite. Installiere sie auf dieselbe Weise über die alte Version und melde dich danach ab und wieder an.</p>
+  <p>Zum Entfernen führst du diesen Befehl aus:</p>
   <pre><code>sudo apt remove podbalk</code></pre>
   <p>Deine Einstellungen und der letzte Stand des Case bleiben dabei erhalten. In der <a href="{{ '/de/privacy/' | relative_url }}#ubuntu">Datenschutzerklärung</a> steht, wie du auch sie löschst.</p>
 

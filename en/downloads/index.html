@@ -11,25 +11,26 @@ permalink: /en/downloads/
   <p class="lead">This is where you find Podbalk for Ubuntu and Podbalk volledig for Android. The Google Play version will follow soon.</p>
 
   <h2 id="ubuntu">Podbalk for Ubuntu</h2>
-  <p class="notice">This download is only available in Dutch. The next version will come in five languages.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download the .deb package</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>18.9 kB (18,850 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>23.4 kB (23,350 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
+      <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Ubuntu 25.04 or later, with GNOME 48, 49 or 50. The widget does not support newer versions of GNOME yet.</td></tr>
-      <tr><th scope="row">Tested on</th><td>Ubuntu 26.04 with GNOME 50, using AirPods 5 with a wireless charging case</td></tr>
+      <tr><th scope="row">Tested on</th><td>Ubuntu 26.04 with GNOME 50, using AirPods 5 with a wireless charging case. The version 1.2.0 package has not been tested separately yet.</td></tr>
     </tbody>
   </table>
+  <p>The widget, window and notifications follow the language of Ubuntu. If Podbalk does not support that language, they are in English.</p>
 
   <h3>Install</h3>
   <ol>
     <li>Pair your AirPods in Ubuntu’s Bluetooth settings if you have not done so yet.</li>
     <li>Open a terminal in the folder with the downloaded file and run:<pre><code>sudo apt install ./{{ site.data.deb.file }}</code></pre></li>
     <li>Log out and log back in.</li>
-    <li>Open <strong>Podbalk</strong> and click <strong lang="nl">Aanzetten</strong> (Turn on) at the top to show the widget in the top bar. If the widget still does not appear, log out and back in once more.</li>
+    <li>Open <strong>Podbalk</strong> and click <strong>Turn on</strong> at the top to show the widget in the top bar. If the widget still does not appear, log out and back in once more.</li>
   </ol>
 
   <h3>Check the file</h3>
@@ -37,7 +38,8 @@ permalink: /en/downloads/
   <pre><code>sha256sum {{ site.data.deb.file }}</code></pre>
 
   <h3>Update and remove</h3>
-  <p>Podbalk does not update itself. New versions will appear on this page. To remove it, run:</p>
+  <p>Podbalk does not update itself. New versions will appear on this page. Install them over the old version in the same way, then log out and log back in.</p>
+  <p>To remove Podbalk, run:</p>
   <pre><code>sudo apt remove podbalk</code></pre>
   <p>Your settings and the last case level are kept. The <a href="{{ '/en/privacy/' | relative_url }}#ubuntu">privacy policy</a> explains how to delete those too.</p>
 

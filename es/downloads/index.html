@@ -11,25 +11,26 @@ permalink: /es/downloads/
   <p class="lead">Aquí encuentras Podbalk para Ubuntu y Podbalk volledig para Android. La versión para Google Play llegará próximamente.</p>
 
   <h2 id="ubuntu">Podbalk para Ubuntu</h2>
-  <p class="notice">Esta descarga solo está disponible en neerlandés. La próxima versión llegará en cinco idiomas.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Descargar el paquete .deb</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Versión</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">Archivo</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Tamaño</th><td>18,9 kB (18 850 bytes)</td></tr>
+      <tr><th scope="row">Tamaño</th><td>23,4 kB (23 350 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
+      <tr><th scope="row">Idiomas</th><td>Neerlandés, inglés, alemán, francés y español</td></tr>
       <tr><th scope="row">Requisitos</th><td>Ubuntu 25.04 o posterior, con GNOME 48, 49 o 50. El widget todavía no es compatible con versiones más recientes de GNOME.</td></tr>
-      <tr><th scope="row">Probado en</th><td>Ubuntu 26.04 con GNOME 50 y unos AirPods 5 con estuche de carga inalámbrica</td></tr>
+      <tr><th scope="row">Probado en</th><td>Ubuntu 26.04 con GNOME 50 y unos AirPods 5 con estuche de carga inalámbrica. El paquete de la versión 1.2.0 todavía no se ha probado por separado.</td></tr>
     </tbody>
   </table>
+  <p>El widget, la ventana y las notificaciones siguen el idioma de Ubuntu. Si Podbalk no admite ese idioma, aparecen en inglés.</p>
 
   <h3>Instalar</h3>
   <ol>
     <li>Vincula tus AirPods en los ajustes de Bluetooth de Ubuntu, si aún no lo has hecho.</li>
     <li>Abre un terminal en la carpeta del archivo descargado y ejecuta:<pre><code>sudo apt install ./{{ site.data.deb.file }}</code></pre></li>
     <li>Cierra la sesión y vuelve a iniciarla.</li>
-    <li>Abre <strong>Podbalk</strong> y haz clic arriba en <strong lang="nl">Aanzetten</strong> (Activar) para mostrar el widget en la barra superior. Si aún no aparece, cierra la sesión y vuelve a iniciarla una vez más.</li>
+    <li>Abre <strong>Podbalk</strong> y haz clic arriba en <strong>Activar</strong> para mostrar el widget en la barra superior. Si aún no aparece, cierra la sesión y vuelve a iniciarla una vez más.</li>
   </ol>
 
   <h3>Comprobar el archivo</h3>
@@ -37,7 +38,8 @@ permalink: /es/downloads/
   <pre><code>sha256sum {{ site.data.deb.file }}</code></pre>
 
   <h3>Actualizar y desinstalar</h3>
-  <p>Podbalk no se actualiza solo. Las nuevas versiones aparecerán en esta página. Para desinstalarlo, ejecuta:</p>
+  <p>Podbalk no se actualiza solo. Las nuevas versiones aparecerán en esta página. Instálalas del mismo modo sobre la anterior y después cierra la sesión y vuelve a iniciarla.</p>
+  <p>Para desinstalar Podbalk, ejecuta:</p>
   <pre><code>sudo apt remove podbalk</code></pre>
   <p>Tus ajustes y el último nivel del estuche se conservan. En la <a href="{{ '/es/privacy/' | relative_url }}#ubuntu">política de privacidad</a> se explica cómo borrarlos también.</p>
 
