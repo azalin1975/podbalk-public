@@ -24,7 +24,7 @@ home:
   fact2: No ads
   fact3: Your data stays on your device
   alt_bar: 'Podbalk in the Ubuntu top bar: left 85%, right 82%, case 64% and about 4 hours and 5 minutes of listening left'
-  alt_phone: 'Podbalk on Android: left 80% and charging, right 20%, case 50%'
+  alt_phone: 'Podbalk on Android: left 85%, right 82%, case 64%, with the sound mode set to adaptive'
   topics: What Podbalk does
   battery: Battery level for each part
   battery_text: See the left and right AirPod and the case separately. Green means a part is charging, red means it has 20% or less left.
@@ -33,7 +33,7 @@ home:
   sound: Sound controls
   sound_text: Choose noise cancellation, transparency, adaptive or off, on Ubuntu and on Android. On Ubuntu, your music can also pause when you take an AirPod out.
   look: A look inside the app
-  look_text: The current downloads are only available in Dutch, so the screenshots are in Dutch. The next versions will come in five languages. The screenshots show sample data.
+  look_text: The Ubuntu version is currently only available in Dutch, so its screenshots are in Dutch. The next version will come in five languages. The screenshots show sample data.
   choose: Choose an example
   tab1: Ubuntu, app window
   tab2: Android, app
@@ -42,9 +42,9 @@ home:
   ex1: The window on Ubuntu
   ex1_a: 'Everything is in one place: battery levels to the nearest 1%, the sound mode, conversation detection and pausing when you take an AirPod out. Under <strong lang="nl">Alle informatie</strong> (All information) you find details such as the model and firmware.'
   ex1_b: The widget in the top bar has the same controls. It appears as soon as your AirPods are connected.
-  alt2: The Android app with battery levels, listening time, model and signal strength
+  alt2: The Android app with battery levels, listening time, sound modes and conversation detection
   ex2: The app on Android
-  ex2_a: When the app is directly connected to your AirPods, you see the battery level to the nearest 1% and choose the sound mode. Without that connection, as in this screenshot, Podbalk reads the signal that AirPods broadcast themselves. That signal goes in steps of 10%.
+  ex2_a: When the app is directly connected to your AirPods, you see the battery level to the nearest 1% and choose the sound mode. Without that connection, Podbalk reads the signal that AirPods broadcast themselves. That signal goes in steps of 10%.
   ex2_b: You can also see whether an AirPod is in your ear or charging, and how long ago the case was measured.
   alt3: 4 by 2 widget with three rings and the time of the last update
   alt4: Narrow 3 by 1 widget with three percentages

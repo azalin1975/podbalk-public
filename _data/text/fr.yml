@@ -24,7 +24,7 @@ home:
   fact2: Sans publicité
   fact3: Vos données restent sur votre appareil
   alt_bar: 'Podbalk dans la barre supérieure d’Ubuntu : gauche 85 %, droite 82 %, boîtier 64 % et encore environ 4 heures et 5 minutes d’écoute'
-  alt_phone: 'Podbalk sur Android : gauche 80 % et en charge, droite 20 %, boîtier 50 %'
+  alt_phone: 'Podbalk sur Android : gauche 85 %, droite 82 %, boîtier 64 %, mode sonore adaptatif'
   topics: Ce que fait Podbalk
   battery: La batterie de chaque élément
   battery_text: Vous voyez séparément la gauche, la droite et le boîtier. Le vert indique qu’un élément est en charge, le rouge qu’il reste 20 % ou moins.
@@ -33,7 +33,7 @@ home:
   sound: Réglage du son
   sound_text: Choisissez réduction du bruit, transparence, adaptatif ou désactivé, sur Ubuntu et sur Android. Sur Ubuntu, la musique peut aussi se mettre en pause quand vous retirez un AirPod.
   look: Aperçu de l’application
-  look_text: Les versions à télécharger actuellement n’existent qu’en néerlandais, les captures d’écran sont donc en néerlandais. Les prochaines versions seront disponibles en cinq langues. Les captures montrent des données d’exemple.
+  look_text: La version pour Ubuntu n’existe pour l’instant qu’en néerlandais, ses captures d’écran sont donc en néerlandais. La prochaine version sera disponible en cinq langues. Les captures montrent des données d’exemple.
   choose: Choisir un exemple
   tab1: Ubuntu, fenêtre
   tab2: Android, application
@@ -42,9 +42,9 @@ home:
   ex1: La fenêtre sur Ubuntu
   ex1_a: 'Tout est réuni au même endroit : la batterie à 1 % près, le mode sonore, la détection des conversations et la pause au retrait. Sous <strong lang="nl">Alle informatie</strong> (Toutes les informations), vous trouvez entre autres le modèle et le firmware.'
   ex1_b: Le widget de la barre supérieure propose les mêmes commandes. Il apparaît dès que vos AirPods sont connectés.
-  alt2: L’application Android avec les niveaux de batterie, le temps d’écoute, le modèle et la puissance du signal
+  alt2: L’application Android avec les niveaux de batterie, le temps d’écoute, les modes sonores et la détection des conversations
   ex2: L’application sur Android
-  ex2_a: Quand l’application est connectée directement à vos AirPods, vous voyez la batterie à 1 % près et vous choisissez le mode sonore. Sans cette connexion, comme sur cette image, Podbalk lit le signal que les AirPods émettent eux-mêmes. Il indique la batterie par paliers de 10 %.
+  ex2_a: Quand l’application est connectée directement à vos AirPods, vous voyez la batterie à 1 % près et vous choisissez le mode sonore. Sans cette connexion, Podbalk lit le signal que les AirPods émettent eux-mêmes. Il indique la batterie par paliers de 10 %.
   ex2_b: Vous voyez aussi si un AirPod est dans votre oreille ou en charge, et depuis quand date la mesure du boîtier.
   alt3: Widget 4 par 2 avec trois anneaux et l’heure de la dernière mise à jour
   alt4: Widget étroit 3 par 1 avec trois pourcentages

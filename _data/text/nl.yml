@@ -22,7 +22,7 @@ home:
   fact2: Geen reclame
   fact3: Gegevens blijven op je apparaat
   alt_bar: 'Podbalk in de bovenbalk van Ubuntu: links 85%, rechts 82%, doosje 64% en nog ongeveer 4 uur en 5 minuten luisteren'
-  alt_phone: 'Podbalk op Android: links 80% en aan het laden, rechts 20%, doosje 50%'
+  alt_phone: 'Podbalk op Android: links 85%, rechts 82%, doosje 64%, met de geluidsmodus op adaptief'
   topics: Wat je met Podbalk doet
   battery: Batterij per onderdeel
   battery_text: Je ziet links, rechts en het doosje apart. Groen betekent dat het onderdeel laadt, rood dat er 20% of minder over is.
@@ -40,9 +40,9 @@ home:
   ex1: Het venster op Ubuntu
   ex1_a: 'Hier staat alles bij elkaar: de batterij per 1%, de geluidsmodus, gespreksdetectie en pauzeren bij uitdoen. Onder <strong>Alle informatie</strong> vind je onder meer het model en de firmware.'
   ex1_b: Dezelfde bediening zit in de widget in de bovenbalk. Die verschijnt zodra je AirPods verbonden zijn.
-  alt2: De Android-app met batterijstanden, luistertijd, model en signaalsterkte
+  alt2: De Android-app met batterijstanden, luistertijd, geluidsmodi en gespreksdetectie
   ex2: De app op Android
-  ex2_a: Is de app rechtstreeks met je AirPods verbonden, dan zie je de batterij per 1% en kies je de geluidsmodus. Zonder die verbinding, zoals op deze afbeelding, leest Podbalk het signaal dat AirPods zelf uitzenden. Dat gaat in stappen van 10%.
+  ex2_a: Is de app rechtstreeks met je AirPods verbonden, dan zie je de batterij per 1% en kies je de geluidsmodus. Zonder die verbinding leest Podbalk het signaal dat AirPods zelf uitzenden. Dat gaat in stappen van 10%.
   ex2_b: Je ziet ook of een oortje in je oor zit of laadt, en hoe lang geleden het doosje is gemeten.
   alt3: Widget van 4 bij 2 met drie ringen en het tijdstip van bijwerken
   alt4: Smalle widget van 3 bij 1 met drie percentages

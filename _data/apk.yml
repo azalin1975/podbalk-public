@@ -1,5 +1,5 @@
 # De APK op de downloadpagina's. Werk alles hier tegelijk bij met een nieuwe release.
-version: "0.2.0"
-file: podbalk-volledig-0.2.0-ff9a150.apk
-url: https://github.com/azalin1975/podbalk-public/releases/download/android-v0.2.0/podbalk-volledig-0.2.0-ff9a150.apk
-sha256: 3233f0544e6e7228d461acb7fad593b040b5c6485119e69197cb4823f3367980
+version: "0.3.0"
+file: podbalk-volledig-0.3.0-fca2528.apk
+url: https://github.com/azalin1975/podbalk-public/releases/download/android-v0.3.0/podbalk-volledig-0.3.0-fca2528.apk
+sha256: 1ac9528ec91c7cdf37d09131ac73c6330280a1214190f349f7636cf929443c8a
