@@ -1,4 +1,14 @@
-{% assign h = site.data.text[page.lang].home %}<section class="section">
+{% assign h = site.data.text[page.lang].home %}<aside class="testers" aria-label="{{ h.tester_title }}">
+  <div class="container">
+    <div>
+      <p class="testers-title">{{ h.tester_title }}</p>
+      <p>{{ h.tester_text }}</p>
+    </div>
+    <a class="btn" href="{{ site.data.pages[2].url[page.lang] | relative_url }}#testers">{{ h.tester_button }}</a>
+  </div>
+</aside>
+
+<section class="section">
   <div class="container">
     <div class="row align-items-center gy-5 gx-lg-5">
       <div class="col-lg-5">

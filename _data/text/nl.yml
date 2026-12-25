@@ -50,7 +50,7 @@ home:
   ex3_a: Kies de grote widget van 4x2, met het tijdstip van de laatste stand, of de smalle van 3x1. Tik erop om de app te openen.
   ex3_b: Zolang je AirPods met je telefoon verbonden zijn, werkt Podbalk de widgets op de achtergrond bij.
   available: Beschikbaarheid
-  android_status: Beschikbaar als APK. Binnenkort ook in Google Play.
+  android_status: Beschikbaar als APK. De versie voor Google Play wordt nu getest.
   android_needs: Voor Android 12 of nieuwer, op een toestel met Bluetooth Low Energy.
   ubuntu_needs: Podbalk is gemaakt voor Ubuntu 25.04 of later, met GNOME 48, 49 of 50.
   faq: Goed om te weten
@@ -70,3 +70,6 @@ home:
   a4: Nee. De Android-apps vragen geen internetrecht en de Ubuntu-versie maakt geen internetverbinding.
   a4_link: Lees de privacyverklaring.
   android_link: Naar de APK
+  tester_title: Testers gezocht voor Android
+  tester_text: Help mee om Podbalk voor iedereen in Google Play te krijgen. We zoeken minstens 12 mensen die de app 14 dagen gebruiken.
+  tester_button: Word tester

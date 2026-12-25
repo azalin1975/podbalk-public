@@ -8,7 +8,7 @@ permalink: /fr/downloads/
 ---
 <article class="container reading">
   <h1>Téléchargements</h1>
-  <p class="lead">Vous trouverez ici Podbalk pour Ubuntu et Podbalk volledig pour Android. La version pour Google Play suivra bientôt.</p>
+  <p class="lead">Vous trouverez ici Podbalk pour Ubuntu et Podbalk volledig pour Android. Pour la version sur Google Play, nous cherchons des <a href="#testers">personnes pour la tester</a>.</p>
 
   <h2 id="ubuntu">Podbalk pour Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Télécharger le paquet .deb</a></p>
@@ -43,6 +43,34 @@ permalink: /fr/downloads/
   <pre><code>sudo apt remove podbalk</code></pre>
   <p>Vos réglages et le dernier niveau du boîtier sont conservés. La <a href="{{ '/fr/privacy/' | relative_url }}#ubuntu">politique de confidentialité</a> explique comment les supprimer aussi.</p>
 
+  <h2 id="testers">Participer au test sur Android</h2>
+  <p><strong>Podbalk 0.5.0 est en cours de test via Google Play.</strong> L’application n’y est pas encore publique. Il faut d’abord qu’au moins 12 personnes participent pendant 14 jours d’affilée. Ce n’est qu’ensuite que l’éditeur pourra demander à Google de la proposer à tout le monde.</p>
+  <p class="my-4"><a class="btn btn-primary" href="mailto:alexvanniel@gmail.com?subject=Participer%20au%20test%20de%20Podbalk%20sur%20Android">S’inscrire par e-mail</a></p>
+
+  <h3>Ce qu’il vous faut</h3>
+  <ul>
+    <li>Un téléphone sous Android 12 ou version ultérieure</li>
+    <li>Des AirPods</li>
+    <li>Un compte Google</li>
+  </ul>
+  <p>La participation est gratuite. L’application s’appelle Podbalk (<code>nl.podbalk</code>) et a les mêmes fonctions que Podbalk volledig.</p>
+
+  <h3>Comment participer</h3>
+  <ol>
+    <li>Envoyez l’adresse Gmail que vous utilisez dans Google Play à <a href="mailto:alexvanniel@gmail.com">alexvanniel@gmail.com</a>. Ne mettez pas votre adresse dans un ticket sur GitHub, car les tickets sont publics.</li>
+    <li>Vous recevez en retour un e-mail avec un lien vers le test. Il ne fonctionne qu’avec l’adresse que vous avez donnée.</li>
+    <li>Installez Podbalk, utilisez l’application comme d’habitude et gardez-la installée pendant 14 jours.</li>
+    <li>Dites par e-mail ce qui marche et ce qui ne marche pas.</li>
+  </ol>
+
+  <h3>Bon à savoir</h3>
+  <ul>
+    <li><strong>Tests limités.</strong> Podbalk n’a été testé qu’avec des AirPods 5 à boîtier de charge sans fil sur un Samsung Galaxy S23+ sous Android 17. Sur d’autres téléphones ou avec d’autres AirPods, tout ne marchera peut-être pas. C’est justement pour cela que votre aide est la bienvenue.</li>
+    <li><strong>Pas une fonction officielle.</strong> Cette application utilise elle aussi une fonction cachée d’Android pour la connexion directe.</li>
+    <li><strong>Vous avez déjà Podbalk volledig ?</strong> Désinstallez d’abord cette application. Deux applications connectées en même temps aux mêmes AirPods posent problème.</li>
+  </ul>
+  <p>La <a href="{{ '/fr/privacy/' | relative_url }}#testers">politique de confidentialité</a> explique ce que devient votre adresse e-mail.</p>
+
   <h2 id="android">Podbalk volledig pour Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">Télécharger l’APK</a></p>
   <table>
@@ -57,7 +85,7 @@ permalink: /fr/downloads/
       <tr><th scope="row">Testé sur</th><td>Uniquement un Samsung Galaxy S23+ sous Android 17, avec des AirPods 5 à boîtier de charge sans fil</td></tr>
     </tbody>
   </table>
-  <p>Sur votre téléphone, cette application s’appelle <strong>Podbalk volledig</strong>. « Volledig » signifie « complet » en néerlandais. Elle affiche la batterie à 1 % près et commande les modes sonores et la détection des conversations. Consultez <a href="{{ '/fr/features/' | relative_url }}#android">toutes les fonctions</a>. L’application pour Google Play aura les mêmes fonctions. Les deux applications pourront être installées côte à côte.</p>
+  <p>Sur votre téléphone, cette application s’appelle <strong>Podbalk volledig</strong>. « Volledig » signifie « complet » en néerlandais. Elle affiche la batterie à 1 % près et commande les modes sonores et la détection des conversations. Consultez <a href="{{ '/fr/features/' | relative_url }}#android">toutes les fonctions</a>. L’application actuellement <a href="#testers">testée</a> via Google Play a les mêmes fonctions. N’utilisez pas les deux côte à côte : deux applications connectées en même temps aux mêmes AirPods posent problème.</p>
   <p>L’application suit la langue de votre téléphone. Si elle ne prend pas cette langue en charge, elle s’affiche en anglais. À partir d’Android 13, vous pouvez aussi choisir une langue propre à l’application dans les réglages d’Android.</p>
 
   <h3 id="vooraf">Ce qu’il faut savoir avant l’installation</h3>
@@ -84,9 +112,6 @@ permalink: /fr/downloads/
 
   <h3>Mettre à jour et désinstaller</h3>
   <p>Une nouvelle version s’installe par-dessus l’ancienne. Vous désinstallez l’application comme n’importe quelle autre, et Android supprime alors aussi ses données. La <a href="{{ '/fr/privacy/' | relative_url }}#android">politique de confidentialité</a> vous en dit plus.</p>
-
-  <h2 id="google-play">Podbalk via Google Play</h2>
-  <p><strong>Bientôt sur Google Play, si Google approuve l’application.</strong> Elle s’appelle Podbalk (<code>nl.podbalk</code>) et aura les mêmes fonctions que Podbalk volledig. Là aussi, la connexion directe utilise la fonction cachée d’Android.</p>
 
   <h2 id="github">Téléchargements via GitHub</h2>
   <p>Les fichiers sont hébergés par <a href="https://github.com/azalin1975/podbalk-public/releases">GitHub</a>. La <a href="{{ '/fr/privacy/' | relative_url }}#downloads">politique de confidentialité</a> indique quelles données GitHub reçoit lors d’un téléchargement.</p>
