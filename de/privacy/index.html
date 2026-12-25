@@ -8,7 +8,7 @@ permalink: /de/privacy/
 ---
 <article class="container reading">
   <h1>Datenschutzerklärung</h1>
-  <p class="dim">Version 6, gültig ab <time datetime="2026-12-25">25. Dezember 2026</time></p>
+  <p class="dim">Version 7, gültig ab <time datetime="2026-12-25">25. Dezember 2026</time></p>
   <div class="summary">
   <p><strong>Kurz gesagt</strong></p>
   <ul>
@@ -22,8 +22,7 @@ permalink: /de/privacy/
   <nav aria-label="Inhalt der Datenschutzerklärung">
     <ol class="toc">
       <li><a href="#wie">Wer ist verantwortlich</a></li>
-      <li><a href="#android">Android über Google Play</a></li>
-      <li><a href="#volledig">Podbalk volledig: Android über diese Website</a></li>
+      <li><a href="#android">Android</a></li>
       <li><a href="#ubuntu">Ubuntu</a></li>
       <li><a href="#website">Diese Website</a></li>
       <li><a href="#contact">Wenn du Kontakt aufnimmst</a></li>
@@ -40,8 +39,16 @@ permalink: /de/privacy/
   <p>Schicke deine Frage oder Anfrage zum Datenschutz per E-Mail an <a href="mailto:alexvanniel@gmail.com">alexvanniel@gmail.com</a>.</p>
   <p>Allgemeine Fragen und Fehler kannst du auch auf <a href="https://github.com/azalin1975/podbalk-public/issues">der Issues-Seite bei GitHub</a> melden. Dafür brauchst du ein GitHub-Konto. Issues sind öffentlich, schreibe also keine privaten Daten hinein.</p>
 
-  <h2 id="android">Android über Google Play</h2>
-  <p>Dieser Abschnitt betrifft die App <code>nl.podbalk</code>. AirPods senden über Bluetooth ein kurzes Signal aus, das unter anderem ihren Akkustand enthält. Podbalk empfängt dieses Signal und zeigt den Inhalt an. Die App fordert bei Android keine Internetberechtigung an und kann deshalb selbst keine Verbindung zum Internet herstellen.</p>
+  <h2 id="android">Android</h2>
+  <p>Dieser Abschnitt gilt für beide Android-Apps. Sie haben dieselben Funktionen, verlangen dieselben Berechtigungen und nutzen dieselben Daten. Nur die Bezugsquelle ist verschieden:</p>
+  <table>
+    <thead><tr><th scope="col">App</th><th scope="col">App-ID</th><th scope="col">Bezugsquelle</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Podbalk</th><td data-label="App-ID"><code>nl.podbalk</code></td><td data-label="Bezugsquelle">Google Play, demnächst</td></tr>
+      <tr><th scope="row">Podbalk volledig</th><td data-label="App-ID"><code>nl.podbalk.volledig</code></td><td data-label="Bezugsquelle">APK von dieser Website</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk liest den Akkustand auf zwei Wegen. Sind deine AirPods mit dem Telefon verbunden, stellt die App eine direkte Verbindung zu ihnen her. Gelingt das nicht, nutzt sie das kurze Bluetooth-Signal, das AirPods selbst aussenden. Die Apps fordern bei Android keine Internetberechtigung an und können deshalb selbst keine Verbindung zum Internet herstellen.</p>
 
   <h3>Welche Daten</h3>
   <table>
@@ -52,61 +59,45 @@ permalink: /de/privacy/
       <tr><th scope="row">Modellcode der AirPods</th><td data-label="Zweck">Erkennen des Modells</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
       <tr><th scope="row">Signalstärke</th><td data-label="Zweck">Auswahl des nächstgelegenen Signals und Anzeige in der App</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
       <tr><th scope="row">Zeitpunkt des letzten Stands und der letzten Messung des Case</th><td data-label="Zweck">Anzeigen, wie alt ein Stand ist</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
+      <tr><th scope="row">Ob der Akkustand auf 1 % genau oder in Schritten von 10 % gemessen wurde</th><td data-label="Zweck">Anzeige in der App</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
+      <tr><th scope="row">Ob du schon nach der Berechtigung für Benachrichtigungen gefragt wurdest</th><td data-label="Zweck">Nicht immer wieder fragen</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis du die Daten löschst</td></tr>
     </tbody>
   </table>
   <p>Podbalk speichert nur den letzten Stand und legt keinen Verlauf an. Die App speichert weder Bluetooth-Adresse noch Seriennummer oder Namen deiner AirPods.</p>
 
+  <h3>Daten während der direkten Verbindung</h3>
+  <ul>
+    <li><strong>Direkte Verbindung.</strong> Die App verbindet sich über Bluetooth mit deinen AirPods, um sie zu steuern und den Akkustand auf 1 % genau zu lesen. Dafür nutzt sie eine versteckte Android-Funktion.</li>
+    <li><strong>Gerätedaten.</strong> Die AirPods übermitteln dann auch ihre Modellnummer, Firmwareversion und Seriennummern. Die App zeigt sie an und hält sie nur im Arbeitsspeicher, solange die Verbindung besteht. Sie werden nicht gespeichert.</li>
+    <li><strong>Gesprächserkennung.</strong> Die AirPods erkennen selbst, dass du sprichst, und melden nur das. Podbalk nutzt das Mikrofon nicht und empfängt keinen Ton.</li>
+  </ul>
+
   <h3>AirPods anderer Personen</h3>
-  <p>Das Signal von AirPods kann jedes Bluetooth-Gerät in der Nähe empfangen. Podbalk kann deshalb auch das Signal fremder AirPods empfangen. Die App nutzt das stärkste Signal und ignoriert schwache Signale. Ist ein fremdes Signal am stärksten, liegt dieser Stand als letzter Stand auf deinem Gerät, bis deine eigenen AirPods wieder empfangen werden. Podbalk speichert dabei nicht, von welchem Gerät das Signal kam.</p>
+  <p>Das Signal von AirPods kann jedes Bluetooth-Gerät in der Nähe empfangen. Podbalk kann deshalb auch das Signal fremder AirPods empfangen. Die App nutzt das stärkste Signal und ignoriert schwache Signale. Ist ein fremdes Signal am stärksten, liegt dieser Stand als letzter Stand auf deinem Gerät, bis deine eigenen AirPods wieder empfangen werden. Podbalk speichert dabei nicht, von welchem Gerät das Signal kam. Bei einer direkten Verbindung nutzt die App dieses Signal nicht.</p>
 
   <h3>Berechtigungen</h3>
   <table>
     <thead><tr><th scope="col">Berechtigung in Android</th><th scope="col">Warum</th></tr></thead>
     <tbody>
       <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Warum">Das Signal von AirPods empfangen. Podbalk hat gegenüber Android erklärt, diese Berechtigung nicht zur Standortbestimmung zu nutzen (<code>neverForLocation</code>).</td></tr>
-      <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Warum">Erkennen, ob AirPods mit deinem Telefon verbunden sind, und darum bitten, Bluetooth einzuschalten, wenn es aus ist.</td></tr>
-    </tbody>
-  </table>
-  <p>Android fragt diese Berechtigungen unter dem Namen „Geräte in der Nähe“ ab. Du kannst sie jederzeit in den Android-Einstellungen widerrufen. Die App kann dann keine neuen Stände mehr abrufen. Podbalk verlangt keinen Zugriff auf Standort, Mikrofon, Kontakte, Dateien oder Kamera.</p>
-
-  <h3>Im Hintergrund</h3>
-  <p>Ist die App geöffnet, lauscht Podbalk ständig auf das Signal. Im Hintergrund lauscht die App nur, solange deine AirPods mit deinem Telefon verbunden sind, um die Widgets zu aktualisieren.</p>
-
-  <h3>Backup und Löschen</h3>
-  <p>Die Daten liegen im eigenen Speicher der App. Das Backup ist ausgeschaltet, sie gelangen also nicht in das Cloud-Backup von Android. Überträgst du alles direkt auf ein neues Gerät, können manche Hersteller die Daten der App trotzdem mitnehmen.</p>
-  <p>Du löschst alles in den Android-Einstellungen: Öffne <strong>Apps → Podbalk → Speicher</strong> und wähle <strong>Daten löschen</strong>. Die genauen Namen unterscheiden sich je nach Gerät. Wenn du die App deinstallierst, löscht Android die Daten ebenfalls.</p>
-
-  <h3>Google Play selbst</h3>
-  <p>Installierst du Podbalk über Google Play, verarbeitet Google Daten, um die App bereitzustellen und zu aktualisieren. Google kann dem Anbieter auch Statistiken und technische Fehlerberichte zur App anzeigen, je nachdem, was du auf deinem Gerät mit Google teilst. Sie stammen von Google und nicht aus Code in Podbalk. Lies die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</p>
-
-  <h2 id="volledig">Podbalk volledig: Android über diese Website</h2>
-  <p>Dieser Abschnitt betrifft nur <strong>Podbalk volledig</strong> (<code>nl.podbalk.volledig</code>), die App, die du als APK von dieser Website herunterlädst. Er gilt nicht für die App bei Google Play (<code>nl.podbalk</code>).</p>
-  <p>Auch Podbalk volledig fordert bei Android keine Internetberechtigung an und kann selbst keine Verbindung zum Internet herstellen. Was oben unter „Welche Daten“, „AirPods anderer Personen“ und „Backup und Löschen“ steht, gilt auch für diese App. In den Android-Einstellungen heißt sie <strong>Podbalk volledig</strong>. Die Unterschiede stehen hier.</p>
-
-  <h3>Zusätzliche Daten</h3>
-  <ul>
-    <li><strong>Direkte Verbindung.</strong> Die App verbindet sich über Bluetooth mit deinen AirPods, um sie zu steuern und den Akkustand auf 1 % genau zu lesen. Dafür nutzt sie eine versteckte Android-Funktion.</li>
-    <li><strong>Gerätedaten.</strong> Die AirPods übermitteln dann auch ihre Modellnummer, Firmwareversion und Seriennummern. Die App zeigt sie an und hält sie nur im Arbeitsspeicher, solange die Verbindung besteht. Sie werden nicht gespeichert.</li>
-    <li><strong>Gesprächserkennung.</strong> Die AirPods erkennen selbst, dass du sprichst, und melden nur das. Podbalk nutzt das Mikrofon nicht und empfängt keinen Ton.</li>
-    <li><strong>Zusätzlicher Speicher.</strong> Die App merkt sich, ob der Akkustand auf 1 % genau gemessen wurde und ob du schon nach der Berechtigung für Benachrichtigungen gefragt wurdest.</li>
-  </ul>
-
-  <h3>Berechtigungen von Podbalk volledig</h3>
-  <table>
-    <thead><tr><th scope="col">Berechtigung in Android</th><th scope="col">Warum</th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Warum">Das Signal von AirPods empfangen, wenn keine direkte Verbindung besteht. Auch diese App hat erklärt, die Berechtigung nicht zur Standortbestimmung zu nutzen (<code>neverForLocation</code>).</td></tr>
       <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Warum">Erkennen, ob AirPods mit deinem Telefon verbunden sind, sich direkt mit ihnen verbinden und darum bitten, Bluetooth einzuschalten, wenn es aus ist.</td></tr>
       <tr><th scope="row"><code>FOREGROUND_SERVICE</code> und <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code></th><td data-label="Warum">Die Verbindung zu deinen AirPods im Hintergrund offen halten.</td></tr>
       <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Warum">Eine Benachrichtigung mit Akkustand und Klangmodi anzeigen. Die App funktioniert auch, wenn du das ablehnst.</td></tr>
     </tbody>
   </table>
-  <p>Podbalk volledig verlangt keinen Zugriff auf Standort, Mikrofon, Kontakte, Dateien oder Kamera.</p>
+  <p>Android fragt die beiden Bluetooth-Berechtigungen unter dem Namen „Geräte in der Nähe“ ab. Du kannst sie jederzeit in den Android-Einstellungen widerrufen. Die App kann dann keine neuen Stände mehr abrufen. Podbalk verlangt keinen Zugriff auf Standort, Mikrofon, Kontakte, Dateien oder Kamera.</p>
 
-  <h3>Podbalk volledig im Hintergrund</h3>
-  <p>Solange deine AirPods mit deinem Telefon verbunden sind, hält die App die direkte Verbindung offen. Gelingt das nicht, lauscht sie in dieser Zeit auf das Signal, genau wie die App bei Google Play.</p>
+  <h3>Im Hintergrund</h3>
+  <p>Ist die App geöffnet, lauscht Podbalk ständig auf das Signal. Im Hintergrund ist die App nur aktiv, solange deine AirPods mit deinem Telefon verbunden sind. Sie hält dann die direkte Verbindung offen. Gelingt das nicht, lauscht sie in dieser Zeit auf das Signal, um die Widgets zu aktualisieren.</p>
 
-  <h3>Herunterladen und installieren</h3>
+  <h3>Backup und Löschen</h3>
+  <p>Die Daten liegen im eigenen Speicher der App. Das Backup ist ausgeschaltet, sie gelangen also nicht in das Cloud-Backup von Android. Überträgst du alles direkt auf ein neues Gerät, können manche Hersteller die Daten der App trotzdem mitnehmen.</p>
+  <p>Du löschst alles in den Android-Einstellungen: Öffne <strong>Apps → Podbalk (oder Podbalk volledig) → Speicher</strong> und wähle <strong>Daten löschen</strong>. Die genauen Namen unterscheiden sich je nach Gerät. Wenn du die App deinstallierst, löscht Android die Daten ebenfalls.</p>
+
+  <h3>Google Play selbst</h3>
+  <p>Installierst du Podbalk über Google Play, verarbeitet Google Daten, um die App bereitzustellen und zu aktualisieren. Google kann dem Anbieter auch Statistiken und technische Fehlerberichte zur App anzeigen, je nachdem, was du auf deinem Gerät mit Google teilst. Sie stammen von Google und nicht aus Code in Podbalk. Lies die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</p>
+
+  <h3 id="volledig">Die APK von dieser Website</h3>
   <p>Du lädst die APK bei GitHub herunter. Unter <a href="#downloads">Downloads</a> steht, welche Daten GitHub dabei erhält. Die App sucht selbst nicht nach Updates. Android kann Apps, die du selbst installierst, von Google Play Protect prüfen lassen. Google verarbeitet dabei Daten gemäß der <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</p>
 
   <h2 id="ubuntu">Ubuntu</h2>
@@ -184,6 +175,7 @@ permalink: /de/privacy/
   <table>
     <thead><tr><th scope="col">Datum</th><th scope="col">Änderung</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 7: ein Abschnitt für beide Android-Apps, weil die App für Google Play dieselben Funktionen erhält</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 6: Badge von Simple Analytics unten auf jeder Seite</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 5: Abschnitt über Podbalk volledig ergänzt, die Android-App auf dieser Website</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 4: Downloads über GitHub, Website in fünf Sprachen</td></tr>

@@ -8,7 +8,7 @@ permalink: /privacy/
 ---
 <article class="container reading">
   <h1>Privacyverklaring</h1>
-  <p class="dim">Versie 6, geldig vanaf <time datetime="2026-12-25">25 december 2026</time></p>
+  <p class="dim">Versie 7, geldig vanaf <time datetime="2026-12-25">25 december 2026</time></p>
 
   <div class="summary">
     <p><strong>In het kort</strong></p>
@@ -24,8 +24,7 @@ permalink: /privacy/
   <nav aria-label="Inhoud van de privacyverklaring">
     <ol class="toc">
       <li><a href="#wie">Wie is verantwoordelijk</a></li>
-      <li><a href="#android">Android via Google Play</a></li>
-      <li><a href="#volledig">Podbalk volledig: Android via deze website</a></li>
+      <li><a href="#android">Android</a></li>
       <li><a href="#ubuntu">Ubuntu</a></li>
       <li><a href="#website">Deze website</a></li>
       <li><a href="#contact">Als je contact opneemt</a></li>
@@ -42,8 +41,16 @@ permalink: /privacy/
   <p>Mail je privacyvraag of verzoek naar <a href="mailto:alexvanniel@gmail.com">alexvanniel@gmail.com</a>.</p>
   <p>Gewone vragen en fouten kun je ook melden via <a href="https://github.com/azalin1975/podbalk-public/issues">de meldingenpagina op GitHub</a>. Daarvoor heb je een GitHub-account nodig. Meldingen zijn openbaar, dus zet er geen privégegevens in.</p>
 
-  <h2 id="android">Android via Google Play</h2>
-  <p>Dit deel gaat over de app <code>nl.podbalk</code>. AirPods zenden via Bluetooth een kort signaal uit met onder meer hun batterijstand. Podbalk vangt dat signaal op en toont de inhoud. De app vraagt geen internetrecht aan Android en kan daardoor zelf geen verbinding met internet maken.</p>
+  <h2 id="android">Android</h2>
+  <p>Dit deel geldt voor beide Android-apps. Ze hebben dezelfde functies, vragen dezelfde rechten en gebruiken dezelfde gegevens. Alleen de plek waar je ze vandaan haalt, verschilt:</p>
+  <table>
+    <thead><tr><th scope="col">App</th><th scope="col">App-ID</th><th scope="col">Herkomst</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Podbalk</th><td data-label="App-ID"><code>nl.podbalk</code></td><td data-label="Herkomst">Google Play, binnenkort</td></tr>
+      <tr><th scope="row">Podbalk volledig</th><td data-label="App-ID"><code>nl.podbalk.volledig</code></td><td data-label="Herkomst">APK van deze website</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk leest de batterijstand op twee manieren. Als je AirPods met je telefoon verbonden zijn, maakt de app er rechtstreeks verbinding mee. Lukt dat niet, dan gebruikt hij het korte Bluetooth-signaal dat AirPods zelf uitzenden. De apps vragen geen internetrecht aan Android en kunnen daardoor zelf geen verbinding met internet maken.</p>
 
   <h3>Welke gegevens</h3>
   <table>
@@ -54,61 +61,45 @@ permalink: /privacy/
       <tr><th scope="row">Modelcode van de AirPods</th><td data-label="Waarvoor">Het model herkennen</td><td data-label="Waar en hoe lang">Op je toestel, tot een nieuwe stand of tot jij de gegevens wist</td></tr>
       <tr><th scope="row">Signaalsterkte</th><td data-label="Waarvoor">Het dichtstbijzijnde signaal kiezen en tonen in de app</td><td data-label="Waar en hoe lang">Op je toestel, tot een nieuwe stand of tot jij de gegevens wist</td></tr>
       <tr><th scope="row">Tijdstip van de laatste stand en van de laatste meting van het doosje</th><td data-label="Waarvoor">Laten zien hoe oud een stand is</td><td data-label="Waar en hoe lang">Op je toestel, tot een nieuwe stand of tot jij de gegevens wist</td></tr>
+      <tr><th scope="row">Of de batterij per 1% of per 10% is gemeten</th><td data-label="Waarvoor">Tonen in de app</td><td data-label="Waar en hoe lang">Op je toestel, tot een nieuwe stand of tot jij de gegevens wist</td></tr>
+      <tr><th scope="row">Of je al om het meldingsrecht is gevraagd</th><td data-label="Waarvoor">Niet steeds opnieuw vragen</td><td data-label="Waar en hoe lang">Op je toestel, tot jij de gegevens wist</td></tr>
     </tbody>
   </table>
   <p>Podbalk bewaart alleen de laatste stand en bouwt geen geschiedenis op. De app bewaart geen Bluetooth-adres, serienummer of naam van je AirPods.</p>
 
+  <h3>Gegevens tijdens de rechtstreekse verbinding</h3>
+  <ul>
+    <li><strong>Rechtstreekse verbinding.</strong> De app maakt via Bluetooth verbinding met je AirPods om ze te bedienen en de batterij per 1% te lezen. Daarvoor gebruikt hij een verborgen Android-functie.</li>
+    <li><strong>Apparaatgegevens.</strong> De AirPods geven dan ook hun modelnummer, firmwareversie en serienummers door. De app toont die en houdt ze alleen in het werkgeheugen, zolang de verbinding bestaat. Ze worden niet opgeslagen.</li>
+    <li><strong>Gespreksdetectie.</strong> De AirPods merken zelf dat je praat en geven alleen dat door. Podbalk gebruikt de microfoon niet en ontvangt geen geluid.</li>
+  </ul>
+
   <h3>AirPods van anderen</h3>
-  <p>Het signaal van AirPods is voor elk Bluetooth-apparaat in de buurt te ontvangen. Podbalk kan daarom ook het signaal van andermans AirPods opvangen. De app gebruikt het sterkste signaal en slaat zwakke signalen over. Is het signaal van een ander het sterkst, dan staat die stand als laatste stand op je toestel, tot je eigen AirPods weer worden opgevangen. Podbalk bewaart daarbij niet van welk apparaat het signaal kwam.</p>
+  <p>Het signaal van AirPods is voor elk Bluetooth-apparaat in de buurt te ontvangen. Podbalk kan daarom ook het signaal van andermans AirPods opvangen. De app gebruikt het sterkste signaal en slaat zwakke signalen over. Is het signaal van een ander het sterkst, dan staat die stand als laatste stand op je toestel, tot je eigen AirPods weer worden opgevangen. Podbalk bewaart daarbij niet van welk apparaat het signaal kwam. Met een rechtstreekse verbinding gebruikt de app dit signaal niet.</p>
 
   <h3>Rechten</h3>
   <table>
     <thead><tr><th scope="col">Recht in Android</th><th scope="col">Waarom</th></tr></thead>
     <tbody>
       <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Waarom">Het signaal van AirPods opvangen. Podbalk heeft bij Android aangegeven dit recht niet te gebruiken om je locatie te bepalen (<code>neverForLocation</code>).</td></tr>
-      <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Waarom">Zien of er AirPods met je telefoon verbonden zijn, en vragen om Bluetooth aan te zetten als het uit staat.</td></tr>
-    </tbody>
-  </table>
-  <p>Android vraagt je om deze rechten onder de naam ‘Apparaten in de buurt’. Je kunt de toestemming altijd intrekken in de instellingen van Android. De app kan dan geen nieuwe standen meer ophalen. Podbalk vraagt geen toegang tot je locatie, microfoon, contacten, bestanden of camera.</p>
-
-  <h3>Op de achtergrond</h3>
-  <p>Met de app open luistert Podbalk steeds naar het signaal. Op de achtergrond luistert de app alleen zolang je AirPods met je telefoon verbonden zijn, om de widgets bij te werken.</p>
-
-  <h3>Back-up en wissen</h3>
-  <p>De gegevens staan in de eigen opslag van de app. Back-up is uitgezet, dus ze gaan niet mee in de cloudback-up van Android. Zet je alles rechtstreeks over naar een nieuw toestel, dan kunnen sommige fabrikanten de gegevens van de app toch meenemen.</p>
-  <p>Je wist alles via de instellingen van Android: open <strong>Apps → Podbalk → Opslag</strong> en kies <strong>Gegevens wissen</strong>. De precieze namen verschillen per toestel. Als je de app verwijdert, verwijdert Android de gegevens ook.</p>
-
-  <h3>Google Play zelf</h3>
-  <p>Installeer je Podbalk via Google Play, dan verwerkt Google gegevens om de app te leveren en bij te werken. Google kan de maker ook statistieken en technische foutmeldingen over de app tonen, afhankelijk van wat je op je toestel met Google deelt. Die komen van Google en niet uit code in Podbalk. Lees het <a href="https://policies.google.com/privacy?hl=nl">privacybeleid van Google</a>.</p>
-
-  <h2 id="volledig">Podbalk volledig: Android via deze website</h2>
-  <p>Dit deel gaat alleen over <strong>Podbalk volledig</strong> (<code>nl.podbalk.volledig</code>), de app die je als APK van deze website haalt. Het geldt niet voor de app in Google Play (<code>nl.podbalk</code>).</p>
-  <p>Ook Podbalk volledig vraagt geen internetrecht aan Android en kan zelf geen verbinding met internet maken. Wat hierboven staat onder ‘Welke gegevens’, ‘AirPods van anderen’ en ‘Back-up en wissen’, geldt ook voor deze app. In de instellingen van Android heet hij <strong>Podbalk volledig</strong>. De verschillen staan hieronder.</p>
-
-  <h3>Extra gegevens</h3>
-  <ul>
-    <li><strong>Rechtstreekse verbinding.</strong> De app maakt via Bluetooth verbinding met je AirPods om ze te bedienen en de batterij per 1% te lezen. Daarvoor gebruikt hij een verborgen Android-functie.</li>
-    <li><strong>Apparaatgegevens.</strong> De AirPods geven dan ook hun modelnummer, firmwareversie en serienummers door. De app toont die en houdt ze alleen in het werkgeheugen, zolang de verbinding bestaat. Ze worden niet opgeslagen.</li>
-    <li><strong>Gespreksdetectie.</strong> De AirPods merken zelf dat je praat en geven alleen dat door. Podbalk gebruikt de microfoon niet en ontvangt geen geluid.</li>
-    <li><strong>Extra opslag.</strong> De app onthoudt of de batterij per 1% is gemeten en of je al om het meldingsrecht is gevraagd.</li>
-  </ul>
-
-  <h3>Rechten van Podbalk volledig</h3>
-  <table>
-    <thead><tr><th scope="col">Recht in Android</th><th scope="col">Waarom</th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Waarom">Het signaal van AirPods opvangen als er geen rechtstreekse verbinding is. Ook deze app heeft aangegeven dit recht niet te gebruiken om je locatie te bepalen (<code>neverForLocation</code>).</td></tr>
       <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Waarom">Zien of er AirPods met je telefoon verbonden zijn, er rechtstreeks verbinding mee maken, en vragen om Bluetooth aan te zetten als het uit staat.</td></tr>
       <tr><th scope="row"><code>FOREGROUND_SERVICE</code> en <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code></th><td data-label="Waarom">De verbinding met je AirPods op de achtergrond openhouden.</td></tr>
       <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Waarom">Een melding tonen met de batterij en de geluidsmodi. De app werkt ook als je dit weigert.</td></tr>
     </tbody>
   </table>
-  <p>Podbalk volledig vraagt geen toegang tot je locatie, microfoon, contacten, bestanden of camera.</p>
+  <p>Android vraagt je om de twee Bluetooth-rechten onder de naam ‘Apparaten in de buurt’. Je kunt de toestemming altijd intrekken in de instellingen van Android. De app kan dan geen nieuwe standen meer ophalen. Podbalk vraagt geen toegang tot je locatie, microfoon, contacten, bestanden of camera.</p>
 
-  <h3>Podbalk volledig op de achtergrond</h3>
-  <p>Zolang je AirPods met je telefoon verbonden zijn, houdt de app de rechtstreekse verbinding open. Lukt dat niet, dan luistert hij in die tijd naar het signaal, net als de app in Google Play.</p>
+  <h3>Op de achtergrond</h3>
+  <p>Met de app open luistert Podbalk steeds naar het signaal. Op de achtergrond is de app alleen actief zolang je AirPods met je telefoon verbonden zijn. Hij houdt dan de rechtstreekse verbinding open. Lukt dat niet, dan luistert hij in die tijd naar het signaal om de widgets bij te werken.</p>
 
-  <h3>Downloaden en installeren</h3>
+  <h3>Back-up en wissen</h3>
+  <p>De gegevens staan in de eigen opslag van de app. Back-up is uitgezet, dus ze gaan niet mee in de cloudback-up van Android. Zet je alles rechtstreeks over naar een nieuw toestel, dan kunnen sommige fabrikanten de gegevens van de app toch meenemen.</p>
+  <p>Je wist alles via de instellingen van Android: open <strong>Apps → Podbalk (of Podbalk volledig) → Opslag</strong> en kies <strong>Gegevens wissen</strong>. De precieze namen verschillen per toestel. Als je de app verwijdert, verwijdert Android de gegevens ook.</p>
+
+  <h3>Google Play zelf</h3>
+  <p>Installeer je Podbalk via Google Play, dan verwerkt Google gegevens om de app te leveren en bij te werken. Google kan de maker ook statistieken en technische foutmeldingen over de app tonen, afhankelijk van wat je op je toestel met Google deelt. Die komen van Google en niet uit code in Podbalk. Lees het <a href="https://policies.google.com/privacy?hl=nl">privacybeleid van Google</a>.</p>
+
+  <h3 id="volledig">De APK van deze website</h3>
   <p>Je downloadt de APK bij GitHub. Onder <a href="#downloads">Downloads</a> staat welke gegevens GitHub daarbij ontvangt. De app zoekt zelf niet naar updates. Android kan apps die je zelf installeert laten controleren door Google Play Protect. Google verwerkt daarbij gegevens volgens het <a href="https://policies.google.com/privacy?hl=nl">privacybeleid van Google</a>.</p>
 
   <h2 id="ubuntu">Ubuntu</h2>
@@ -183,6 +174,7 @@ permalink: /privacy/
   <table>
     <thead><tr><th scope="col">Datum</th><th scope="col">Wijziging</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 7: één deel voor beide Android-apps, omdat de app voor Google Play dezelfde functies krijgt</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 6: badge van Simple Analytics onderaan elke pagina</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 5: deel over Podbalk volledig toegevoegd, de Android-app op deze website</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 4: downloads via GitHub, website in vijf talen</td></tr>

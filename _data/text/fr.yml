@@ -31,9 +31,9 @@ home:
   time: Temps d’écoute estimé
   time_text: Sachez si vos AirPods tiendront pendant tout le trajet en train. Sur Ubuntu, Podbalk apprend de votre propre utilisation. Sur Android, l’estimation repose sur les chiffres d’Apple.
   sound: Réglage du son
-  sound_text: Choisissez réduction du bruit, transparence, adaptatif ou désactivé, sur Ubuntu et avec Podbalk volledig sur Android. Sur Ubuntu, la musique peut aussi se mettre en pause quand vous retirez un AirPod.
+  sound_text: Choisissez réduction du bruit, transparence, adaptatif ou désactivé, sur Ubuntu et sur Android. Sur Ubuntu, la musique peut aussi se mettre en pause quand vous retirez un AirPod.
   look: Aperçu de l’application
-  look_text: Podbalk n’existe pour l’instant qu’en néerlandais, les captures d’écran sont donc en néerlandais. Elles montrent des données d’exemple.
+  look_text: Les versions à télécharger actuellement n’existent qu’en néerlandais, les captures d’écran sont donc en néerlandais. Les prochaines versions seront disponibles en cinq langues. Les captures montrent des données d’exemple.
   choose: Choisir un exemple
   tab1: Ubuntu, fenêtre
   tab2: Android, application
@@ -44,7 +44,7 @@ home:
   ex1_b: Le widget de la barre supérieure propose les mêmes commandes. Il apparaît dès que vos AirPods sont connectés.
   alt2: L’application Android avec les niveaux de batterie, le temps d’écoute, le modèle et la puissance du signal
   ex2: L’application sur Android
-  ex2_a: Voici la version pour Google Play. Elle lit le signal Bluetooth que les AirPods émettent eux-mêmes. Ce signal indique la batterie par paliers de 10 %.
+  ex2_a: Quand l’application est connectée directement à vos AirPods, vous voyez la batterie à 1 % près et vous choisissez le mode sonore. Sans cette connexion, comme sur cette image, Podbalk lit le signal que les AirPods émettent eux-mêmes. Il indique la batterie par paliers de 10 %.
   ex2_b: Vous voyez aussi si un AirPod est dans votre oreille ou en charge, et depuis quand date la mesure du boîtier.
   alt3: Widget 4 par 2 avec trois anneaux et l’heure de la dernière mise à jour
   alt4: Widget étroit 3 par 1 avec trois pourcentages
@@ -52,7 +52,7 @@ home:
   ex3_a: Choisissez le grand widget 4x2, avec l’heure du dernier relevé, ou le widget étroit 3x1. Touchez-le pour ouvrir l’application.
   ex3_b: Tant que vos AirPods sont connectés à votre téléphone, Podbalk met les widgets à jour en arrière-plan.
   available: Disponibilité
-  android_status: Podbalk volledig, la version complète, est disponible en APK. La version pour Google Play suivra bientôt.
+  android_status: Disponible en APK. Bientôt aussi sur Google Play.
   android_needs: Pour Android 12 ou version ultérieure, sur un appareil doté du Bluetooth Low Energy.
   ubuntu_status: La version 1.1.0 est disponible.
   ubuntu_needs: Podbalk est conçu pour Ubuntu 25.04 ou version ultérieure, avec GNOME 48, 49 ou 50.
@@ -62,8 +62,8 @@ home:
   a1: Podbalk a été testé avec des AirPods 5 à boîtier de charge sans fil, sur Ubuntu 26.04 avec GNOME 50 et sur un Samsung Galaxy S23+ sous Android 17. Les autres modèles n’ont pas été testés.
   q2: Pourquoi la batterie du boîtier ne s’affiche-t-elle pas ?
   a2: Le boîtier ne transmet son niveau que si un AirPod s’y trouve. Placez-en un un instant pour effectuer une mesure. Podbalk retient ensuite le dernier niveau et indique son ancienneté.
-  q3: Pourquoi la batterie s’affiche-t-elle par paliers de 10 % sur Android ?
-  a3: Le signal Bluetooth n’est pas plus précis. Sur Ubuntu et dans Podbalk volledig pour Android, Podbalk se connecte lui-même aux AirPods et reçoit le niveau à 1 % près.
+  q3: Pourquoi la batterie s’affiche-t-elle parfois par paliers de 10 % sur Android ?
+  a3: Dans ce cas, il n’y a pas de connexion directe à vos AirPods. Podbalk lit alors le signal Bluetooth qu’ils émettent eux-mêmes, qui n’est pas plus précis. Avec une connexion directe, vous voyez le niveau à 1 % près. Cette connexion ne marche pas sur tous les appareils.
   q4: Podbalk envoie-t-il des données ?
   a4: Non. Les applications Android ne demandent pas l’accès à Internet et la version Ubuntu n’établit aucune connexion Internet.
   a4_link: Lire la politique de confidentialité.
