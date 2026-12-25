@@ -27,7 +27,7 @@ permalink: /en/downloads/
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>24.6 kB (24,626 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>27.0 kB (26,958 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Ubuntu 25.04 or later, with GNOME 48, 49 or 50. The widget does not support newer versions of GNOME yet.</td></tr>
@@ -55,18 +55,18 @@ permalink: /en/downloads/
   <p>Your settings and the last case level are kept. The <a href="{{ '/en/privacy/' | relative_url }}#ubuntu">privacy policy</a> explains how to delete those too.</p>
 
   <h2 id="windows">Podbalk for Windows 11</h2>
-  <p>Podbalk shows the battery level of your AirPods in steps of 10%, with an icon next to the clock and a window. Your music can pause when you take an AirPod out. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
-  <p class="notice"><strong>This version does less than the ones for Ubuntu and Android.</strong> Not possible are: choosing sound modes, conversation detection, the battery level to the nearest 1% and low battery notifications. Windows does not let ordinary programs connect directly to AirPods. That requires a driver signed by Microsoft.</p>
+  <p>Podbalk shows the battery level of your AirPods in steps of 10%, or <a href="#sleutel">to the nearest 1% with a key</a> from Podbalk on Ubuntu. There is an icon next to the clock and a window. Your music can pause when you take an AirPod out. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
+  <p class="notice"><strong>This version does less than the ones for Ubuntu and Android.</strong> Not possible are: choosing sound modes, conversation detection and low battery notifications. Windows does not let ordinary programs connect directly to AirPods. Sound modes and conversation detection require a driver signed by Microsoft.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download for Windows 11</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>76.1 MB (76,122,064 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>76.1 MB (76,125,409 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Windows 11 (64-bit, x64), on a PC with Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Tested on</th><td>A test version of the same code, in Windows 11 on a virtual machine, using AirPods 5 with a wireless charging case. This exact file has only had an automatic check that it starts, on Windows Server 2025.</td></tr>
+      <tr><th scope="row">Tested on</th><td>Windows 11 on a virtual machine, using AirPods 5 with a wireless charging case</td></tr>
     </tbody>
   </table>
   <p>Podbalk follows the language of Windows. If Podbalk does not support that language, it is in English.</p>
@@ -84,6 +84,18 @@ permalink: /en/downloads/
 
   <h3>The icon next to the clock</h3>
   <p>If you do not see the icon, click the arrow next to the clock. Drag the icon to the taskbar to keep it in view. If you close the window, Podbalk stays next to the clock. Right-click the icon for <strong>Start with Windows</strong> and <strong>Quit</strong>.</p>
+
+  <h3 id="sleutel">Battery level to the nearest 1%</h3>
+  <p>Without any extra steps, you see the battery level in steps of 10%. If you also use Podbalk on Ubuntu, you can save a key file there. Podbalk on Windows then shows the battery level to the nearest 1% and recognises your own AirPods. You only need to do this once.</p>
+  <ol>
+    <li>On Ubuntu, install <a href="#ubuntu">Podbalk 1.4.0 or later</a> and connect your AirPods.</li>
+    <li>Open <strong>Podbalk</strong> on Ubuntu. Under <strong>Advanced settings</strong>, choose <strong>Save key for Windows</strong>.</li>
+    <li>Transfer the file to your Windows PC, for example with a USB stick.</li>
+    <li>Open the Podbalk window on Windows. Next to <strong>Battery in steps of 1%</strong>, click <strong>Choose file…</strong> and choose the key file.</li>
+    <li>Delete the key file on both computers, and from the USB stick as well.</li>
+  </ol>
+  <p class="notice"><strong>Do not share the key file with anyone.</strong> Whoever has it can recognise your AirPods nearby and read their battery level. The file is not encrypted.</p>
+  <p>You can only save the key with Podbalk on Ubuntu, not with the Android app. On the AirPods 5 we tested, the key stayed the same after pairing them again. Other models and a factory reset have not been tested.</p>
 
   <h3>Update and remove on Windows</h3>
   <p>Podbalk does not update itself. New versions will appear on this page. When there is one, quit the old version, start the new one and delete the old file.</p>

@@ -16,7 +16,7 @@ permalink: /es/features/
     <thead><tr><th scope="col">Función</th><th scope="col">Ubuntu</th><th scope="col">Windows</th><th scope="col">Android</th></tr></thead>
     <tbody>
       <tr><th scope="row">Disponibilidad</th><td data-label="Ubuntu">Descarga en .deb</td><td data-label="Windows">Descarga en .exe</td><td data-label="Android">Descarga en APK, o participando en la prueba a través de Google Play</td></tr>
-      <tr><th scope="row">Batería izquierda, derecha y del estuche</th><td data-label="Ubuntu">Con precisión del 1 %</td><td data-label="Windows">En pasos del 10 %</td><td data-label="Android">Con precisión del 1 % si hay conexión directa; si no, en pasos del 10 %</td></tr>
+      <tr><th scope="row">Batería izquierda, derecha y del estuche</th><td data-label="Ubuntu">Con precisión del 1 %</td><td data-label="Windows">En pasos del 10 %, o con una precisión del 1 % con una clave de Podbalk en Ubuntu</td><td data-label="Android">Con precisión del 1 % si hay conexión directa; si no, en pasos del 10 %</td></tr>
       <tr><th scope="row">Tiempo de escucha estimado</th><td data-label="Ubuntu">Sí, aprende de tu consumo</td><td data-label="Windows">Sí, como intervalo, sin aprender de tu consumo y solo con los AirPods 5 con estuche de carga inalámbrica</td><td data-label="Android">Sí, aprende de tu consumo con una conexión directa, solo con los AirPods 5 con estuche de carga inalámbrica</td></tr>
       <tr><th scope="row">Siempre a la vista</th><td data-label="Ubuntu">Widget en la barra superior</td><td data-label="Windows">Icono junto al reloj</td><td data-label="Android">Widgets de 4x2 y 3x1, y una notificación</td></tr>
       <tr><th scope="row">Ver si llevas puestos los AirPods</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">Sí</td><td data-label="Android">Sí</td></tr>
@@ -36,6 +36,7 @@ permalink: /es/features/
     <li><strong>En la barra superior.</strong> Ves el izquierdo y el derecho mientras tus AirPods están conectados. Haz clic para ver el estuche y los controles.</li>
     <li><strong>Tiempo de escucha.</strong> Podbalk parte de las cifras de Apple o de una estimación y las adapta al consumo medido, por separado para cada modo de sonido.</li>
     <li><strong>Aviso.</strong> Recibes una notificación cuando el AirPod con menos batería llega al 20 % y al 10 %.</li>
+    <li><strong>Clave para Windows.</strong> Puedes guardar un archivo de clave con el que <a href="{{ '/es/downloads/' | relative_url }}#sleutel">Podbalk en Windows</a> muestra la batería con una precisión del 1 %.</li>
   </ul>
 
   <h3>Sonido</h3>
@@ -52,24 +53,25 @@ permalink: /es/features/
   <h2 id="windows">Podbalk en Windows 11</h2>
   <p><strong>Ya disponible.</strong> Ve a la <a href="{{ '/es/downloads/' | relative_url }}#windows">página de descargas</a>.</p>
   <div class="my-4">
-    <img class="light-only shot" src="{{ '/assets/img/windows-app-es-licht.webp' | relative_url }}" width="414" height="615" loading="lazy" alt="Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes">
-    <img class="dark-only shot" src="{{ '/assets/img/windows-app-es-donker.webp' | relative_url }}" width="414" height="615" loading="lazy" alt="Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes">
+    <img class="light-only shot" src="{{ '/assets/img/windows-precies-es-licht.webp' | relative_url }}" width="414" height="686" loading="lazy" alt="Podbalk en Windows 11: izquierdo 83 %, derecho 76 %, estuche 64 % y unas 4 a 5,5 horas de escucha restantes">
+    <img class="dark-only shot" src="{{ '/assets/img/windows-precies-es-donker.webp' | relative_url }}" width="414" height="686" loading="lazy" alt="Podbalk en Windows 11: izquierdo 83 %, derecho 76 %, estuche 64 % y unas 4 a 5,5 horas de escucha restantes">
   </div>
+  <p class="dim">Este ejemplo muestra la batería con una precisión del 1 %, con una clave configurada. Sin clave, ves pasos del 10 %.</p>
   <ul>
-    <li><strong>Batería.</strong> Izquierda, derecha y estuche en pasos del 10 %. También ves qué se está cargando.</li>
+    <li><strong>Batería.</strong> Izquierda, derecha y estuche en pasos del 10 %. Con un <a href="{{ '/es/downloads/' | relative_url }}#sleutel">archivo de clave de Podbalk en Ubuntu</a>, los ves con una precisión del 1 %. También ves qué se está cargando.</li>
     <li><strong>Junto al reloj.</strong> Un icono con dos barras, para izquierda y derecha. Pasa el ratón por encima para ver los porcentajes, también el del estuche. Haz clic para abrir la ventana.</li>
     <li><strong>Tiempo de escucha.</strong> Solo con los AirPods 5 con estuche de carga inalámbrica. Ves un intervalo basado en las cifras de Apple. En Windows, Podbalk no aprende de tu consumo.</li>
     <li><strong>En tus oídos.</strong> Ves si llevas puestos los AirPods.</li>
     <li><strong>Actividad.</strong> Ves qué hacen tus AirPods: reproducir audio, en una llamada, sonando, conectados sin sonido o sin conexión. También cuando están conectados a otro dispositivo.</li>
     <li><strong>Tapa.</strong> Ves si la tapa del estuche está abierta o cerrada, mientras haya un AirPod dentro.</li>
-    <li><strong>Pausar al quitártelos.</strong> Tu música se pausa cuando te quitas un AirPod y continúa si te lo vuelves a poner en un plazo de diez minutos. Está activado de forma predeterminada. Se desactiva con la casilla de la parte inferior de la ventana. Funciona con reproductores que responden a las teclas multimedia, y solo si tus AirPods son la salida de sonido de Windows. Después de iniciar la música, Podbalk puede tardar hasta 20 segundos en reaccionar.</li>
+    <li><strong>Pausar al quitártelos.</strong> Tu música se pausa cuando te quitas un AirPod y continúa si te lo vuelves a poner en un plazo de diez minutos. Está activado de forma predeterminada. Se desactiva con la casilla de la ventana. Funciona con reproductores que responden a las teclas multimedia, y solo si tus AirPods son la salida de sonido de Windows. Después de iniciar la música, Podbalk puede tardar hasta 20 segundos en reaccionar.</li>
     <li><strong>Estuche.</strong> Ves cuánto hace que se midió el estuche.</li>
     <li><strong>Iniciar con Windows.</strong> Se activa en el menú del icono.</li>
-    <li><strong>Claro y oscuro.</strong> La ventana sigue el modo de Windows.</li>
+    <li><strong>Claro y oscuro.</strong> La ventana sigue el modo de Windows. En una pantalla pequeña puedes desplazarte por ella.</li>
     <li><strong>Un solo archivo.</strong> No hay que instalar nada ni necesitas permisos de administrador.</li>
     <li><strong>Cinco idiomas.</strong> Podbalk está disponible en neerlandés, inglés, alemán, francés y español y sigue el idioma de Windows.</li>
   </ul>
-  <p class="notice"><strong>No es posible en Windows:</strong> elegir el modo de sonido, la detección de conversaciones, la batería con una precisión del 1 % y los avisos de batería baja. Windows no permite que los programas normales se conecten directamente a los AirPods. Para eso hace falta un controlador firmado por Microsoft.</p>
+  <p class="notice"><strong>No es posible en Windows:</strong> elegir el modo de sonido, la detección de conversaciones y los avisos de batería baja. Windows no permite que los programas normales se conecten directamente a los AirPods. Los modos de sonido y la detección de conversaciones requieren un controlador firmado por Microsoft.</p>
 
   <h2 id="android">Podbalk para Android</h2>
   <p><strong>Ya disponible como APK. La versión para Google Play está en pruebas.</strong> Ve a la <a href="{{ '/es/downloads/' | relative_url }}#android">página de descargas</a> o <a href="{{ '/es/downloads/' | relative_url }}#testers">participa en la prueba</a>.</p>
@@ -95,7 +97,7 @@ permalink: /es/features/
     <li>El nivel del estuche solo llega cuando hay un AirPod dentro. Entretanto ves el último nivel conocido.</li>
     <li>El tiempo de escucha es una estimación. Influyen el volumen, el modo de sonido y la edad de la batería.</li>
     <li>Sin conexión directa, Podbalk en Android elige la señal más fuerte. Si los AirPods de otra persona están más cerca, puede que veas su nivel.</li>
-    <li>También en Windows, Podbalk elige la señal más fuerte. Si hay AirPods vinculados a tu PC, Podbalk omite los demás modelos. Con el mismo modelo, aún puede que veas el nivel de otra persona.</li>
+    <li>También en Windows, Podbalk elige la señal más fuerte. Si hay AirPods vinculados a tu PC, Podbalk omite los demás modelos. Con el mismo modelo, aún puede que veas el nivel de otra persona. Con la clave, Podbalk reconoce tus propios AirPods. Los demás no cuentan mientras los tuyos se hayan visto en los últimos diez minutos.</li>
     <li>Podbalk se ha probado con unos AirPods 5 con estuche de carga inalámbrica. No se han probado otros modelos.</li>
   </ul>
 
@@ -104,7 +106,7 @@ permalink: /es/features/
     <thead><tr><th scope="col">Versión</th><th scope="col">Hecha para</th><th scope="col">Probada en</th></tr></thead>
     <tbody>
       <tr><th scope="row">Ubuntu</th><td data-label="Hecha para">Ubuntu 25.04 o posterior, con GNOME 48, 49 o 50</td><td data-label="Probada en">Ubuntu 26.04 con GNOME 50</td></tr>
-      <tr><th scope="row">Windows</th><td data-label="Hecha para">Windows 11 (64 bits, x64), con Bluetooth Low Energy</td><td data-label="Probada en">Una versión de prueba en Windows 11 en una máquina virtual</td></tr>
+      <tr><th scope="row">Windows</th><td data-label="Hecha para">Windows 11 (64 bits, x64), con Bluetooth Low Energy</td><td data-label="Probada en">Windows 11 en una máquina virtual</td></tr>
       <tr><th scope="row">Android</th><td data-label="Hecha para">Android 12 o posterior, con Bluetooth Low Energy. La conexión directa no funciona en todos los dispositivos.</td><td data-label="Probada en">Samsung Galaxy S23+ con Android 17</td></tr>
     </tbody>
   </table>

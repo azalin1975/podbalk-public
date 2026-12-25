@@ -54,7 +54,7 @@ home:
   available: Disponibilidad
   android_status: Disponible como APK. La versión para Google Play está en pruebas.
   android_needs: Para Android 12 o posterior, en un dispositivo con Bluetooth Low Energy.
-  ubuntu_status: La versión 1.3.0 está disponible.
+  ubuntu_status: La versión 1.4.0 está disponible.
   ubuntu_needs: Podbalk está hecho para Ubuntu 25.04 o posterior, con GNOME 48, 49 o 50.
   ubuntu_link: Ir a la descarga
   faq: Conviene saber
@@ -63,7 +63,7 @@ home:
   q2: ¿Por qué no aparece la batería del estuche?
   a2: El estuche solo comunica su nivel cuando hay un AirPod dentro. Mete uno un momento para medirlo. Después, Podbalk recuerda el último nivel e indica su antigüedad.
   q3: ¿Por qué en Android la batería va a veces de 10 % en 10 %?
-  a3: En ese caso no hay conexión directa con tus AirPods. Podbalk lee entonces la señal Bluetooth que emiten ellos mismos, que no es más precisa. Con una conexión directa ves el nivel con una precisión del 1 %. Esa conexión no funciona en todos los dispositivos. En Windows, el nivel va siempre en pasos del 10 %.
+  a3: En ese caso no hay conexión directa con tus AirPods. Podbalk lee entonces la señal Bluetooth que emiten ellos mismos, que no es más precisa. Con una conexión directa ves el nivel con una precisión del 1 %. Esa conexión no funciona en todos los dispositivos. En Windows ves el nivel con una precisión del 1 % si eliges una sola vez un archivo de clave de Podbalk en Ubuntu. Si no, lo ves en pasos del 10 %.
   q4: ¿Envía datos Podbalk?
   a4: No. Las aplicaciones para Android no solicitan acceso a Internet. Las versiones para Ubuntu y Windows no establecen por sí mismas ninguna conexión a Internet.
   a4_link: Lee la política de privacidad.
@@ -76,8 +76,8 @@ home:
   tab4: Windows, ventana
   alt5: 'Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes'
   ex4: La ventana en Windows 11
-  ex4_a: Ves la batería en pasos del 10 %, si llevas puesto un AirPod, qué hacen tus AirPods y cuándo se midió el estuche. Junto al reloj hay un icono con dos barras, para izquierda y derecha.
+  ex4_a: Ves la batería en pasos del 10 %, o con una precisión del 1 % con una clave de Podbalk en Ubuntu. También ves si llevas puesto un AirPod, qué hacen tus AirPods y cuándo se midió el estuche. Junto al reloj hay un icono con dos barras, para izquierda y derecha.
   ex4_b: Tu música se pausa cuando te quitas un AirPod. Puedes desactivarlo. En Windows no se pueden controlar los modos de sonido ni la detección de conversaciones.
-  windows_status: La versión 1.1.0 está disponible.
+  windows_status: La versión 1.2.0 está disponible.
   windows_needs: Para Windows 11 (64 bits, x64) en un PC con Bluetooth Low Energy. Muestra la batería y puede pausar tu música, sin modos de sonido.
   windows_link: Ir a la versión para Windows

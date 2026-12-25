@@ -27,7 +27,7 @@ permalink: /downloads/
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>24,6 kB (24.626 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>27,0 kB (26.958 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Ubuntu 25.04 of nieuwer, met GNOME 48, 49 of 50. Voor nieuwere versies van GNOME is de widget nog niet geschikt.</td></tr>
@@ -55,18 +55,18 @@ permalink: /downloads/
   <p>Je instellingen en de laatste stand van het doosje blijven dan staan. In de <a href="{{ '/privacy/' | relative_url }}#ubuntu">privacyverklaring</a> lees je hoe je die ook wist.</p>
 
   <h2 id="windows">Podbalk voor Windows 11</h2>
-  <p>Podbalk toont de batterij van je AirPods per 10%, met een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
-  <p class="notice"><strong>Deze versie kan minder dan die voor Ubuntu en Android.</strong> Niet mogelijk zijn: geluidsmodi kiezen, gespreksdetectie, de batterij per 1% en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden. Dat vraagt een stuurprogramma dat door Microsoft is ondertekend.</p>
+  <p>Podbalk toont de batterij van je AirPods per 10%, of <a href="#sleutel">per 1% met een sleutel</a> uit Podbalk op Ubuntu. Er is een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
+  <p class="notice"><strong>Deze versie kan minder dan die voor Ubuntu en Android.</strong> Niet mogelijk zijn: geluidsmodi kiezen, gespreksdetectie en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden. Geluidsmodi en gespreksdetectie vragen een stuurprogramma dat door Microsoft is ondertekend.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download voor Windows 11</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>76,1 MB (76.122.064 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>76,1 MB (76.125.409 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Windows 11 (64-bits, x64), op een pc met Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getest op</th><td>Een testversie van dezelfde code, in Windows 11 op een virtuele machine, met AirPods 5 met draadloos oplaaddoosje. Van dit bestand zelf is alleen automatisch gecontroleerd of het start, op Windows Server 2025.</td></tr>
+      <tr><th scope="row">Getest op</th><td>Windows 11 op een virtuele machine, met AirPods 5 met draadloos oplaaddoosje</td></tr>
     </tbody>
   </table>
   <p>Podbalk volgt de taal van Windows. Ondersteunt Podbalk die taal niet, dan is het in het Engels.</p>
@@ -84,6 +84,18 @@ permalink: /downloads/
 
   <h3>Het pictogram bij de klok</h3>
   <p>Zie je het pictogram niet, klik dan op het pijltje naast de klok. Sleep het pictogram naar de taakbalk om het altijd te zien. Sluit je het venster, dan blijft Podbalk bij de klok staan. Klik met de rechtermuisknop op het pictogram voor <strong>Starten met Windows</strong> en <strong>Afsluiten</strong>.</p>
+
+  <h3 id="sleutel">Batterij per 1%</h3>
+  <p>Zonder extra stap zie je de batterij per 10%. Gebruik je Podbalk ook op Ubuntu, dan kun je daar een sleutelbestand opslaan. Podbalk op Windows toont de batterij daarna per 1% en herkent je eigen AirPods. Dit hoef je maar één keer te doen.</p>
+  <ol>
+    <li>Installeer op Ubuntu <a href="#ubuntu">Podbalk 1.4.0 of nieuwer</a> en verbind je AirPods.</li>
+    <li>Open <strong>Podbalk</strong> op Ubuntu. Kies bij <strong>Geavanceerde instellingen</strong> voor <strong>Sleutel voor Windows opslaan</strong>.</li>
+    <li>Zet het bestand over naar je Windows-pc, bijvoorbeeld met een usb-stick.</li>
+    <li>Open het venster van Podbalk op Windows. Klik bij <strong>Batterij per 1%</strong> op <strong>Kies bestand…</strong> en kies het sleutelbestand.</li>
+    <li>Verwijder het sleutelbestand op beide computers, en ook van de usb-stick.</li>
+  </ol>
+  <p class="notice"><strong>Deel het sleutelbestand met niemand.</strong> Wie het heeft, kan je AirPods in de buurt herkennen en hun batterij aflezen. Het bestand is niet versleuteld.</p>
+  <p>Je kunt de sleutel alleen opslaan met Podbalk op Ubuntu, niet met de Android-app. Op de geteste AirPods 5 bleef de sleutel gelijk na opnieuw koppelen. Andere modellen en terugzetten naar fabrieksinstellingen zijn niet getest.</p>
 
   <h3>Bijwerken en verwijderen op Windows</h3>
   <p>Podbalk werkt zichzelf niet bij. Een nieuwe versie komt op deze pagina te staan. Sluit dan de oude versie af, start de nieuwe en verwijder het oude bestand.</p>

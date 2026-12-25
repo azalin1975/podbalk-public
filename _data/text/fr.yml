@@ -54,7 +54,7 @@ home:
   available: Disponibilité
   android_status: Disponible en APK. La version pour Google Play est en cours de test.
   android_needs: Pour Android 12 ou version ultérieure, sur un appareil doté du Bluetooth Low Energy.
-  ubuntu_status: La version 1.3.0 est disponible.
+  ubuntu_status: La version 1.4.0 est disponible.
   ubuntu_needs: Podbalk est conçu pour Ubuntu 25.04 ou version ultérieure, avec GNOME 48, 49 ou 50.
   ubuntu_link: Aller au téléchargement
   faq: Bon à savoir
@@ -63,7 +63,7 @@ home:
   q2: Pourquoi la batterie du boîtier ne s’affiche-t-elle pas ?
   a2: Le boîtier ne transmet son niveau que si un AirPod s’y trouve. Placez-en un un instant pour effectuer une mesure. Podbalk retient ensuite le dernier niveau et indique son ancienneté.
   q3: Pourquoi la batterie s’affiche-t-elle parfois par paliers de 10 % sur Android ?
-  a3: Dans ce cas, il n’y a pas de connexion directe à vos AirPods. Podbalk lit alors le signal Bluetooth qu’ils émettent eux-mêmes, qui n’est pas plus précis. Avec une connexion directe, vous voyez le niveau à 1 % près. Cette connexion ne marche pas sur tous les appareils. Sur Windows, le niveau s’affiche toujours par paliers de 10 %.
+  a3: Dans ce cas, il n’y a pas de connexion directe à vos AirPods. Podbalk lit alors le signal Bluetooth qu’ils émettent eux-mêmes, qui n’est pas plus précis. Avec une connexion directe, vous voyez le niveau à 1 % près. Cette connexion ne marche pas sur tous les appareils. Sur Windows, vous voyez le niveau à 1 % près si vous choisissez une seule fois un fichier de clé de Podbalk sur Ubuntu. Sinon, il s’affiche par paliers de 10 %.
   q4: Podbalk envoie-t-il des données ?
   a4: Non. Les applications Android ne demandent pas l’accès à Internet. Les versions pour Ubuntu et Windows n’établissent elles-mêmes aucune connexion Internet.
   a4_link: Lire la politique de confidentialité.
@@ -76,8 +76,8 @@ home:
   tab4: Windows, fenêtre
   alt5: 'Podbalk sur Windows 11 : gauche 80 %, droite 70 %, boîtier 60 % et encore environ 3,5 à 5 heures d’écoute'
   ex4: La fenêtre sur Windows 11
-  ex4_a: Vous voyez la batterie par paliers de 10 %, si un AirPod est dans votre oreille, ce que font vos AirPods et quand le boîtier a été mesuré. À côté de l’horloge se trouve une icône avec deux barres, pour la gauche et la droite.
+  ex4_a: Vous voyez la batterie par paliers de 10 %, ou à 1 % près avec une clé de Podbalk sur Ubuntu. Vous voyez aussi si un AirPod est dans votre oreille, ce que font vos AirPods et quand le boîtier a été mesuré. À côté de l’horloge se trouve une icône avec deux barres, pour la gauche et la droite.
   ex4_b: Votre musique se met en pause quand vous retirez un AirPod. Vous pouvez désactiver cette fonction. Sur Windows, il n’est pas possible de commander les modes sonores ni la détection des conversations.
-  windows_status: La version 1.1.0 est disponible.
+  windows_status: La version 1.2.0 est disponible.
   windows_needs: Pour Windows 11 (64 bits, x64) sur un PC doté du Bluetooth Low Energy. Affiche la batterie et peut mettre votre musique en pause, sans modes sonores.
   windows_link: Aller à la version Windows

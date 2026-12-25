@@ -59,13 +59,13 @@ home:
   q2: Waarom zie ik geen stand van het doosje?
   a2: Het doosje geeft zijn stand alleen door als er een oortje in ligt. Leg er even een oortje in om te meten. Podbalk onthoudt daarna de laatste stand en laat zien hoe oud die is.
   q3: Waarom zie ik de batterij op Android soms per 10%?
-  a3: Dan is er geen rechtstreekse verbinding met je AirPods. Podbalk leest dan het Bluetooth-signaal dat ze zelf uitzenden, en dat is niet nauwkeuriger. Met een rechtstreekse verbinding zie je de stand per 1%. Die verbinding werkt niet op elk toestel. Op Windows zie je de stand altijd per 10%.
+  a3: Dan is er geen rechtstreekse verbinding met je AirPods. Podbalk leest dan het Bluetooth-signaal dat ze zelf uitzenden, en dat is niet nauwkeuriger. Met een rechtstreekse verbinding zie je de stand per 1%. Die verbinding werkt niet op elk toestel. Op Windows zie je de stand per 1% als je eenmalig een sleutelbestand uit Podbalk op Ubuntu kiest. Anders zie je hem per 10%.
   q4: Verstuurt Podbalk gegevens?
   support: Podbalk steunen
   support_text: Podbalk begon als hulpmiddel voor eigen gebruik. Heb je er iets aan, dan kun je een bijdrage geven via Ko-fi. Dat is vrijwillig en je krijgt er geen extra functies voor.
   download: Downloaden
   features: Bekijk de functies
-  ubuntu_status: Versie 1.3.0 is beschikbaar.
+  ubuntu_status: Versie 1.4.0 is beschikbaar.
   ubuntu_link: Naar de download
   a4: Nee. De Android-apps vragen geen internetrecht. De versies voor Ubuntu en Windows maken zelf geen internetverbinding.
   a4_link: Lees de privacyverklaring.
@@ -76,8 +76,8 @@ home:
   tab4: Windows, venster
   alt5: 'Podbalk op Windows 11: links 80%, rechts 70%, doosje 60% en nog ongeveer 3,5 tot 5 uur luisteren'
   ex4: Het venster op Windows 11
-  ex4_a: Je ziet de batterij per 10%, of een oortje in je oor zit, wat je AirPods doen en wanneer het doosje is gemeten. Bij de klok staat een pictogram met twee staafjes, voor links en rechts.
+  ex4_a: Je ziet de batterij per 10%, of per 1% met een sleutel uit Podbalk op Ubuntu. Ook zie je of een oortje in je oor zit, wat je AirPods doen en wanneer het doosje is gemeten. Bij de klok staat een pictogram met twee staafjes, voor links en rechts.
   ex4_b: Je muziek pauzeert als je een oortje uitdoet. Dat kun je uitzetten. Geluidsmodi en gespreksdetectie bedienen kan op Windows niet.
-  windows_status: Versie 1.1.0 is beschikbaar.
+  windows_status: Versie 1.2.0 is beschikbaar.
   windows_needs: Voor Windows 11 (64-bits, x64) op een pc met Bluetooth Low Energy. Toont de batterij en kan je muziek pauzeren, zonder geluidsmodi.
   windows_link: Naar de Windows-versie
