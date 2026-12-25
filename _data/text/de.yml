@@ -54,7 +54,7 @@ home:
   available: Verfügbarkeit
   android_status: Als APK verfügbar. Demnächst auch bei Google Play.
   android_needs: Für Android 12 oder neuer, auf einem Gerät mit Bluetooth Low Energy.
-  ubuntu_status: Version 1.2.0 ist verfügbar.
+  ubuntu_status: Version 1.2.1 ist verfügbar.
   ubuntu_needs: Podbalk ist für Ubuntu 25.04 oder neuer mit GNOME 48, 49 oder 50 gemacht.
   ubuntu_link: Zum Download
   faq: Gut zu wissen
