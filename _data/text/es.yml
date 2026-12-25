@@ -15,9 +15,9 @@ nav:
   sources: Fuentes
   privacy: Privacidad
 home:
-  eyebrow: Para Ubuntu y Android
+  eyebrow: Para Ubuntu, Windows y Android
   title: Mira cuánta batería les queda a tus AirPods
-  intro: Podbalk muestra la batería del AirPod izquierdo, del derecho y del estuche de carga. En Ubuntu, en la barra superior. En Android, en una aplicación y un widget.
+  intro: Podbalk muestra la batería del AirPod izquierdo, del derecho y del estuche de carga. En Ubuntu, en la barra superior. En Windows 11, junto al reloj. En Android, en una aplicación y un widget.
   download: Descargar
   features: Ver las funciones
   fact1: Sin cuenta
@@ -29,9 +29,9 @@ home:
   battery: La batería de cada parte
   battery_text: Ves por separado el izquierdo, el derecho y el estuche. El verde indica que se está cargando y el rojo, que queda un 20 % o menos.
   time: Tiempo de escucha estimado
-  time_text: Comprueba si te durarán todo el viaje en tren. Podbalk parte de las cifras de Apple o de una estimación y después aprende de tu propio consumo. En Android hace falta para ello una conexión directa.
+  time_text: Comprueba si te durarán todo el viaje en tren. Podbalk parte de las cifras de Apple o de una estimación y después aprende de tu propio consumo. En Android hace falta para ello una conexión directa. En Windows ves una estimación fija, solo con los AirPods 5 con estuche de carga inalámbrica.
   sound: Control del sonido
-  sound_text: Elige cancelación de ruido, transparencia, adaptativo o desactivado, en Ubuntu y en Android. En Ubuntu, la música también puede pausarse cuando te quitas un AirPod.
+  sound_text: Elige cancelación de ruido, transparencia, adaptativo o desactivado, en Ubuntu y en Android. En Ubuntu, la música también puede pausarse cuando te quitas un AirPod. En Windows no es posible.
   look: Un vistazo a la aplicación
   look_text: Las capturas de pantalla de la versión para Ubuntu siguen en neerlandés. Todas las capturas muestran datos de ejemplo.
   choose: Elige un ejemplo
@@ -59,13 +59,13 @@ home:
   ubuntu_link: Ir a la descarga
   faq: Conviene saber
   q1: ¿Funciona Podbalk con mis AirPods?
-  a1: Podbalk se ha probado con unos AirPods 5 con estuche de carga inalámbrica, en Ubuntu 26.04 con GNOME 50 y en un Samsung Galaxy S23+ con Android 17. No se han probado otros modelos.
+  a1: 'Podbalk se ha probado con unos AirPods 5 con estuche de carga inalámbrica: en Ubuntu 26.04 con GNOME 50, en un PC con Windows 11 y en un Samsung Galaxy S23+ con Android 17. No se han probado otros modelos.'
   q2: ¿Por qué no aparece la batería del estuche?
   a2: El estuche solo comunica su nivel cuando hay un AirPod dentro. Mete uno un momento para medirlo. Después, Podbalk recuerda el último nivel e indica su antigüedad.
   q3: ¿Por qué en Android la batería va a veces de 10 % en 10 %?
-  a3: En ese caso no hay conexión directa con tus AirPods. Podbalk lee entonces la señal Bluetooth que emiten ellos mismos, que no es más precisa. Con una conexión directa ves el nivel con una precisión del 1 %. Esa conexión no funciona en todos los dispositivos.
+  a3: En ese caso no hay conexión directa con tus AirPods. Podbalk lee entonces la señal Bluetooth que emiten ellos mismos, que no es más precisa. Con una conexión directa ves el nivel con una precisión del 1 %. Esa conexión no funciona en todos los dispositivos. En Windows, el nivel va siempre en pasos del 10 %.
   q4: ¿Envía datos Podbalk?
-  a4: No. Las aplicaciones para Android no solicitan acceso a Internet y la versión de Ubuntu no establece ninguna conexión a Internet.
+  a4: No. Las aplicaciones para Android no solicitan acceso a Internet. Las versiones para Ubuntu y Windows no establecen por sí mismas ninguna conexión a Internet.
   a4_link: Lee la política de privacidad.
   support: Apoyar Podbalk
   support_text: Podbalk empezó como una herramienta para uso propio. Si te resulta útil, puedes hacer una aportación en Ko-fi. Es voluntaria y no desbloquea funciones adicionales.
@@ -73,3 +73,11 @@ home:
   tester_title: Buscamos gente para probar la app en Android
   tester_text: Ayúdanos a llevar Podbalk a todo el mundo en Google Play. Buscamos al menos 12 personas que usen la aplicación durante 14 días.
   tester_button: Participar en la prueba
+  tab4: Windows, ventana
+  alt5: 'Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes'
+  ex4: La ventana en Windows 11
+  ex4_a: Ves la batería en pasos del 10 %, si llevas puesto un AirPod y cuándo se midió el estuche. Junto al reloj hay un icono con dos barras, para izquierda y derecha.
+  ex4_b: En Windows no se pueden controlar los modos de sonido ni la detección de conversaciones.
+  windows_status: La versión 1.0.0 está disponible.
+  windows_needs: Para Windows 11 (64 bits, x64) en un PC con Bluetooth Low Energy. Solo muestra la batería, sin modos de sonido.
+  windows_link: Ir a la versión para Windows

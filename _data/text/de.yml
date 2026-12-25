@@ -15,9 +15,9 @@ nav:
   sources: Quellen
   privacy: Datenschutz
 home:
-  eyebrow: Für Ubuntu und Android
+  eyebrow: Für Ubuntu, Windows und Android
   title: Sieh, wie voll deine AirPods sind
-  intro: Podbalk zeigt den Akkustand deines linken und rechten AirPods und des Ladecase. Unter Ubuntu in der oberen Leiste, unter Android in einer App und einem Widget.
+  intro: Podbalk zeigt den Akkustand deines linken und rechten AirPods und des Ladecase. Unter Ubuntu in der oberen Leiste, unter Windows 11 neben der Uhr, unter Android in einer App und einem Widget.
   download: Herunterladen
   features: Funktionen ansehen
   fact1: Kein Konto
@@ -29,9 +29,9 @@ home:
   battery: Akkustand für jedes Teil
   battery_text: Du siehst links, rechts und das Case einzeln. Grün heißt, dass ein Teil lädt. Rot heißt, dass noch höchstens 20 % übrig sind.
   time: Geschätzte Hörzeit
-  time_text: So weißt du, ob der Akku für die Zugfahrt reicht. Podbalk beginnt mit den Angaben von Apple oder einer Schätzung und lernt dann aus deinem eigenen Verbrauch. Unter Android ist dafür eine direkte Verbindung nötig.
+  time_text: So weißt du, ob der Akku für die Zugfahrt reicht. Podbalk beginnt mit den Angaben von Apple oder einer Schätzung und lernt dann aus deinem eigenen Verbrauch. Unter Android ist dafür eine direkte Verbindung nötig. Unter Windows siehst du eine feste Schätzung, nur bei AirPods 5 mit kabellosem Ladecase.
   sound: Klang steuern
-  sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus, unter Ubuntu und unter Android. Unter Ubuntu pausiert deine Musik auf Wunsch auch, wenn du einen AirPod herausnimmst.
+  sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus, unter Ubuntu und unter Android. Unter Ubuntu pausiert deine Musik auf Wunsch auch, wenn du einen AirPod herausnimmst. Unter Windows geht das nicht.
   look: Ein Blick in die App
   look_text: Die Screenshots der Ubuntu-Version sind noch auf Niederländisch. Alle Screenshots zeigen Beispieldaten.
   choose: Beispiel auswählen
@@ -59,13 +59,13 @@ home:
   ubuntu_link: Zum Download
   faq: Gut zu wissen
   q1: Funktioniert Podbalk mit meinen AirPods?
-  a1: Podbalk wurde mit AirPods 5 mit kabellosem Ladecase getestet, unter Ubuntu 26.04 mit GNOME 50 und auf einem Samsung Galaxy S23+ mit Android 17. Andere Modelle wurden nicht getestet.
+  a1: 'Podbalk wurde mit AirPods 5 mit kabellosem Ladecase getestet: unter Ubuntu 26.04 mit GNOME 50, auf einem PC mit Windows 11 und auf einem Samsung Galaxy S23+ mit Android 17. Andere Modelle wurden nicht getestet.'
   q2: Warum sehe ich keinen Akkustand für das Case?
   a2: Das Case meldet seinen Stand nur, wenn ein AirPod darin liegt. Lege kurz einen hinein, um zu messen. Podbalk merkt sich danach den letzten Stand und zeigt, wie alt er ist.
   q3: Warum zeigt Android den Akkustand manchmal in 10-%-Schritten?
-  a3: Dann besteht keine direkte Verbindung zu deinen AirPods. Podbalk liest in diesem Fall das Bluetooth-Signal, das sie selbst aussenden, und genauer ist es nicht. Mit einer direkten Verbindung siehst du den Stand auf 1 % genau. Diese Verbindung klappt nicht auf jedem Gerät.
+  a3: Dann besteht keine direkte Verbindung zu deinen AirPods. Podbalk liest in diesem Fall das Bluetooth-Signal, das sie selbst aussenden, und genauer ist es nicht. Mit einer direkten Verbindung siehst du den Stand auf 1 % genau. Diese Verbindung klappt nicht auf jedem Gerät. Unter Windows siehst du den Stand immer in Schritten von 10 %.
   q4: Versendet Podbalk Daten?
-  a4: Nein. Die Android-Apps fordern keine Internetberechtigung an und die Ubuntu-Version stellt keine Internetverbindung her.
+  a4: Nein. Die Android-Apps fordern keine Internetberechtigung an. Die Versionen für Ubuntu und Windows stellen selbst keine Internetverbindung her.
   a4_link: Lies die Datenschutzerklärung.
   support: Podbalk unterstützen
   support_text: Podbalk entstand als Werkzeug für den eigenen Gebrauch. Wenn es dir nützt, kannst du über Ko-fi etwas beitragen. Das ist freiwillig und schaltet keine zusätzlichen Funktionen frei.
@@ -73,3 +73,11 @@ home:
   tester_title: Testpersonen für Android gesucht
   tester_text: Hilf mit, Podbalk für alle zu Google Play zu bringen. Wir suchen mindestens 12 Personen, die die App 14 Tage lang nutzen.
   tester_button: Jetzt mittesten
+  tab4: Windows, Fenster
+  alt5: 'Podbalk unter Windows 11: links 80 %, rechts 70 %, Case 60 % und noch etwa 3,5 bis 5 Stunden Wiedergabe'
+  ex4: Das Fenster unter Windows 11
+  ex4_a: Du siehst den Akkustand in Schritten von 10 %, ob ein AirPod im Ohr ist und wann das Case gemessen wurde. Neben der Uhr steht ein Symbol mit zwei Balken, für links und rechts.
+  ex4_b: Klangmodi und Gesprächserkennung lassen sich unter Windows nicht steuern.
+  windows_status: Version 1.0.0 ist verfügbar.
+  windows_needs: Für Windows 11 (64 Bit, x64) auf einem PC mit Bluetooth Low Energy. Zeigt nur den Akkustand, ohne Klangmodi.
+  windows_link: Zur Windows-Version

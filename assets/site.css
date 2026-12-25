@@ -155,6 +155,7 @@ main details p { margin: .75rem 0 0; color: var(--pod-dim); }
 .reading table { width: 100%; margin-block: 1.25rem; font-size: .95rem; }
 .reading th, .reading td { padding: .75rem; vertical-align: top; border: 1px solid var(--pod-line); overflow-wrap: anywhere; }
 @media (min-width: 576px) { .reading tbody th { min-width: 9.5rem; } }
+@media (min-width: 576px) { .versions { table-layout: fixed; hyphens: auto; } }
 .reading thead th { background: var(--pod-surface); }
 .summary { padding: 1.5rem; margin-block: 1.75rem; border: 1px solid var(--pod-line); border-left: 4px solid var(--pod-blue); border-radius: .5rem; background: var(--pod-surface); }
 .summary > :last-child { margin-bottom: 0; }

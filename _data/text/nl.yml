@@ -15,9 +15,9 @@ nav:
   sources: Bronnen
   privacy: Privacy
 home:
-  eyebrow: Voor Ubuntu en Android
+  eyebrow: Voor Ubuntu, Windows en Android
   title: Zie hoe vol je AirPods zijn
-  intro: Podbalk toont de batterij van je linker- en rechteroortje en van het oplaaddoosje. Op Ubuntu in de bovenbalk, op Android in een app en een widget.
+  intro: Podbalk toont de batterij van je linker- en rechteroortje en van het oplaaddoosje. Op Ubuntu in de bovenbalk, op Windows 11 bij de klok, op Android in een app en een widget.
   fact1: Geen account
   fact2: Geen reclame
   fact3: Gegevens blijven op je apparaat
@@ -27,9 +27,9 @@ home:
   battery: Batterij per onderdeel
   battery_text: Je ziet links, rechts en het doosje apart. Groen betekent dat het onderdeel laadt, rood dat er 20% of minder over is.
   time: Geschatte luistertijd
-  time_text: Weet of je de treinreis nog haalt. Podbalk begint met de opgave van Apple of een schatting en leert daarna van je eigen verbruik. Op Android gebeurt dat met een rechtstreekse verbinding.
+  time_text: Weet of je de treinreis nog haalt. Podbalk begint met de opgave van Apple of een schatting en leert daarna van je eigen verbruik. Op Android gebeurt dat met een rechtstreekse verbinding. Op Windows zie je een vaste schatting, alleen bij AirPods 5 met draadloos oplaaddoosje.
   sound: Geluid bedienen
-  sound_text: Kies ruisonderdrukking, transparantie, adaptief of uit, op Ubuntu en op Android. Op Ubuntu pauzeert je muziek ook als je een oortje uitdoet.
+  sound_text: Kies ruisonderdrukking, transparantie, adaptief of uit, op Ubuntu en op Android. Op Ubuntu pauzeert je muziek ook als je een oortje uitdoet. Op Windows kan dit niet.
   look: Een kijkje in de app
   look_text: De schermafbeeldingen gebruiken voorbeeldgegevens.
   choose: Kies een voorbeeld
@@ -55,11 +55,11 @@ home:
   ubuntu_needs: Podbalk is gemaakt voor Ubuntu 25.04 of later, met GNOME 48, 49 of 50.
   faq: Goed om te weten
   q1: Werkt Podbalk met mijn AirPods?
-  a1: Podbalk is getest met AirPods 5 met draadloos oplaaddoosje, op Ubuntu 26.04 met GNOME 50 en op een Samsung Galaxy S23+ met Android 17. Andere modellen zijn niet getest.
+  a1: 'Podbalk is getest met AirPods 5 met draadloos oplaaddoosje: op Ubuntu 26.04 met GNOME 50, op een pc met Windows 11 en op een Samsung Galaxy S23+ met Android 17. Andere modellen zijn niet getest.'
   q2: Waarom zie ik geen stand van het doosje?
   a2: Het doosje geeft zijn stand alleen door als er een oortje in ligt. Leg er even een oortje in om te meten. Podbalk onthoudt daarna de laatste stand en laat zien hoe oud die is.
   q3: Waarom zie ik de batterij op Android soms per 10%?
-  a3: Dan is er geen rechtstreekse verbinding met je AirPods. Podbalk leest dan het Bluetooth-signaal dat ze zelf uitzenden, en dat is niet nauwkeuriger. Met een rechtstreekse verbinding zie je de stand per 1%. Die verbinding werkt niet op elk toestel.
+  a3: Dan is er geen rechtstreekse verbinding met je AirPods. Podbalk leest dan het Bluetooth-signaal dat ze zelf uitzenden, en dat is niet nauwkeuriger. Met een rechtstreekse verbinding zie je de stand per 1%. Die verbinding werkt niet op elk toestel. Op Windows zie je de stand altijd per 10%.
   q4: Verstuurt Podbalk gegevens?
   support: Podbalk steunen
   support_text: Podbalk begon als hulpmiddel voor eigen gebruik. Heb je er iets aan, dan kun je een bijdrage geven via Ko-fi. Dat is vrijwillig en je krijgt er geen extra functies voor.
@@ -67,9 +67,17 @@ home:
   features: Bekijk de functies
   ubuntu_status: Versie 1.3.0 is beschikbaar.
   ubuntu_link: Naar de download
-  a4: Nee. De Android-apps vragen geen internetrecht en de Ubuntu-versie maakt geen internetverbinding.
+  a4: Nee. De Android-apps vragen geen internetrecht. De versies voor Ubuntu en Windows maken zelf geen internetverbinding.
   a4_link: Lees de privacyverklaring.
   android_link: Naar de APK
   tester_title: Testers gezocht voor Android
   tester_text: Help mee om Podbalk voor iedereen in Google Play te krijgen. We zoeken minstens 12 mensen die de app 14 dagen gebruiken.
   tester_button: Word tester
+  tab4: Windows, venster
+  alt5: 'Podbalk op Windows 11: links 80%, rechts 70%, doosje 60% en nog ongeveer 3,5 tot 5 uur luisteren'
+  ex4: Het venster op Windows 11
+  ex4_a: Je ziet de batterij per 10%, of een oortje in je oor zit en wanneer het doosje is gemeten. Bij de klok staat een pictogram met twee staafjes, voor links en rechts.
+  ex4_b: Geluidsmodi en gespreksdetectie bedienen kan op Windows niet.
+  windows_status: Versie 1.0.0 is beschikbaar.
+  windows_needs: Voor Windows 11 (64-bits, x64) op een pc met Bluetooth Low Energy. Toont alleen de batterij, zonder geluidsmodi.
+  windows_link: Naar de Windows-versie

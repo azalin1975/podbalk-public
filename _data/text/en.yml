@@ -15,9 +15,9 @@ nav:
   sources: Sources
   privacy: Privacy
 home:
-  eyebrow: For Ubuntu and Android
+  eyebrow: For Ubuntu, Windows and Android
   title: See how much battery your AirPods have left
-  intro: Podbalk shows the battery level of your left and right AirPod and the charging case. On Ubuntu it sits in the top bar, on Android it is an app with a widget.
+  intro: Podbalk shows the battery level of your left and right AirPod and the charging case. On Ubuntu it sits in the top bar, on Windows 11 next to the clock, and on Android it is an app with a widget.
   download: Download
   features: See the features
   fact1: No account
@@ -29,9 +29,9 @@ home:
   battery: Battery level for each part
   battery_text: See the left and right AirPod and the case separately. Green means a part is charging, red means it has 20% or less left.
   time: Estimated listening time
-  time_text: Know whether your AirPods will last the train ride. Podbalk starts with Apple’s figures or an estimate and then learns from your own use. On Android, this needs a direct connection.
+  time_text: Know whether your AirPods will last the train ride. Podbalk starts with Apple’s figures or an estimate and then learns from your own use. On Android, this needs a direct connection. On Windows you see a fixed estimate, only with AirPods 5 with a wireless charging case.
   sound: Sound controls
-  sound_text: Choose noise cancellation, transparency, adaptive or off, on Ubuntu and on Android. On Ubuntu, your music can also pause when you take an AirPod out.
+  sound_text: Choose noise cancellation, transparency, adaptive or off, on Ubuntu and on Android. On Ubuntu, your music can also pause when you take an AirPod out. This is not possible on Windows.
   look: A look inside the app
   look_text: The screenshots of the Ubuntu version are still in Dutch. All screenshots show sample data.
   choose: Choose an example
@@ -59,13 +59,13 @@ home:
   ubuntu_link: Go to the download
   faq: Good to know
   q1: Does Podbalk work with my AirPods?
-  a1: Podbalk has been tested with AirPods 5 with a wireless charging case, on Ubuntu 26.04 with GNOME 50 and on a Samsung Galaxy S23+ with Android 17. Other models have not been tested.
+  a1: 'Podbalk has been tested with AirPods 5 with a wireless charging case: on Ubuntu 26.04 with GNOME 50, on a PC with Windows 11 and on a Samsung Galaxy S23+ with Android 17. Other models have not been tested.'
   q2: Why is there no battery level for the case?
   a2: The case only reports its level while there is an AirPod in it. Put one in for a moment to take a reading. Podbalk then remembers the latest level and shows how old it is.
   q3: Why does the battery level on Android sometimes go in steps of 10%?
-  a3: That means there is no direct connection to your AirPods. Podbalk then reads the Bluetooth signal they broadcast themselves, which is no more precise than that. With a direct connection, you see the level to the nearest 1%. That connection does not work on every device.
+  a3: That means there is no direct connection to your AirPods. Podbalk then reads the Bluetooth signal they broadcast themselves, which is no more precise than that. With a direct connection, you see the level to the nearest 1%. That connection does not work on every device. On Windows, the level always goes in steps of 10%.
   q4: Does Podbalk send any data?
-  a4: No. The Android apps do not request internet access and the Ubuntu version makes no internet connection.
+  a4: No. The Android apps do not request internet access. The Ubuntu and Windows versions make no internet connection themselves.
   a4_link: Read the privacy policy.
   support: Support Podbalk
   support_text: Podbalk started as a tool for personal use. If it is useful to you, you can contribute through Ko-fi. This is voluntary and does not unlock extra features.
@@ -73,3 +73,11 @@ home:
   tester_title: Android testers wanted
   tester_text: Help bring Podbalk to everyone on Google Play. We are looking for at least 12 people to use the app for 14 days.
   tester_button: Become a tester
+  tab4: Windows, window
+  alt5: 'Podbalk on Windows 11: left 80%, right 70%, case 60% and about 3.5 to 5 hours of listening left'
+  ex4: The window on Windows 11
+  ex4_a: You see the battery level in steps of 10%, whether an AirPod is in your ear and when the case was measured. Next to the clock is an icon with two bars, for left and right.
+  ex4_b: You cannot control sound modes or conversation detection on Windows.
+  windows_status: Version 1.0.0 is available.
+  windows_needs: For Windows 11 (64-bit, x64) on a PC with Bluetooth Low Energy. Shows the battery level only, without sound modes.
+  windows_link: Go to the Windows version

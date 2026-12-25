@@ -3,12 +3,12 @@ layout: default
 key: downloads
 lang: es
 title: "Descargas | Podbalk"
-description: "Descarga Podbalk para Ubuntu como paquete .deb y Podbalk volledig para Android como APK, con requisitos, sumas de comprobación e instrucciones."
+description: "Descarga Podbalk para Ubuntu (.deb), Windows 11 (.exe) y Android (APK), con requisitos, sumas de comprobación e instrucciones."
 permalink: /es/downloads/
 ---
 <article class="container reading">
   <h1>Descargas</h1>
-  <p class="lead">Aquí encuentras Podbalk para Ubuntu y Podbalk volledig para Android. Para la versión de Google Play buscamos <a href="#testers">personas que la prueben</a>.</p>
+  <p class="lead">Aquí encuentras Podbalk para Ubuntu, Podbalk para Windows 11 y Podbalk volledig para Android. Para la versión de Google Play buscamos <a href="#testers">personas que la prueben</a>.</p>
 
   <h2 id="ubuntu">Podbalk para Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Descargar el paquete .deb</a></p>
@@ -42,6 +42,47 @@ permalink: /es/downloads/
   <p>Para desinstalar Podbalk, ejecuta:</p>
   <pre><code>sudo apt remove podbalk</code></pre>
   <p>Tus ajustes y el último nivel del estuche se conservan. En la <a href="{{ '/es/privacy/' | relative_url }}#ubuntu">política de privacidad</a> se explica cómo borrarlos también.</p>
+
+  <h2 id="windows">Podbalk para Windows 11</h2>
+  <p>Podbalk muestra la batería de tus AirPods en pasos del 10 %, con un icono junto al reloj y una ventana. Consulta <a href="{{ '/es/features/' | relative_url }}#windows">todas las funciones</a>.</p>
+  <p class="notice"><strong>Esta versión hace menos que las de Ubuntu y Android.</strong> No es posible: elegir el modo de sonido, la detección de conversaciones, la batería con una precisión del 1 %, la pausa automática ni los avisos de batería baja. Windows no permite que los programas normales se conecten directamente a los AirPods. Para eso hace falta un controlador firmado por Microsoft.</p>
+  <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Descargar para Windows 11</a></p>
+  <table>
+    <tbody>
+      <tr><th scope="row">Versión</th><td>{{ site.data.windows.version }}</td></tr>
+      <tr><th scope="row">Archivo</th><td><code>{{ site.data.windows.file }}</code></td></tr>
+      <tr><th scope="row">Tamaño</th><td>76,1 MB (76.115.900 bytes)</td></tr>
+      <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
+      <tr><th scope="row">Idiomas</th><td>Neerlandés, inglés, alemán, francés y español</td></tr>
+      <tr><th scope="row">Requisitos</th><td>Windows 11 (64 bits, x64), en un PC con Bluetooth Low Energy</td></tr>
+      <tr><th scope="row">Probado en</th><td>El PC del propio responsable con Windows 11, con unos AirPods 5 con estuche de carga inalámbrica. En Windows Server 2025 solo se ha comprobado automáticamente que el programa se inicia.</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk sigue el idioma de Windows. Si Podbalk no admite ese idioma, aparece en inglés.</p>
+
+  <h3>Comprobar e iniciar el archivo</h3>
+  <p>El archivo no tiene firma digital. Por eso, comprueba primero que tienes el archivo correcto.</p>
+  <ol>
+    <li>Pon el archivo en un lugar fijo, por ejemplo en una carpeta propia dentro de <strong>Documentos</strong>. Podbalk no se instala y siempre se inicia desde ese lugar.</li>
+    <li>Abre PowerShell en esa carpeta y ejecuta:<pre><code>Get-FileHash .\{{ site.data.windows.file }}</code></pre></li>
+    <li>Compara el resultado con la suma SHA-256 de arriba. Da igual que haya mayúsculas o minúsculas. Si no coincide, no inicies el archivo.</li>
+    <li>Haz doble clic en el archivo. Si Windows avisa de un editor desconocido y la suma SHA-256 coincide, elige <strong>Más información</strong> y después <strong>Ejecutar de todas formas</strong>.</li>
+    <li>Ponte los AirPods o abre el estuche cerca del PC.</li>
+  </ol>
+  <p>Control inteligente de aplicaciones (Smart App Control) de Windows puede bloquear Podbalk. En ese caso, Podbalk no funciona en ese PC. Deja activados Smart App Control, Secure Boot y las demás protecciones.</p>
+
+  <h3>El icono junto al reloj</h3>
+  <p>Si no ves el icono, haz clic en la flecha junto al reloj. Arrastra el icono a la barra de tareas para verlo siempre. Si cierras la ventana, Podbalk sigue junto al reloj. Haz clic con el botón derecho en el icono para ver <strong>Iniciar con Windows</strong> y <strong>Salir</strong>.</p>
+
+  <h3>Actualizar y eliminar en Windows</h3>
+  <p>Podbalk no se actualiza solo. Las versiones nuevas aparecerán en esta página. Cuando haya una, cierra la versión antigua, inicia la nueva y borra el archivo antiguo.</p>
+  <p>Para eliminar Podbalk:</p>
+  <ol>
+    <li>Desactiva <strong>Iniciar con Windows</strong> en el menú del icono.</li>
+    <li>Elige <strong>Salir</strong> en el mismo menú.</li>
+    <li>Borra el archivo descargado y la carpeta <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+  </ol>
+  <p>En la <a href="{{ '/es/privacy/' | relative_url }}#windows">política de privacidad</a> se explica qué guarda Podbalk en tu PC.</p>
 
   <h2 id="testers">Participa en la prueba para Android</h2>
   <p><strong>Podbalk 0.5.0 se está probando a través de Google Play.</strong> La aplicación todavía no es pública allí. Primero tienen que participar al menos 12 personas durante 14 días seguidos. Solo después podrá el responsable pedir a Google que la ponga a disposición de todo el mundo.</p>

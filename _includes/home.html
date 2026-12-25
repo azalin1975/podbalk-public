@@ -64,6 +64,7 @@
     <p class="dim mb-4">{{ h.look_text }}</p>
     <div class="choices" role="group" aria-label="{{ h.choose }}" hidden>
       <button type="button" aria-pressed="true">{{ h.tab1 }}</button>
+      <button type="button" aria-pressed="false">{{ h.tab4 }}</button>
       <button type="button" aria-pressed="false">{{ h.tab2 }}</button>
       <button type="button" aria-pressed="false">{{ h.tab3 }}</button>
     </div>
@@ -73,6 +74,17 @@
         <h3>{{ h.ex1 }}</h3>
         <p class="dim">{{ h.ex1_a }}</p>
         <p class="dim mb-0">{{ h.ex1_b }}</p>
+      </div>
+    </div>
+    <div class="example">
+      <figure>
+        <img class="light-only window shot" src="{{ '/assets/img/windows-app-' | append: page.lang | append: '-licht.webp' | relative_url }}" width="414" height="486" loading="lazy" alt="{{ h.alt5 }}">
+        <img class="dark-only window shot" src="{{ '/assets/img/windows-app-' | append: page.lang | append: '-donker.webp' | relative_url }}" width="414" height="486" loading="lazy" alt="{{ h.alt5 }}">
+      </figure>
+      <div>
+        <h3>{{ h.ex4 }}</h3>
+        <p class="dim">{{ h.ex4_a }}</p>
+        <p class="dim mb-0">{{ h.ex4_b }}</p>
       </div>
     </div>
     <div class="example">
@@ -101,13 +113,19 @@
   <div class="container">
     <h2 class="mb-4">{{ h.available }}</h2>
     <div class="row g-4">
-      <div class="col-md-6"><div class="topic">
+      <div class="col-lg-4"><div class="topic">
         <h3>Android</h3>
         <p><strong>{{ h.android_status }}</strong></p>
         <p>{{ h.android_needs }}</p>
         <p><a href="{{ site.data.pages[2].url[page.lang] | relative_url }}#android">{{ h.android_link }}</a></p>
       </div></div>
-      <div class="col-md-6"><div class="topic">
+      <div class="col-lg-4"><div class="topic">
+        <h3>Windows 11</h3>
+        <p><strong>{{ h.windows_status }}</strong></p>
+        <p>{{ h.windows_needs }}</p>
+        <p><a href="{{ site.data.pages[2].url[page.lang] | relative_url }}#windows">{{ h.windows_link }}</a></p>
+      </div></div>
+      <div class="col-lg-4"><div class="topic">
         <h3>Ubuntu</h3>
         <p><strong>{{ h.ubuntu_status }}</strong></p>
         <p>{{ h.ubuntu_needs }}</p>

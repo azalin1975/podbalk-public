@@ -3,12 +3,12 @@ layout: default
 key: downloads
 lang: nl
 title: "Downloads | Podbalk"
-description: "Download Podbalk voor Ubuntu als .deb-pakket en Podbalk volledig voor Android als APK, met eisen, controlegetal en uitleg."
+description: "Download Podbalk voor Ubuntu (.deb), Windows 11 (.exe) en Android (APK), met eisen, controlegetallen en uitleg."
 permalink: /downloads/
 ---
 <article class="container reading">
   <h1>Downloads</h1>
-  <p class="lead">Hier vind je Podbalk voor Ubuntu en Podbalk volledig voor Android. Voor de versie in Google Play zoeken we <a href="#testers">testers</a>.</p>
+  <p class="lead">Hier vind je Podbalk voor Ubuntu, Podbalk voor Windows 11 en Podbalk volledig voor Android. Voor de versie in Google Play zoeken we <a href="#testers">testers</a>.</p>
 
   <h2 id="ubuntu">Podbalk voor Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download het .deb-pakket</a></p>
@@ -42,6 +42,47 @@ permalink: /downloads/
   <p>Verwijderen doe je met:</p>
   <pre><code>sudo apt remove podbalk</code></pre>
   <p>Je instellingen en de laatste stand van het doosje blijven dan staan. In de <a href="{{ '/privacy/' | relative_url }}#ubuntu">privacyverklaring</a> lees je hoe je die ook wist.</p>
+
+  <h2 id="windows">Podbalk voor Windows 11</h2>
+  <p>Podbalk toont de batterij van je AirPods per 10%, met een pictogram bij de klok en een venster. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
+  <p class="notice"><strong>Deze versie kan minder dan die voor Ubuntu en Android.</strong> Niet mogelijk zijn: geluidsmodi kiezen, gespreksdetectie, de batterij per 1%, automatisch pauzeren en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden. Dat vraagt een stuurprogramma dat door Microsoft is ondertekend.</p>
+  <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download voor Windows 11</a></p>
+  <table>
+    <tbody>
+      <tr><th scope="row">Versie</th><td>{{ site.data.windows.version }}</td></tr>
+      <tr><th scope="row">Bestand</th><td><code>{{ site.data.windows.file }}</code></td></tr>
+      <tr><th scope="row">Grootte</th><td>76,1 MB (76.115.900 bytes)</td></tr>
+      <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
+      <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
+      <tr><th scope="row">Nodig</th><td>Windows 11 (64-bits, x64), op een pc met Bluetooth Low Energy</td></tr>
+      <tr><th scope="row">Getest op</th><td>Een eigen Windows 11-pc van de maker, met AirPods 5 met draadloos oplaaddoosje. Op Windows Server 2025 is alleen automatisch gecontroleerd of het programma start.</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk volgt de taal van Windows. Ondersteunt Podbalk die taal niet, dan is het in het Engels.</p>
+
+  <h3>Bestand controleren en starten</h3>
+  <p>Het bestand is niet digitaal ondertekend. Controleer daarom eerst of je het juiste bestand hebt.</p>
+  <ol>
+    <li>Zet het bestand op een vaste plek, bijvoorbeeld in een eigen map in <strong>Documenten</strong>. Podbalk wordt niet geïnstalleerd en start altijd vanaf die plek.</li>
+    <li>Open PowerShell in die map en voer dit uit:<pre><code>Get-FileHash .\{{ site.data.windows.file }}</code></pre></li>
+    <li>Vergelijk de uitkomst met de SHA-256 hierboven. Hoofdletters en kleine letters maken geen verschil. Klopt het getal niet, start het bestand dan niet.</li>
+    <li>Dubbelklik op het bestand. Waarschuwt Windows voor een onbekende uitgever en klopt de SHA-256, kies dan <strong>Meer informatie</strong> en daarna <strong>Toch uitvoeren</strong>.</li>
+    <li>Doe je AirPods in of open het doosje vlak bij je pc.</li>
+  </ol>
+  <p>Slim app-beheer (Smart App Control) van Windows kan Podbalk blokkeren. Dan werkt Podbalk op die pc niet. Laat Slim app-beheer, Secure Boot en andere beveiliging aan staan.</p>
+
+  <h3>Het pictogram bij de klok</h3>
+  <p>Zie je het pictogram niet, klik dan op het pijltje naast de klok. Sleep het pictogram naar de taakbalk om het altijd te zien. Sluit je het venster, dan blijft Podbalk bij de klok staan. Klik met de rechtermuisknop op het pictogram voor <strong>Starten met Windows</strong> en <strong>Afsluiten</strong>.</p>
+
+  <h3>Bijwerken en verwijderen op Windows</h3>
+  <p>Podbalk werkt zichzelf niet bij. Een nieuwe versie komt op deze pagina te staan. Sluit dan de oude versie af, start de nieuwe en verwijder het oude bestand.</p>
+  <p>Verwijderen doe je zo:</p>
+  <ol>
+    <li>Zet <strong>Starten met Windows</strong> uit in het menu van het pictogram.</li>
+    <li>Kies in hetzelfde menu <strong>Afsluiten</strong>.</li>
+    <li>Verwijder het gedownloade bestand en de map <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+  </ol>
+  <p>In de <a href="{{ '/privacy/' | relative_url }}#windows">privacyverklaring</a> lees je wat Podbalk op je pc bewaart.</p>
 
   <h2 id="testers">Word tester voor Android</h2>
   <p><strong>Podbalk 0.5.0 wordt nu getest via Google Play.</strong> De app is daar nog niet openbaar. Eerst moeten minstens 12 testers 14 dagen achter elkaar meedoen. Pas daarna kan de maker Google vragen om de app voor iedereen beschikbaar te maken.</p>

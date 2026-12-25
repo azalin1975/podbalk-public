@@ -3,12 +3,12 @@ layout: default
 key: downloads
 lang: de
 title: "Downloads | Podbalk"
-description: "Podbalk für Ubuntu als .deb-Paket und Podbalk volledig für Android als APK herunterladen, mit Voraussetzungen, Prüfsummen und Anleitung."
+description: "Podbalk für Ubuntu (.deb), Windows 11 (.exe) und Android (APK) herunterladen, mit Voraussetzungen, Prüfsummen und Anleitung."
 permalink: /de/downloads/
 ---
 <article class="container reading">
   <h1>Downloads</h1>
-  <p class="lead">Hier findest du Podbalk für Ubuntu und Podbalk volledig für Android. Für die Version bei Google Play suchen wir <a href="#testers">Testpersonen</a>.</p>
+  <p class="lead">Hier findest du Podbalk für Ubuntu, Podbalk für Windows 11 und Podbalk volledig für Android. Für die Version bei Google Play suchen wir <a href="#testers">Testpersonen</a>.</p>
 
   <h2 id="ubuntu">Podbalk für Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">.deb-Paket herunterladen</a></p>
@@ -42,6 +42,47 @@ permalink: /de/downloads/
   <p>Zum Entfernen führst du diesen Befehl aus:</p>
   <pre><code>sudo apt remove podbalk</code></pre>
   <p>Deine Einstellungen und der letzte Stand des Case bleiben dabei erhalten. In der <a href="{{ '/de/privacy/' | relative_url }}#ubuntu">Datenschutzerklärung</a> steht, wie du auch sie löschst.</p>
+
+  <h2 id="windows">Podbalk für Windows 11</h2>
+  <p>Podbalk zeigt den Akkustand deiner AirPods in Schritten von 10 %, mit einem Symbol neben der Uhr und einem Fenster. Hier siehst du <a href="{{ '/de/features/' | relative_url }}#windows">alle Funktionen</a>.</p>
+  <p class="notice"><strong>Diese Version kann weniger als die für Ubuntu und Android.</strong> Nicht möglich sind: Klangmodi wählen, Gesprächserkennung, Akkustand auf 1 % genau, automatische Pause und Hinweise bei niedrigem Akkustand. Windows lässt gewöhnliche Programme keine direkte Verbindung zu den AirPods herstellen. Dafür ist ein von Microsoft signierter Treiber nötig.</p>
+  <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Für Windows 11 herunterladen</a></p>
+  <table>
+    <tbody>
+      <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
+      <tr><th scope="row">Datei</th><td><code>{{ site.data.windows.file }}</code></td></tr>
+      <tr><th scope="row">Größe</th><td>76,1 MB (76.115.900 Bytes)</td></tr>
+      <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
+      <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
+      <tr><th scope="row">Voraussetzungen</th><td>Windows 11 (64 Bit, x64), auf einem PC mit Bluetooth Low Energy</td></tr>
+      <tr><th scope="row">Getestet auf</th><td>Eigener Windows-11-PC des Anbieters, mit AirPods 5 mit kabellosem Ladecase. Unter Windows Server 2025 wurde nur automatisch geprüft, ob das Programm startet.</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk richtet sich nach der Sprache von Windows. Unterstützt Podbalk diese Sprache nicht, erscheint es auf Englisch.</p>
+
+  <h3>Datei prüfen und starten</h3>
+  <p>Die Datei ist nicht digital signiert. Prüfe deshalb zuerst, ob du die richtige Datei hast.</p>
+  <ol>
+    <li>Lege die Datei an einem festen Ort ab, zum Beispiel in einem eigenen Ordner unter <strong>Dokumente</strong>. Podbalk wird nicht installiert und startet immer von dort.</li>
+    <li>Öffne PowerShell in diesem Ordner und führe Folgendes aus:<pre><code>Get-FileHash .\{{ site.data.windows.file }}</code></pre></li>
+    <li>Vergleiche das Ergebnis mit der SHA-256-Prüfsumme oben. Groß- und Kleinschreibung spielt keine Rolle. Stimmt sie nicht überein, starte die Datei nicht.</li>
+    <li>Doppelklicke auf die Datei. Warnt Windows vor einem unbekannten Herausgeber und stimmt die SHA-256-Prüfsumme, wähle <strong>Weitere Informationen</strong> und dann <strong>Trotzdem ausführen</strong>.</li>
+    <li>Setze deine AirPods ein oder öffne das Case nah an deinem PC.</li>
+  </ol>
+  <p>Smart App Control in Windows kann Podbalk blockieren. Dann funktioniert Podbalk auf diesem PC nicht. Lass Smart App Control, Secure Boot und andere Schutzfunktionen eingeschaltet.</p>
+
+  <h3>Das Symbol neben der Uhr</h3>
+  <p>Siehst du das Symbol nicht, klicke auf den Pfeil neben der Uhr. Ziehe das Symbol in die Taskleiste, damit es immer sichtbar ist. Schließt du das Fenster, bleibt Podbalk neben der Uhr. Klicke mit der rechten Maustaste auf das Symbol, um <strong>Mit Windows starten</strong> und <strong>Beenden</strong> zu sehen.</p>
+
+  <h3>Unter Windows aktualisieren und entfernen</h3>
+  <p>Podbalk aktualisiert sich nicht selbst. Neue Versionen erscheinen auf dieser Seite. Beende dann die alte Version, starte die neue und lösche die alte Datei.</p>
+  <p>So entfernst du Podbalk:</p>
+  <ol>
+    <li>Schalte <strong>Mit Windows starten</strong> im Menü des Symbols aus.</li>
+    <li>Wähle im selben Menü <strong>Beenden</strong>.</li>
+    <li>Lösche die heruntergeladene Datei und den Ordner <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+  </ol>
+  <p>In der <a href="{{ '/de/privacy/' | relative_url }}#windows">Datenschutzerklärung</a> steht, was Podbalk auf deinem PC speichert.</p>
 
   <h2 id="testers">Podbalk für Android mittesten</h2>
   <p><strong>Podbalk 0.5.0 wird gerade über Google Play getestet.</strong> Die App ist dort noch nicht öffentlich. Zuerst müssen mindestens 12 Personen 14 Tage am Stück mittesten. Erst danach kann der Anbieter bei Google beantragen, die App für alle verfügbar zu machen.</p>
