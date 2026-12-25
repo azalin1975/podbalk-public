@@ -3,17 +3,17 @@ layout: default
 key: privacy
 lang: es
 title: "Política de privacidad | Podbalk"
-description: "Qué datos utiliza Podbalk en Android y Ubuntu, dónde están, cómo borrarlos y qué mide este sitio web."
+description: "Qué datos utiliza Podbalk en Android, Ubuntu y Windows, dónde están, cómo borrarlos y qué mide este sitio web."
 permalink: /es/privacy/
 ---
 <article class="container reading">
   <h1>Política de privacidad</h1>
-  <p class="dim">Versión 9, vigente desde el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
+  <p class="dim">Versión 10, vigente desde el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
   <div class="summary">
   <p><strong>En pocas palabras</strong></p>
   <ul>
     <li>Podbalk no envía datos a su responsable ni a terceros.</li>
-    <li>Podbalk guarda la última lectura de tus AirPods y la duración aprendida de la batería en tu propio dispositivo. En Ubuntu se añaden un ajuste y la dirección Bluetooth de tus AirPods.</li>
+    <li>Podbalk guarda la última lectura de tus AirPods y la duración aprendida de la batería en tu propio dispositivo. En Ubuntu se añaden un ajuste y la dirección Bluetooth de tus AirPods. En Windows, Podbalk solo guarda la última lectura.</li>
     <li>No necesitas cuenta. No hay publicidad y la aplicación no contiene herramientas de análisis.</li>
     <li>Las aplicaciones para Android no utilizan tu ubicación.</li>
     <li>Este sitio web cuenta las páginas vistas sin cookies.</li>
@@ -24,6 +24,7 @@ permalink: /es/privacy/
       <li><a href="#wie">Quién es responsable</a></li>
       <li><a href="#android">Android</a></li>
       <li><a href="#ubuntu">Ubuntu</a></li>
+      <li><a href="#windows">Windows</a></li>
       <li><a href="#koppelingen">Enlaces en las aplicaciones</a></li>
       <li><a href="#website">Este sitio web</a></li>
       <li><a href="#contact">Si te pones en contacto</a></li>
@@ -36,7 +37,7 @@ permalink: /es/privacy/
   </nav>
 
   <h2 id="wie">Quién es responsable</h2>
-  <p>Alex van Niel desarrolla y publica Podbalk, es responsable de la aplicación y atiende las preguntas sobre privacidad. Esta política se aplica a la aplicación para Android <strong>Podbalk</strong> (<code>nl.podbalk</code>) de Google Play, a la aplicación para Android <strong>Podbalk volledig</strong> (<code>nl.podbalk.volledig</code>) de este sitio web, a Podbalk para Ubuntu y a este sitio web.</p>
+  <p>Alex van Niel desarrolla y publica Podbalk, es responsable de la aplicación y atiende las preguntas sobre privacidad. Esta política se aplica a la aplicación para Android <strong>Podbalk</strong> (<code>nl.podbalk</code>) de Google Play, a la aplicación para Android <strong>Podbalk volledig</strong> (<code>nl.podbalk.volledig</code>) de este sitio web, a Podbalk para Ubuntu, a Podbalk para Windows y a este sitio web.</p>
   <p>Envía tu pregunta o solicitud sobre privacidad a <a href="mailto:alexvanniel@gmail.com">alexvanniel@gmail.com</a>.</p>
   <p>También puedes enviar preguntas generales y errores en <a href="https://github.com/azalin1975/podbalk-public/issues">la página de incidencias de GitHub</a>. Para ello necesitas una cuenta de GitHub. Las incidencias son públicas, así que no incluyas datos privados.</p>
 
@@ -130,8 +131,38 @@ permalink: /es/privacy/
   <h3>Borrado</h3>
   <p>Si desinstalas Podbalk, los dos archivos permanecen. Después, borra tú las carpetas <code>~/.config/podbalk</code> y <code>~/.local/state/podbalk</code>.</p>
 
+  <h2 id="windows">Windows</h2>
+  <p>En Windows 11, Podbalk es un único programa con un icono junto al reloj. No se conecta a tus AirPods, sino que escucha la breve señal Bluetooth que emiten ellos mismos. Podbalk no establece por sí mismo ninguna conexión a Internet.</p>
+
+  <h3>Qué recibe y lee Podbalk</h3>
+  <ul>
+    <li><strong>Señales Bluetooth.</strong> Podbalk recibe señales de los dispositivos Apple cercanos y solo utiliza las de los AirPods. El resto se ignora de inmediato y no se guarda. Con la ventana abierta, Podbalk escucha de forma continua. En segundo plano escucha unos 8 segundos cada medio minuto.</li>
+    <li><strong>Modelos vinculados.</strong> Podbalk lee en el Registro de Windows qué números de modelo de Apple están vinculados a tu PC. Así ignora los AirPods de otro modelo. Estos números solo permanecen en la memoria de trabajo.</li>
+    <li><strong>Claro u oscuro.</strong> Podbalk lee si Windows usa el modo claro u oscuro, para los colores del icono y de la ventana.</li>
+  </ul>
+
+  <h3>Qué datos se guardan</h3>
+  <table>
+    <thead><tr><th scope="col">Lugar</th><th scope="col">Contenido</th><th scope="col">Cuánto tiempo</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Contenido">La última lectura: código del modelo, batería izquierda, derecha y del estuche, si se están cargando, si llevas puestos los AirPods, intensidad de la señal, y la hora de la última lectura y de la medición del estuche</td><td data-label="Cuánto tiempo">Una lectura nueva sustituye a la anterior. El archivo permanece hasta que lo borres.</td></tr>
+      <tr><th scope="row">Registro de tu cuenta de usuario, solo si <strong>Iniciar con Windows</strong> está activado</th><td data-label="Contenido">La ubicación del programa en tu PC. Puede incluir tu nombre de usuario.</td><td data-label="Cuánto tiempo">Hasta que desactives <strong>Iniciar con Windows</strong></td></tr>
+      <tr><th scope="row"><code>%TEMP%\.net</code></th><td data-label="Contenido">Partes del propio programa que se descomprimen al iniciarlo. No contienen datos sobre ti ni sobre tus AirPods.</td><td data-label="Cuánto tiempo">Hasta que tú o Windows las borréis</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk no guarda la dirección Bluetooth, el número de serie ni el nombre de tus AirPods y no crea ningún historial.</p>
+
+  <h3>Los AirPods de otras personas</h3>
+  <p>Podbalk utiliza la señal más fuerte y omite las débiles. Si la señal de los AirPods de otra persona es la más fuerte, esa lectura puede guardarse en tu PC como la última. Esto no ocurre si esos AirPods son de un modelo distinto al de los que están vinculados a tu PC. Podbalk no guarda de qué dispositivo procedía la señal.</p>
+
+  <h3>Comprobación de Windows</h3>
+  <p>Windows puede hacer que Microsoft compruebe un programa descargado. En ese caso, Microsoft trata datos conforme a la <a href="https://privacy.microsoft.com/es-es/privacystatement">declaración de privacidad de Microsoft</a>.</p>
+
+  <h3>Borrado</h3>
+  <p>Desactiva <strong>Iniciar con Windows</strong> y cierra Podbalk desde el menú del icono. Después, borra el programa y la carpeta <code>%LOCALAPPDATA%\Podbalk</code>. En <code>%TEMP%\.net</code> también puedes eliminar la carpeta cuyo nombre empieza por <code>podbalk</code>.</p>
+
   <h2 id="koppelingen">Enlaces en las aplicaciones</h2>
-  <p>Desde Android 0.5.0 y Ubuntu 1.3.0, Podbalk tiene una pantalla «Acerca de Podbalk». Contiene enlaces a este sitio web, a esta política de privacidad y a la página de incidencias en GitHub. En Ubuntu también hay un enlace a LibrePods.</p>
+  <p>Desde Android 0.5.0 y Ubuntu 1.3.0, y en todas las versiones para Windows, Podbalk tiene una pantalla «Acerca de Podbalk». Contiene enlaces a este sitio web, a esta política de privacidad y a la página de incidencias en GitHub. En Ubuntu y Windows también hay un enlace a LibrePods.</p>
   <p>Se abren en tu navegador, y solo cuando los tocas o haces clic en ellos. Podbalk no envía con ellos ningún dato sobre ti ni sobre tus AirPods. Lo que ocurre después se explica en <a href="#website">Este sitio web</a> y <a href="#contact">Si te pones en contacto</a>.</p>
 
   <h2 id="website">Este sitio web</h2>
@@ -171,7 +202,7 @@ permalink: /es/privacy/
   <p>Podbalk no vende ni comparte datos. Solo si te <a href="#testers">inscribes en la prueba</a>, el responsable facilita tu dirección de correo a Google. La aplicación no tiene cuenta, publicidad, herramientas de análisis ni compras. No se crean perfiles ni hay decisiones automatizadas.</p>
 
   <h2 id="beveiliging">Seguridad</h2>
-  <p>En Android, el sistema protege el almacenamiento de la aplicación frente a otras aplicaciones. En Ubuntu, los archivos están en tu carpeta personal. Podbalk no los cifra por separado. Como Podbalk no envía nada al responsable, tampoco hay datos de la aplicación en ningún servidor del responsable.</p>
+  <p>En Android, el sistema protege el almacenamiento de la aplicación frente a otras aplicaciones. En Ubuntu, los archivos están en tu carpeta personal. En Windows, el archivo está en la carpeta de tu propia cuenta de usuario. Podbalk no cifra los archivos por separado. Como Podbalk no envía nada al responsable, tampoco hay datos de la aplicación en ningún servidor del responsable.</p>
 
   <h2 id="kinderen">Menores</h2>
   <p>Podbalk es una herramienta general y no se dirige especialmente a menores. El responsable no recibe datos de nadie a través de la aplicación, así que tampoco de menores.</p>
@@ -186,6 +217,7 @@ permalink: /es/privacy/
   <table>
     <thead><tr><th scope="col">Fecha</th><th scope="col">Cambio</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 10: se añade Podbalk para Windows 11</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 9: inscripción en la prueba de la aplicación para Android</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 8: Android aprende cuánto dura una carga completa, y enlaces en «Acerca de Podbalk»</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 7: una sola sección para las dos aplicaciones de Android, porque la de Google Play tendrá las mismas funciones</td></tr>
