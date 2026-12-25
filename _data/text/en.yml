@@ -29,7 +29,7 @@ home:
   battery: Battery level for each part
   battery_text: See the left and right AirPod and the case separately. Green means a part is charging, red means it has 20% or less left.
   time: Estimated listening time
-  time_text: Know whether your AirPods will last the train ride. On Ubuntu, Podbalk learns from your own use. On Android, the estimate is based on Apple’s figures.
+  time_text: Know whether your AirPods will last the train ride. Podbalk starts with Apple’s figures or an estimate and then learns from your own use. On Android, this needs a direct connection.
   sound: Sound controls
   sound_text: Choose noise cancellation, transparency, adaptive or off, on Ubuntu and on Android. On Ubuntu, your music can also pause when you take an AirPod out.
   look: A look inside the app
@@ -54,7 +54,7 @@ home:
   available: Availability
   android_status: Available as an APK. Coming soon to Google Play.
   android_needs: For Android 12 or later, on a device with Bluetooth Low Energy.
-  ubuntu_status: Version 1.2.1 is available.
+  ubuntu_status: Version 1.3.0 is available.
   ubuntu_needs: Podbalk is made for Ubuntu 25.04 or later, with GNOME 48, 49 or 50.
   ubuntu_link: Go to the download
   faq: Good to know

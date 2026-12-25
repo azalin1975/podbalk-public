@@ -29,7 +29,7 @@ home:
   battery: La batería de cada parte
   battery_text: Ves por separado el izquierdo, el derecho y el estuche. El verde indica que se está cargando y el rojo, que queda un 20 % o menos.
   time: Tiempo de escucha estimado
-  time_text: Comprueba si te durarán todo el viaje en tren. En Ubuntu, Podbalk aprende de tu propio consumo. En Android, la estimación se basa en las cifras de Apple.
+  time_text: Comprueba si te durarán todo el viaje en tren. Podbalk parte de las cifras de Apple o de una estimación y después aprende de tu propio consumo. En Android hace falta para ello una conexión directa.
   sound: Control del sonido
   sound_text: Elige cancelación de ruido, transparencia, adaptativo o desactivado, en Ubuntu y en Android. En Ubuntu, la música también puede pausarse cuando te quitas un AirPod.
   look: Un vistazo a la aplicación
@@ -54,7 +54,7 @@ home:
   available: Disponibilidad
   android_status: Disponible como APK. Próximamente también en Google Play.
   android_needs: Para Android 12 o posterior, en un dispositivo con Bluetooth Low Energy.
-  ubuntu_status: La versión 1.2.1 está disponible.
+  ubuntu_status: La versión 1.3.0 está disponible.
   ubuntu_needs: Podbalk está hecho para Ubuntu 25.04 o posterior, con GNOME 48, 49 o 50.
   ubuntu_link: Ir a la descarga
   faq: Conviene saber

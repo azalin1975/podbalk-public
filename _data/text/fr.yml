@@ -29,7 +29,7 @@ home:
   battery: La batterie de chaque élément
   battery_text: Vous voyez séparément la gauche, la droite et le boîtier. Le vert indique qu’un élément est en charge, le rouge qu’il reste 20 % ou moins.
   time: Temps d’écoute estimé
-  time_text: Sachez si vos AirPods tiendront pendant tout le trajet en train. Sur Ubuntu, Podbalk apprend de votre propre utilisation. Sur Android, l’estimation repose sur les chiffres d’Apple.
+  time_text: Sachez si vos AirPods tiendront pendant tout le trajet en train. Podbalk part des chiffres d’Apple ou d’une estimation, puis apprend de votre propre utilisation. Sur Android, il faut pour cela une connexion directe.
   sound: Réglage du son
   sound_text: Choisissez réduction du bruit, transparence, adaptatif ou désactivé, sur Ubuntu et sur Android. Sur Ubuntu, la musique peut aussi se mettre en pause quand vous retirez un AirPod.
   look: Aperçu de l’application
@@ -54,7 +54,7 @@ home:
   available: Disponibilité
   android_status: Disponible en APK. Bientôt aussi sur Google Play.
   android_needs: Pour Android 12 ou version ultérieure, sur un appareil doté du Bluetooth Low Energy.
-  ubuntu_status: La version 1.2.1 est disponible.
+  ubuntu_status: La version 1.3.0 est disponible.
   ubuntu_needs: Podbalk est conçu pour Ubuntu 25.04 ou version ultérieure, avec GNOME 48, 49 ou 50.
   ubuntu_link: Aller au téléchargement
   faq: Bon à savoir

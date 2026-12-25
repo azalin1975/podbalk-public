@@ -27,7 +27,7 @@ home:
   battery: Batterij per onderdeel
   battery_text: Je ziet links, rechts en het doosje apart. Groen betekent dat het onderdeel laadt, rood dat er 20% of minder over is.
   time: Geschatte luistertijd
-  time_text: Weet of je de treinreis nog haalt. Op Ubuntu leert Podbalk van je eigen verbruik. Op Android zie je een schatting op basis van de opgave van Apple.
+  time_text: Weet of je de treinreis nog haalt. Podbalk begint met de opgave van Apple of een schatting en leert daarna van je eigen verbruik. Op Android gebeurt dat met een rechtstreekse verbinding.
   sound: Geluid bedienen
   sound_text: Kies ruisonderdrukking, transparantie, adaptief of uit, op Ubuntu en op Android. Op Ubuntu pauzeert je muziek ook als je een oortje uitdoet.
   look: Een kijkje in de app
@@ -65,7 +65,7 @@ home:
   support_text: Podbalk begon als hulpmiddel voor eigen gebruik. Heb je er iets aan, dan kun je een bijdrage geven via Ko-fi. Dat is vrijwillig en je krijgt er geen extra functies voor.
   download: Downloaden
   features: Bekijk de functies
-  ubuntu_status: Versie 1.2.1 is beschikbaar.
+  ubuntu_status: Versie 1.3.0 is beschikbaar.
   ubuntu_link: Naar de download
   a4: Nee. De Android-apps vragen geen internetrecht en de Ubuntu-versie maakt geen internetverbinding.
   a4_link: Lees de privacyverklaring.
