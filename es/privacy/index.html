@@ -8,12 +8,12 @@ permalink: /es/privacy/
 ---
 <article class="container reading">
   <h1>Política de privacidad</h1>
-  <p class="dim">Versión 10, vigente desde el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
+  <p class="dim">Versión 11, vigente desde el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
   <div class="summary">
   <p><strong>En pocas palabras</strong></p>
   <ul>
     <li>Podbalk no envía datos a su responsable ni a terceros.</li>
-    <li>Podbalk guarda la última lectura de tus AirPods y la duración aprendida de la batería en tu propio dispositivo. En Ubuntu se añaden un ajuste y la dirección Bluetooth de tus AirPods. En Windows, Podbalk solo guarda la última lectura.</li>
+    <li>Podbalk guarda la última lectura de tus AirPods y la duración aprendida de la batería en tu propio dispositivo. En Ubuntu se añaden un ajuste y la dirección Bluetooth de tus AirPods. En Windows, Podbalk solo guarda la última lectura y tus ajustes.</li>
     <li>No necesitas cuenta. No hay publicidad y la aplicación no contiene herramientas de análisis.</li>
     <li>Las aplicaciones para Android no utilizan tu ubicación.</li>
     <li>Este sitio web cuenta las páginas vistas sin cookies.</li>
@@ -136,17 +136,23 @@ permalink: /es/privacy/
 
   <h3>Qué recibe y lee Podbalk</h3>
   <ul>
-    <li><strong>Señales Bluetooth.</strong> Podbalk recibe señales de los dispositivos Apple cercanos y solo utiliza las de los AirPods. El resto se ignora de inmediato y no se guarda. Con la ventana abierta, Podbalk escucha de forma continua. En segundo plano escucha unos 8 segundos cada medio minuto.</li>
+    <li><strong>Señales Bluetooth.</strong> Podbalk recibe señales de los dispositivos Apple cercanos y solo utiliza las de los AirPods. El resto se ignora de inmediato y no se guarda. Con la ventana abierta, Podbalk escucha de forma continua. En segundo plano escucha unos 8 segundos cada medio minuto. Si <strong>Pausar al quitártelos</strong> está activado, Podbalk también escucha de forma continua mientras suena música en tus AirPods o espera para reanudarla.</li>
     <li><strong>Modelos vinculados.</strong> Podbalk lee en el Registro de Windows qué números de modelo de Apple están vinculados a tu PC. Así ignora los AirPods de otro modelo. Estos números solo permanecen en la memoria de trabajo.</li>
+    <li><strong>AirPods vinculados.</strong> Para <strong>Pausar al quitártelos</strong>, Podbalk lee también en el Registro el número de dispositivo (ContainerID) de tus AirPods vinculados. Así ve si tus AirPods son la salida de sonido de Windows. El número solo permanece en la memoria de trabajo. Las claves del Registro que contienen este número llevan la dirección Bluetooth en su nombre. Podbalk no utiliza ni guarda esa dirección.</li>
     <li><strong>Claro u oscuro.</strong> Podbalk lee si Windows usa el modo claro u oscuro, para los colores del icono y de la ventana.</li>
   </ul>
+
+  <h3>Pausar al quitártelos</h3>
+  <p>Desde la versión 1.1.0, Podbalk puede pausar tu música cuando te quitas un AirPod y reanudarla si te lo vuelves a poner en un plazo de diez minutos. Está activado de forma predeterminada. Se desactiva con la casilla de la parte inferior de la ventana.</p>
+  <p>Para ello, Podbalk pregunta a Windows qué reproductores hay y si están reproduciendo algo, y los pausa o reanuda. Podbalk no pide el título, el artista ni el nombre del reproductor y no guarda nada al respecto.</p>
 
   <h3>Qué datos se guardan</h3>
   <table>
     <thead><tr><th scope="col">Lugar</th><th scope="col">Contenido</th><th scope="col">Cuánto tiempo</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Contenido">La última lectura: código del modelo, batería izquierda, derecha y del estuche, si se están cargando, si llevas puestos los AirPods, intensidad de la señal, y la hora de la última lectura y de la medición del estuche</td><td data-label="Cuánto tiempo">Una lectura nueva sustituye a la anterior. El archivo permanece hasta que lo borres.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Contenido">La última lectura: código del modelo, batería izquierda, derecha y del estuche, si se están cargando, si llevas puestos los AirPods, intensidad de la señal, qué hacen los AirPods (por ejemplo, reproducir audio o una llamada), si la tapa del estuche está abierta, y la hora de la última lectura y de la medición del estuche</td><td data-label="Cuánto tiempo">Una lectura nueva sustituye a la anterior. El archivo permanece hasta que lo borres.</td></tr>
       <tr><th scope="row">Registro de tu cuenta de usuario, solo si <strong>Iniciar con Windows</strong> está activado</th><td data-label="Contenido">La ubicación del programa en tu PC. Puede incluir tu nombre de usuario.</td><td data-label="Cuánto tiempo">Hasta que desactives <strong>Iniciar con Windows</strong></td></tr>
+      <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Podbalk</code> en el Registro, solo si cambias <strong>Pausar al quitártelos</strong></th><td data-label="Contenido">Si <strong>Pausar al quitártelos</strong> está activado (<code>EarPause</code>)</td><td data-label="Cuánto tiempo">Hasta que borres la clave</td></tr>
       <tr><th scope="row"><code>%TEMP%\.net</code></th><td data-label="Contenido">Partes del propio programa que se descomprimen al iniciarlo. No contienen datos sobre ti ni sobre tus AirPods.</td><td data-label="Cuánto tiempo">Hasta que tú o Windows las borréis</td></tr>
     </tbody>
   </table>
@@ -159,7 +165,7 @@ permalink: /es/privacy/
   <p>Windows puede hacer que Microsoft compruebe un programa descargado. En ese caso, Microsoft trata datos conforme a la <a href="https://privacy.microsoft.com/es-es/privacystatement">declaración de privacidad de Microsoft</a>.</p>
 
   <h3>Borrado</h3>
-  <p>Desactiva <strong>Iniciar con Windows</strong> y cierra Podbalk desde el menú del icono. Después, borra el programa y la carpeta <code>%LOCALAPPDATA%\Podbalk</code>. En <code>%TEMP%\.net</code> también puedes eliminar la carpeta cuyo nombre empieza por <code>podbalk</code>.</p>
+  <p>Desactiva <strong>Iniciar con Windows</strong> y cierra Podbalk desde el menú del icono. Después, borra el programa y la carpeta <code>%LOCALAPPDATA%\Podbalk</code>. Si alguna vez has cambiado <strong>Pausar al quitártelos</strong>, borra también la clave <code>HKEY_CURRENT_USER\Software\Podbalk</code> con el Editor del Registro. En <code>%TEMP%\.net</code> también puedes eliminar la carpeta cuyo nombre empieza por <code>podbalk</code>.</p>
 
   <h2 id="koppelingen">Enlaces en las aplicaciones</h2>
   <p>Desde Android 0.5.0 y Ubuntu 1.3.0, y en todas las versiones para Windows, Podbalk tiene una pantalla «Acerca de Podbalk». Contiene enlaces a este sitio web, a esta política de privacidad y a la página de incidencias en GitHub. En Ubuntu y Windows también hay un enlace a LibrePods.</p>
@@ -217,6 +223,7 @@ permalink: /es/privacy/
   <table>
     <thead><tr><th scope="col">Fecha</th><th scope="col">Cambio</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 11: Podbalk 1.1.0 para Windows, con pausa al quitártelos, actividad y tapa</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 10: se añade Podbalk para Windows 11</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 9: inscripción en la prueba de la aplicación para Android</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 8: Android aprende cuánto dura una carga completa, y enlaces en «Acerca de Podbalk»</td></tr>

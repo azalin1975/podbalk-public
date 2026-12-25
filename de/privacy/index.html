@@ -8,12 +8,12 @@ permalink: /de/privacy/
 ---
 <article class="container reading">
   <h1>Datenschutzerklärung</h1>
-  <p class="dim">Version 10, gültig ab <time datetime="2026-12-25">25. Dezember 2026</time></p>
+  <p class="dim">Version 11, gültig ab <time datetime="2026-12-25">25. Dezember 2026</time></p>
   <div class="summary">
   <p><strong>Kurz gesagt</strong></p>
   <ul>
     <li>Podbalk sendet keine Daten an den Anbieter oder an andere.</li>
-    <li>Podbalk speichert den letzten Stand deiner AirPods und die gelernte Akkulaufzeit auf deinem eigenen Gerät. Unter Ubuntu kommen eine Einstellung und die Bluetooth-Adresse deiner AirPods hinzu. Unter Windows speichert Podbalk nur den letzten Stand.</li>
+    <li>Podbalk speichert den letzten Stand deiner AirPods und die gelernte Akkulaufzeit auf deinem eigenen Gerät. Unter Ubuntu kommen eine Einstellung und die Bluetooth-Adresse deiner AirPods hinzu. Unter Windows speichert Podbalk nur den letzten Stand und deine Einstellungen.</li>
     <li>Du brauchst kein Konto. Es gibt keine Werbung und die App enthält keine Analysedienste.</li>
     <li>Die Android-Apps nutzen deinen Standort nicht.</li>
     <li>Diese Website zählt Seitenaufrufe ohne Cookies.</li>
@@ -136,17 +136,23 @@ permalink: /de/privacy/
 
   <h3>Was Podbalk empfängt und liest</h3>
   <ul>
-    <li><strong>Bluetooth-Signale.</strong> Podbalk empfängt Signale von Apple-Geräten in der Nähe und nutzt nur die von AirPods. Der Rest wird sofort ignoriert und nicht gespeichert. Bei geöffnetem Fenster hört Podbalk durchgehend zu, im Hintergrund etwa 8 Sekunden pro halbe Minute.</li>
+    <li><strong>Bluetooth-Signale.</strong> Podbalk empfängt Signale von Apple-Geräten in der Nähe und nutzt nur die von AirPods. Der Rest wird sofort ignoriert und nicht gespeichert. Bei geöffnetem Fenster hört Podbalk durchgehend zu, im Hintergrund etwa 8 Sekunden pro halbe Minute. Ist <strong>Pause beim Herausnehmen</strong> eingeschaltet, hört Podbalk auch durchgehend zu, solange Musik auf deinen AirPods läuft oder Podbalk darauf wartet, sie fortzusetzen.</li>
     <li><strong>Gekoppelte Modelle.</strong> Podbalk liest in der Windows-Registrierung, welche Modellnummern von Apple mit deinem PC gekoppelt sind. So ignoriert es AirPods eines anderen Modells. Diese Modellnummern bleiben nur im Arbeitsspeicher.</li>
+    <li><strong>Gekoppelte AirPods.</strong> Für <strong>Pause beim Herausnehmen</strong> liest Podbalk in der Registrierung auch die Gerätenummer (ContainerID) deiner gekoppelten AirPods. So erkennt es, ob deine AirPods die Tonausgabe von Windows sind. Die Nummer bleibt nur im Arbeitsspeicher. Die Registrierungsschlüssel mit dieser Nummer enthalten die Bluetooth-Adresse in ihrem Namen. Podbalk nutzt und speichert diese Adresse nicht.</li>
     <li><strong>Hell oder dunkel.</strong> Podbalk liest, ob Windows den hellen oder dunklen Modus verwendet, für die Farben von Symbol und Fenster.</li>
   </ul>
+
+  <h3>Pause beim Herausnehmen</h3>
+  <p>Ab Version 1.1.0 kann Podbalk deine Musik pausieren, wenn du einen AirPod herausnimmst, und sie fortsetzen, wenn du ihn innerhalb von zehn Minuten wieder einsetzt. Das ist standardmäßig eingeschaltet. Du schaltest es mit dem Kästchen unten im Fenster aus.</p>
+  <p>Dafür fragt Podbalk Windows, welche Mediaplayer es gibt und ob sie etwas abspielen, und pausiert sie oder setzt sie fort. Podbalk fragt weder Titel noch Interpret oder Namen des Players ab und speichert nichts darüber.</p>
 
   <h3>Welche Daten gespeichert werden</h3>
   <table>
     <thead><tr><th scope="col">Ort</th><th scope="col">Inhalt</th><th scope="col">Wie lange</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Inhalt">Der letzte Stand: Modellcode, Akkustand links, rechts und Case, ob sie laden, ob die AirPods im Ohr sind, Signalstärke sowie der Zeitpunkt des letzten Stands und der Case-Messung</td><td data-label="Wie lange">Ein neuer Stand ersetzt den vorherigen. Die Datei bleibt, bis du sie löschst.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Inhalt">Der letzte Stand: Modellcode, Akkustand links, rechts und Case, ob sie laden, ob die AirPods im Ohr sind, Signalstärke, was die AirPods tun (zum Beispiel Ton wiedergeben oder ein Gespräch), ob der Case-Deckel offen ist, sowie der Zeitpunkt des letzten Stands und der Case-Messung</td><td data-label="Wie lange">Ein neuer Stand ersetzt den vorherigen. Die Datei bleibt, bis du sie löschst.</td></tr>
       <tr><th scope="row">Registrierung deines Benutzerkontos, nur wenn <strong>Mit Windows starten</strong> eingeschaltet ist</th><td data-label="Inhalt">Der Speicherort des Programms auf deinem PC. Darin kann dein Benutzername vorkommen.</td><td data-label="Wie lange">Bis du <strong>Mit Windows starten</strong> ausschaltest</td></tr>
+      <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Podbalk</code> in der Registrierung, erst wenn du <strong>Pause beim Herausnehmen</strong> änderst</th><td data-label="Inhalt">Ob <strong>Pause beim Herausnehmen</strong> eingeschaltet ist (<code>EarPause</code>)</td><td data-label="Wie lange">Bis du den Schlüssel löschst</td></tr>
       <tr><th scope="row"><code>%TEMP%\.net</code></th><td data-label="Inhalt">Teile des Programms selbst, die beim Start entpackt werden. Sie enthalten keine Daten über dich oder deine AirPods.</td><td data-label="Wie lange">Bis du oder Windows sie aufräumt</td></tr>
     </tbody>
   </table>
@@ -159,7 +165,7 @@ permalink: /de/privacy/
   <p>Windows kann ein heruntergeladenes Programm von Microsoft prüfen lassen. Microsoft verarbeitet dabei Daten gemäß der <a href="https://privacy.microsoft.com/de-de/privacystatement">Datenschutzerklärung von Microsoft</a>.</p>
 
   <h3>Löschen</h3>
-  <p>Schalte <strong>Mit Windows starten</strong> aus und beende Podbalk über das Menü des Symbols. Lösche danach das Programm und den Ordner <code>%LOCALAPPDATA%\Podbalk</code>. In <code>%TEMP%\.net</code> kannst du auch den Ordner entfernen, dessen Name mit <code>podbalk</code> beginnt.</p>
+  <p>Schalte <strong>Mit Windows starten</strong> aus und beende Podbalk über das Menü des Symbols. Lösche danach das Programm und den Ordner <code>%LOCALAPPDATA%\Podbalk</code>. Hast du <strong>Pause beim Herausnehmen</strong> einmal geändert, lösche im Registrierungs-Editor auch den Schlüssel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kannst du auch den Ordner entfernen, dessen Name mit <code>podbalk</code> beginnt.</p>
 
   <h2 id="koppelingen">Links in den Apps</h2>
   <p>Ab Android 0.5.0 und Ubuntu 1.3.0 sowie in jeder Version für Windows hat Podbalk eine Ansicht „Über Podbalk“. Sie enthält Links zu dieser Website, dieser Datenschutzerklärung und der Issues-Seite bei GitHub. Unter Ubuntu und Windows gibt es dort auch einen Link zu LibrePods.</p>
@@ -217,6 +223,7 @@ permalink: /de/privacy/
   <table>
     <thead><tr><th scope="col">Datum</th><th scope="col">Änderung</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 11: Podbalk 1.1.0 für Windows, mit Pause beim Herausnehmen, Aktivität und Deckel</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 10: Podbalk für Windows 11 hinzugefügt</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 9: Anmeldung zum Test der Android-App</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 8: Android lernt, wie lange eine volle Ladung reicht, und Links in „Über Podbalk“</td></tr>
