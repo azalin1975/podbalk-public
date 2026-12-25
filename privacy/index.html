@@ -8,7 +8,7 @@ permalink: /privacy/
 ---
 <article class="container reading">
   <h1>Privacyverklaring</h1>
-  <p class="dim">Versie 12, geldig vanaf <time datetime="2026-12-25">25 december 2026</time></p>
+  <p class="dim">Versie 13, geldig vanaf <time datetime="2026-12-25">25 december 2026</time></p>
 
   <div class="summary">
     <p><strong>In het kort</strong></p>
@@ -78,6 +78,12 @@ permalink: /privacy/
     <li><strong>Leren van je verbruik.</strong> Vanaf versie 0.5.0 leert de app bij AirPods 5 met draadloos oplaaddoosje hoelang een volle lading meegaat. Zolang de app rechtstreeks verbinding met je AirPods maakt of heeft, kijkt hij daarvoor of er media, een spel of geluid van onbekende soort speelt. Android meldt alleen dat er geluid speelt en van welke soort, niet uit welke app. Podbalk hoort of bewaart het geluid niet en bewaart niet wanneer je luistert. Hiervoor is geen extra recht nodig.</li>
   </ul>
 
+  <h3 id="sleutel-android">Sleutel voor Windows opslaan</h3>
+  <p>Vanaf versie 0.6.0 kun je een sleutelbestand opslaan als de app rechtstreeks met je AirPods verbonden is. Daarmee toont Podbalk op Windows de batterij per 1%. De app vraagt de twee sleutels pas bij je AirPods op als je na de uitleg op <strong>Opslaan</strong> tikt. Ze staan daarna alleen in het werkgeheugen, tot het bestand is geschreven of je annuleert. De app bewaart ze zelf niet en verstuurt niets.</p>
+  <p>De ene sleutel herkent het wisselende Bluetooth-adres van je AirPods, de andere ontsleutelt de batterij in hun signaal. Je kiest zelf waar het bestand komt. De app krijgt alleen toegang tot dat ene bestand. Het bestand is niet versleuteld. Andere apps met toegang tot dezelfde map kunnen het mogelijk lezen.</p>
+  <p class="notice"><strong>Kies een map op je toestel zelf.</strong> Kies je een cloudmap, zoals Google Drive, dan komt het bestand bij die dienst terecht. Deel het met niemand: wie het heeft, kan je AirPods in de buurt herkennen en hun batterij aflezen. Verwijder het op je telefoon en op je Windows-pc als je het hebt overgezet.</p>
+  <p>Dit geldt voor beide Android-apps. In Google Play kan een nieuwe versie later verschijnen dan op deze website.</p>
+
   <h3>AirPods van anderen</h3>
   <p>Het signaal van AirPods is voor elk Bluetooth-apparaat in de buurt te ontvangen. Podbalk kan daarom ook het signaal van andermans AirPods opvangen. De app gebruikt het sterkste signaal en slaat zwakke signalen over. Is het signaal van een ander het sterkst, dan staat die stand als laatste stand op je toestel, tot je eigen AirPods weer worden opgevangen. Podbalk bewaart daarbij niet van welk apparaat het signaal kwam. Met een rechtstreekse verbinding gebruikt de app dit signaal niet.</p>
 
@@ -99,6 +105,7 @@ permalink: /privacy/
   <h3>Back-up en wissen</h3>
   <p>De gegevens staan in de eigen opslag van de app. Back-up is uitgezet, dus ze gaan niet mee in de cloudback-up van Android. Zet je alles rechtstreeks over naar een nieuw toestel, dan kunnen sommige fabrikanten de gegevens van de app toch meenemen.</p>
   <p>Je wist alles via de instellingen van Android: open <strong>Apps → Podbalk (of Podbalk volledig) → Opslag</strong> en kies <strong>Gegevens wissen</strong>. De precieze namen verschillen per toestel. Als je de app verwijdert, verwijdert Android de gegevens ook.</p>
+  <p>Een <a href="#sleutel-android">sleutelbestand</a> dat je hebt opgeslagen, blijft staan. Verwijder dat zelf.</p>
 
   <h3>Google Play zelf</h3>
   <p>Installeer je Podbalk via Google Play, dan verwerkt Google gegevens om de app te leveren en bij te werken. Google kan de maker ook statistieken en technische foutmeldingen over de app tonen, afhankelijk van wat je op je toestel met Google deelt. Die komen van Google en niet uit code in Podbalk. Lees het <a href="https://policies.google.com/privacy?hl=nl">privacybeleid van Google</a>.</p>
@@ -175,7 +182,7 @@ permalink: /privacy/
   <p>Windows kan een gedownload programma laten controleren door Microsoft. Microsoft verwerkt daarbij gegevens volgens de <a href="https://privacy.microsoft.com/nl-nl/privacystatement">privacyverklaring van Microsoft</a>.</p>
 
   <h3>Wissen</h3>
-  <p>Zet <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Daarmee is ook de sleutel van je AirPods weg. Heb je het sleutelbestand uit Ubuntu nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
+  <p>Zet <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Daarmee is ook de sleutel van je AirPods weg. Heb je het opgeslagen sleutelbestand nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
 
   <h2 id="koppelingen">Koppelingen in de apps</h2>
   <p>Vanaf Android 0.5.0 en Ubuntu 1.3.0, en in elke versie voor Windows, heeft Podbalk een scherm Over Podbalk. Daarin staan koppelingen naar deze website, deze privacyverklaring en de meldingenpagina op GitHub. Op Ubuntu en Windows staat er ook een koppeling naar LibrePods.</p>
@@ -214,7 +221,7 @@ permalink: /privacy/
   <p>Podbalk verkoopt of deelt geen gegevens. Alleen als je je <a href="#testers">aanmeldt als tester</a>, geeft de maker je e-mailadres door aan Google. De app heeft geen account, geen reclame, geen analytics en geen aankopen. Er worden geen profielen gemaakt en er is geen geautomatiseerde besluitvorming.</p>
 
   <h2 id="beveiliging">Beveiliging</h2>
-  <p>Op Android schermt het systeem de opslag van de app af van andere apps. Op Ubuntu staan de bestanden in je eigen thuismap. Op Windows staan de bestanden in de map van je eigen gebruikersaccount. Het bestand met de sleutel van je AirPods is daar versleuteld voor jouw account. De andere bestanden versleutelt Podbalk niet apart, ook niet het sleutelbestand dat je op Ubuntu opslaat. Omdat Podbalk niets naar de maker stuurt, staan er ook geen gegevens uit de app op een server van de maker.</p>
+  <p>Op Android schermt het systeem de opslag van de app af van andere apps. Op Ubuntu staan de bestanden in je eigen thuismap. Op Windows staan de bestanden in de map van je eigen gebruikersaccount. Het bestand met de sleutel van je AirPods is daar versleuteld voor jouw account. De andere bestanden versleutelt Podbalk niet apart, ook niet het sleutelbestand dat je op Ubuntu of Android opslaat. Omdat Podbalk niets naar de maker stuurt, staan er ook geen gegevens uit de app op een server van de maker.</p>
 
   <h2 id="kinderen">Kinderen</h2>
   <p>Podbalk is een algemeen hulpmiddel en richt zich niet speciaal op kinderen. De maker ontvangt van niemand gegevens via de app, dus ook niet van kinderen.</p>
@@ -229,6 +236,7 @@ permalink: /privacy/
   <table>
     <thead><tr><th scope="col">Datum</th><th scope="col">Wijziging</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 13: Podbalk 0.6.0 voor Android kan de sleutel voor Windows opslaan</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 12: Podbalk 1.2.0 voor Windows en 1.4.0 voor Ubuntu, met een sleutel voor de batterij per 1%</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 11: Podbalk 1.1.0 voor Windows, met pauzeren bij uitdoen, activiteit en deksel</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 10: Podbalk voor Windows 11 toegevoegd</td></tr>

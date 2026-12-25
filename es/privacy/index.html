@@ -8,7 +8,7 @@ permalink: /es/privacy/
 ---
 <article class="container reading">
   <h1>Política de privacidad</h1>
-  <p class="dim">Versión 12, vigente desde el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
+  <p class="dim">Versión 13, vigente desde el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
   <div class="summary">
   <p><strong>En pocas palabras</strong></p>
   <ul>
@@ -76,6 +76,12 @@ permalink: /es/privacy/
     <li><strong>Aprender de tu consumo.</strong> Desde la versión 0.5.0, la aplicación aprende cuánto dura una carga completa con los AirPods 5 con estuche de carga inalámbrica. Mientras establece o mantiene la conexión directa con tus AirPods, comprueba para ello si se está reproduciendo contenido multimedia, un juego o un sonido de tipo desconocido. Android solo indica que hay sonido y de qué tipo es, no de qué aplicación procede. Podbalk no oye ni guarda el sonido, y tampoco guarda cuándo escuchas. Para esto no hace falta ningún permiso adicional.</li>
   </ul>
 
+  <h3 id="sleutel-android">Guardar la clave para Windows</h3>
+  <p>Desde la versión 0.6.0, puedes guardar un archivo de clave cuando la aplicación está conectada directamente a tus AirPods. Con él, Podbalk en Windows muestra la batería con una precisión del 1 %. La aplicación solo pide las dos claves a tus AirPods cuando tocas <strong>Guardar</strong> después de la explicación. A partir de ahí solo están en la memoria de trabajo, hasta que se escribe el archivo o cancelas. La aplicación no las conserva y no envía nada.</p>
+  <p>Una clave reconoce la dirección Bluetooth cambiante de tus AirPods y la otra descifra la batería en su señal. Tú eliges dónde se guarda el archivo. La aplicación solo obtiene acceso a ese archivo. El archivo no está cifrado. Es posible que otras aplicaciones con acceso a la misma carpeta puedan leerlo.</p>
+  <p class="notice"><strong>Elige una carpeta en tu propio dispositivo.</strong> Si eliges una carpeta en la nube, como Google Drive, el archivo acaba en ese servicio. No lo compartas con nadie: quien lo tenga puede reconocer tus AirPods cerca y leer su batería. Bórralo en tu teléfono y en tu PC con Windows cuando lo hayas transferido.</p>
+  <p>Esto se aplica a las dos aplicaciones para Android. En Google Play, una versión nueva puede aparecer más tarde que en este sitio web.</p>
+
   <h3>Los AirPods de otras personas</h3>
   <p>Cualquier dispositivo Bluetooth cercano puede recibir la señal de los AirPods. Por eso, Podbalk también puede captar la señal de los AirPods de otra persona. La aplicación utiliza la señal más fuerte e ignora las débiles. Si la de otra persona es la más fuerte, esa lectura queda en tu dispositivo como la última hasta que se vuelvan a captar tus propios AirPods. Podbalk no guarda de qué dispositivo procedía la señal. Mientras hay una conexión directa, la aplicación no utiliza esta señal.</p>
 
@@ -97,6 +103,7 @@ permalink: /es/privacy/
   <h3>Copia de seguridad y borrado</h3>
   <p>Los datos están en el almacenamiento propio de la aplicación. La copia de seguridad está desactivada, así que no se incluyen en la copia en la nube de Android. Si transfieres todo directamente a un dispositivo nuevo, es posible que algunos fabricantes copien igualmente los datos de la aplicación.</p>
   <p>Puedes borrarlo todo en los ajustes de Android: abre <strong>Aplicaciones → Podbalk (o Podbalk volledig) → Almacenamiento</strong> y elige <strong>Borrar datos</strong>. Los nombres exactos varían según el dispositivo. Si desinstalas la aplicación, Android también borra los datos.</p>
+  <p>Un <a href="#sleutel-android">archivo de clave</a> que hayas guardado permanece. Bórralo tú.</p>
 
   <h3>Google Play</h3>
   <p>Si instalas Podbalk desde Google Play, Google trata datos para proporcionar la aplicación y actualizarla. Google también puede mostrar al responsable estadísticas e informes de errores técnicos sobre la aplicación, según lo que compartas con Google en tu dispositivo. Proceden de Google y no del código de Podbalk. Lee la <a href="https://policies.google.com/privacy?hl=es">política de privacidad de Google</a>.</p>
@@ -173,7 +180,7 @@ permalink: /es/privacy/
   <p>Windows puede hacer que Microsoft compruebe un programa descargado. En ese caso, Microsoft trata datos conforme a la <a href="https://privacy.microsoft.com/es-es/privacystatement">declaración de privacidad de Microsoft</a>.</p>
 
   <h3>Borrado</h3>
-  <p>Desactiva <strong>Iniciar con Windows</strong> y cierra Podbalk desde el menú del icono. Después, borra el programa y la carpeta <code>%LOCALAPPDATA%\Podbalk</code>. Así también se borra la clave de tus AirPods. Si aún tienes el archivo de clave de Ubuntu, bórralo también. Si alguna vez has cambiado <strong>Pausar al quitártelos</strong>, borra también la clave <code>HKEY_CURRENT_USER\Software\Podbalk</code> con el Editor del Registro. En <code>%TEMP%\.net</code> también puedes eliminar la carpeta cuyo nombre empieza por <code>podbalk</code>.</p>
+  <p>Desactiva <strong>Iniciar con Windows</strong> y cierra Podbalk desde el menú del icono. Después, borra el programa y la carpeta <code>%LOCALAPPDATA%\Podbalk</code>. Así también se borra la clave de tus AirPods. Si aún tienes el archivo de clave que guardaste, bórralo también. Si alguna vez has cambiado <strong>Pausar al quitártelos</strong>, borra también la clave <code>HKEY_CURRENT_USER\Software\Podbalk</code> con el Editor del Registro. En <code>%TEMP%\.net</code> también puedes eliminar la carpeta cuyo nombre empieza por <code>podbalk</code>.</p>
 
   <h2 id="koppelingen">Enlaces en las aplicaciones</h2>
   <p>Desde Android 0.5.0 y Ubuntu 1.3.0, y en todas las versiones para Windows, Podbalk tiene una pantalla «Acerca de Podbalk». Contiene enlaces a este sitio web, a esta política de privacidad y a la página de incidencias en GitHub. En Ubuntu y Windows también hay un enlace a LibrePods.</p>
@@ -216,7 +223,7 @@ permalink: /es/privacy/
   <p>Podbalk no vende ni comparte datos. Solo si te <a href="#testers">inscribes en la prueba</a>, el responsable facilita tu dirección de correo a Google. La aplicación no tiene cuenta, publicidad, herramientas de análisis ni compras. No se crean perfiles ni hay decisiones automatizadas.</p>
 
   <h2 id="beveiliging">Seguridad</h2>
-  <p>En Android, el sistema protege el almacenamiento de la aplicación frente a otras aplicaciones. En Ubuntu, los archivos están en tu carpeta personal. En Windows, los archivos están en la carpeta de tu propia cuenta de usuario. El archivo con la clave de tus AirPods está cifrado allí para tu cuenta. Podbalk no cifra por separado los demás archivos, tampoco el archivo de clave que guardas en Ubuntu. Como Podbalk no envía nada al responsable, tampoco hay datos de la aplicación en ningún servidor del responsable.</p>
+  <p>En Android, el sistema protege el almacenamiento de la aplicación frente a otras aplicaciones. En Ubuntu, los archivos están en tu carpeta personal. En Windows, los archivos están en la carpeta de tu propia cuenta de usuario. El archivo con la clave de tus AirPods está cifrado allí para tu cuenta. Podbalk no cifra por separado los demás archivos, tampoco el archivo de clave que guardas en Ubuntu o Android. Como Podbalk no envía nada al responsable, tampoco hay datos de la aplicación en ningún servidor del responsable.</p>
 
   <h2 id="kinderen">Menores</h2>
   <p>Podbalk es una herramienta general y no se dirige especialmente a menores. El responsable no recibe datos de nadie a través de la aplicación, así que tampoco de menores.</p>
@@ -231,6 +238,7 @@ permalink: /es/privacy/
   <table>
     <thead><tr><th scope="col">Fecha</th><th scope="col">Cambio</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 13: Podbalk 0.6.0 para Android puede guardar la clave para Windows</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 12: Podbalk 1.2.0 para Windows y 1.4.0 para Ubuntu, con una clave para la batería con una precisión del 1 %</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 11: Podbalk 1.1.0 para Windows, con pausa al quitártelos, actividad y tapa</td></tr>
       <tr><th scope="row">25 de diciembre de 2026</th><td data-label="Cambio">Versión 10: se añade Podbalk para Windows 11</td></tr>

@@ -8,7 +8,7 @@ permalink: /en/privacy/
 ---
 <article class="container reading">
   <h1>Privacy policy</h1>
-  <p class="dim">Version 12, effective from <time datetime="2026-12-25">25 December 2026</time></p>
+  <p class="dim">Version 13, effective from <time datetime="2026-12-25">25 December 2026</time></p>
   <div class="summary">
   <p><strong>In short</strong></p>
   <ul>
@@ -76,6 +76,12 @@ permalink: /en/privacy/
     <li><strong>Learning from your use.</strong> From version 0.5.0, the app learns how long a full charge lasts with AirPods 5 with a wireless charging case. While the app is setting up or has a direct connection to your AirPods, it checks whether media, a game or sound of an unknown type is playing. Android only reports that sound is playing and what type it is, not which app it comes from. Podbalk does not hear or store the sound and does not store when you listen. No extra permission is needed for this.</li>
   </ul>
 
+  <h3 id="sleutel-android">Saving the key for Windows</h3>
+  <p>From version 0.6.0, you can save a key file when the app is directly connected to your AirPods. It lets Podbalk on Windows show the battery level to the nearest 1%. The app only requests the two keys from your AirPods after you read the explanation and tap <strong>Save</strong>. They are then only kept in working memory, until the file has been written or you cancel. The app does not keep them itself and sends nothing.</p>
+  <p>One key recognises the changing Bluetooth address of your AirPods, the other decrypts the battery level in their signal. You choose where the file goes. The app only gets access to that one file. The file is not encrypted. Other apps with access to the same folder may be able to read it.</p>
+  <p class="notice"><strong>Choose a folder on your device itself.</strong> If you choose a cloud folder, such as Google Drive, the file ends up with that service. Do not share it with anyone: whoever has it can recognise your AirPods nearby and read their battery level. Delete it on your phone and on your Windows PC once you have transferred it.</p>
+  <p>This applies to both Android apps. A new version may appear on Google Play later than on this website.</p>
+
   <h3>Other people’s AirPods</h3>
   <p>Any Bluetooth device nearby can receive the signal from AirPods. Podbalk may therefore also pick up the signal from someone else’s AirPods. The app uses the strongest signal and skips weak ones. If someone else’s signal is the strongest, that reading is kept on your device as the latest one until your own AirPods are picked up again. Podbalk does not store which device the signal came from. While there is a direct connection, the app does not use this signal.</p>
 
@@ -97,6 +103,7 @@ permalink: /en/privacy/
   <h3>Backup and deletion</h3>
   <p>The data is kept in the app’s own storage. Backup is turned off, so it is not included in Android’s cloud backup. If you transfer everything directly to a new device, some manufacturers may still copy the app’s data.</p>
   <p>You can delete everything in Android’s settings: open <strong>Apps → Podbalk (or Podbalk volledig) → Storage</strong> and choose <strong>Clear data</strong>. The exact names differ per device. If you uninstall the app, Android deletes the data as well.</p>
+  <p>A <a href="#sleutel-android">key file</a> you saved stays in place. Delete it yourself.</p>
 
   <h3>Google Play itself</h3>
   <p>If you install Podbalk through Google Play, Google processes data to deliver and update the app. Google may also show the developer statistics and technical error reports about the app, depending on what you share with Google on your device. These come from Google and not from code in Podbalk. Read <a href="https://policies.google.com/privacy?hl=en">Google’s privacy policy</a>.</p>
@@ -173,7 +180,7 @@ permalink: /en/privacy/
   <p>Windows can have a downloaded program checked by Microsoft. Microsoft then processes data as described in the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a>.</p>
 
   <h3>Deletion</h3>
-  <p>Turn off <strong>Start with Windows</strong> and quit Podbalk from the icon’s menu. Then delete the program and the folder <code>%LOCALAPPDATA%\Podbalk</code>. This also deletes the key of your AirPods. If you still have the key file from Ubuntu, delete that too. If you have ever changed <strong>Pause when taken out</strong>, also delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor. In <code>%TEMP%\.net</code> you can also remove the folder whose name starts with <code>podbalk</code>.</p>
+  <p>Turn off <strong>Start with Windows</strong> and quit Podbalk from the icon’s menu. Then delete the program and the folder <code>%LOCALAPPDATA%\Podbalk</code>. This also deletes the key of your AirPods. If you still have the key file you saved, delete that too. If you have ever changed <strong>Pause when taken out</strong>, also delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor. In <code>%TEMP%\.net</code> you can also remove the folder whose name starts with <code>podbalk</code>.</p>
 
   <h2 id="koppelingen">Links in the apps</h2>
   <p>From Android 0.5.0 and Ubuntu 1.3.0, and in every version for Windows, Podbalk has an About Podbalk screen. It has links to this website, this privacy policy and the issues page on GitHub. On Ubuntu and Windows there is also a link to LibrePods.</p>
@@ -216,7 +223,7 @@ permalink: /en/privacy/
   <p>Podbalk does not sell or share data. Only if you <a href="#testers">sign up as a tester</a> does the developer pass your email address on to Google. The app has no account, no ads, no analytics and no purchases. No profiles are created and there is no automated decision-making.</p>
 
   <h2 id="beveiliging">Security</h2>
-  <p>On Android, the system shields the app’s storage from other apps. On Ubuntu, the files are in your own home folder. On Windows, the files are in your own user account’s folder. The file with the key of your AirPods is encrypted there for your account. Podbalk does not encrypt the other files separately, including the key file you save on Ubuntu. Because Podbalk sends nothing to the developer, no data from the app is kept on a server of the developer.</p>
+  <p>On Android, the system shields the app’s storage from other apps. On Ubuntu, the files are in your own home folder. On Windows, the files are in your own user account’s folder. The file with the key of your AirPods is encrypted there for your account. Podbalk does not encrypt the other files separately, including the key file you save on Ubuntu or Android. Because Podbalk sends nothing to the developer, no data from the app is kept on a server of the developer.</p>
 
   <h2 id="kinderen">Children</h2>
   <p>Podbalk is a general tool and is not aimed at children in particular. The developer receives no data from anyone through the app, and so none from children either.</p>
@@ -231,6 +238,7 @@ permalink: /en/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Change</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 13: Podbalk 0.6.0 for Android can save the key for Windows</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 12: Podbalk 1.2.0 for Windows and 1.4.0 for Ubuntu, with a key for the battery level to the nearest 1%</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 11: Podbalk 1.1.0 for Windows, with pause when taken out, activity and lid</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 10: Podbalk for Windows 11 added</td></tr>
