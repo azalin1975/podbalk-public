@@ -31,7 +31,7 @@ home:
   time: Geschätzte Hörzeit
   time_text: So weißt du, ob der Akku für die Zugfahrt reicht. Podbalk beginnt mit den Angaben von Apple oder einer Schätzung und lernt dann aus deinem eigenen Verbrauch. Unter Android ist dafür eine direkte Verbindung nötig. Unter Windows siehst du eine feste Schätzung, nur bei AirPods 5 mit kabellosem Ladecase.
   sound: Klang steuern
-  sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus, unter Ubuntu und unter Android. Unter Ubuntu pausiert deine Musik auf Wunsch auch, wenn du einen AirPod herausnimmst. Unter Windows geht das nicht.
+  sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus, unter Ubuntu und unter Android. Unter Ubuntu und Windows pausiert deine Musik auf Wunsch, wenn du einen AirPod herausnimmst. Einen Klangmodus wählen kannst du unter Windows nicht.
   look: Ein Blick in die App
   look_text: Die Screenshots der Ubuntu-Version sind noch auf Niederländisch. Alle Screenshots zeigen Beispieldaten.
   choose: Beispiel auswählen
@@ -59,7 +59,7 @@ home:
   ubuntu_link: Zum Download
   faq: Gut zu wissen
   q1: Funktioniert Podbalk mit meinen AirPods?
-  a1: 'Podbalk wurde mit AirPods 5 mit kabellosem Ladecase getestet: unter Ubuntu 26.04 mit GNOME 50, auf einem PC mit Windows 11 und auf einem Samsung Galaxy S23+ mit Android 17. Andere Modelle wurden nicht getestet.'
+  a1: 'Podbalk wurde mit AirPods 5 mit kabellosem Ladecase getestet: unter Ubuntu 26.04 mit GNOME 50, unter Windows 11 in einer virtuellen Maschine und auf einem Samsung Galaxy S23+ mit Android 17. Andere Modelle wurden nicht getestet.'
   q2: Warum sehe ich keinen Akkustand für das Case?
   a2: Das Case meldet seinen Stand nur, wenn ein AirPod darin liegt. Lege kurz einen hinein, um zu messen. Podbalk merkt sich danach den letzten Stand und zeigt, wie alt er ist.
   q3: Warum zeigt Android den Akkustand manchmal in 10-%-Schritten?
@@ -76,8 +76,8 @@ home:
   tab4: Windows, Fenster
   alt5: 'Podbalk unter Windows 11: links 80 %, rechts 70 %, Case 60 % und noch etwa 3,5 bis 5 Stunden Wiedergabe'
   ex4: Das Fenster unter Windows 11
-  ex4_a: Du siehst den Akkustand in Schritten von 10 %, ob ein AirPod im Ohr ist und wann das Case gemessen wurde. Neben der Uhr steht ein Symbol mit zwei Balken, für links und rechts.
-  ex4_b: Klangmodi und Gesprächserkennung lassen sich unter Windows nicht steuern.
-  windows_status: Version 1.0.0 ist verfügbar.
-  windows_needs: Für Windows 11 (64 Bit, x64) auf einem PC mit Bluetooth Low Energy. Zeigt nur den Akkustand, ohne Klangmodi.
+  ex4_a: Du siehst den Akkustand in Schritten von 10 %, ob ein AirPod im Ohr ist, was deine AirPods gerade tun und wann das Case gemessen wurde. Neben der Uhr steht ein Symbol mit zwei Balken, für links und rechts.
+  ex4_b: Deine Musik pausiert, wenn du einen AirPod herausnimmst. Das kannst du ausschalten. Klangmodi und Gesprächserkennung lassen sich unter Windows nicht steuern.
+  windows_status: Version 1.1.0 ist verfügbar.
+  windows_needs: Für Windows 11 (64 Bit, x64) auf einem PC mit Bluetooth Low Energy. Zeigt den Akkustand und kann deine Musik pausieren, ohne Klangmodi.
   windows_link: Zur Windows-Version

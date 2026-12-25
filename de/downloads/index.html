@@ -44,18 +44,18 @@ permalink: /de/downloads/
   <p>Deine Einstellungen und der letzte Stand des Case bleiben dabei erhalten. In der <a href="{{ '/de/privacy/' | relative_url }}#ubuntu">Datenschutzerklärung</a> steht, wie du auch sie löschst.</p>
 
   <h2 id="windows">Podbalk für Windows 11</h2>
-  <p>Podbalk zeigt den Akkustand deiner AirPods in Schritten von 10 %, mit einem Symbol neben der Uhr und einem Fenster. Hier siehst du <a href="{{ '/de/features/' | relative_url }}#windows">alle Funktionen</a>.</p>
-  <p class="notice"><strong>Diese Version kann weniger als die für Ubuntu und Android.</strong> Nicht möglich sind: Klangmodi wählen, Gesprächserkennung, Akkustand auf 1 % genau, automatische Pause und Hinweise bei niedrigem Akkustand. Windows lässt gewöhnliche Programme keine direkte Verbindung zu den AirPods herstellen. Dafür ist ein von Microsoft signierter Treiber nötig.</p>
+  <p>Podbalk zeigt den Akkustand deiner AirPods in Schritten von 10 %, mit einem Symbol neben der Uhr und einem Fenster. Deine Musik kann pausieren, wenn du einen AirPod herausnimmst. Hier siehst du <a href="{{ '/de/features/' | relative_url }}#windows">alle Funktionen</a>.</p>
+  <p class="notice"><strong>Diese Version kann weniger als die für Ubuntu und Android.</strong> Nicht möglich sind: Klangmodi wählen, Gesprächserkennung, Akkustand auf 1 % genau und Hinweise bei niedrigem Akkustand. Windows lässt gewöhnliche Programme keine direkte Verbindung zu den AirPods herstellen. Dafür ist ein von Microsoft signierter Treiber nötig.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Für Windows 11 herunterladen</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Datei</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Größe</th><td>76,1 MB (76.115.900 Bytes)</td></tr>
+      <tr><th scope="row">Größe</th><td>76,1 MB (76.122.064 Bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Windows 11 (64 Bit, x64), auf einem PC mit Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getestet auf</th><td>Eigener Windows-11-PC des Anbieters, mit AirPods 5 mit kabellosem Ladecase. Unter Windows Server 2025 wurde nur automatisch geprüft, ob das Programm startet.</td></tr>
+      <tr><th scope="row">Getestet auf</th><td>Eine Testversion mit demselben Code, unter Windows 11 in einer virtuellen Maschine, mit AirPods 5 mit kabellosem Ladecase. Bei dieser Datei selbst wurde nur automatisch geprüft, ob sie startet, unter Windows Server 2025.</td></tr>
     </tbody>
   </table>
   <p>Podbalk richtet sich nach der Sprache von Windows. Unterstützt Podbalk diese Sprache nicht, erscheint es auf Englisch.</p>
@@ -81,6 +81,8 @@ permalink: /de/downloads/
     <li>Schalte <strong>Mit Windows starten</strong> im Menü des Symbols aus.</li>
     <li>Wähle im selben Menü <strong>Beenden</strong>.</li>
     <li>Lösche die heruntergeladene Datei und den Ordner <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+    <li>Hast du <strong>Pause beim Herausnehmen</strong> einmal geändert, lösche im Registrierungs-Editor den Schlüssel <code>HKEY_CURRENT_USER\Software\Podbalk</code>.</li>
+    <li>Lösche in <code>%TEMP%\.net</code> den Ordner, dessen Name mit <code>podbalk</code> beginnt. Darin liegen entpackte Teile des Programms.</li>
   </ol>
   <p>In der <a href="{{ '/de/privacy/' | relative_url }}#windows">Datenschutzerklärung</a> steht, was Podbalk auf deinem PC speichert.</p>
 

@@ -31,7 +31,7 @@ home:
   time: Estimated listening time
   time_text: Know whether your AirPods will last the train ride. Podbalk starts with Apple’s figures or an estimate and then learns from your own use. On Android, this needs a direct connection. On Windows you see a fixed estimate, only with AirPods 5 with a wireless charging case.
   sound: Sound controls
-  sound_text: Choose noise cancellation, transparency, adaptive or off, on Ubuntu and on Android. On Ubuntu, your music can also pause when you take an AirPod out. This is not possible on Windows.
+  sound_text: Choose noise cancellation, transparency, adaptive or off, on Ubuntu and on Android. On Ubuntu and Windows, your music can pause when you take an AirPod out. You cannot choose a sound mode on Windows.
   look: A look inside the app
   look_text: The screenshots of the Ubuntu version are still in Dutch. All screenshots show sample data.
   choose: Choose an example
@@ -59,7 +59,7 @@ home:
   ubuntu_link: Go to the download
   faq: Good to know
   q1: Does Podbalk work with my AirPods?
-  a1: 'Podbalk has been tested with AirPods 5 with a wireless charging case: on Ubuntu 26.04 with GNOME 50, on a PC with Windows 11 and on a Samsung Galaxy S23+ with Android 17. Other models have not been tested.'
+  a1: 'Podbalk has been tested with AirPods 5 with a wireless charging case: on Ubuntu 26.04 with GNOME 50, in Windows 11 on a virtual machine and on a Samsung Galaxy S23+ with Android 17. Other models have not been tested.'
   q2: Why is there no battery level for the case?
   a2: The case only reports its level while there is an AirPod in it. Put one in for a moment to take a reading. Podbalk then remembers the latest level and shows how old it is.
   q3: Why does the battery level on Android sometimes go in steps of 10%?
@@ -76,8 +76,8 @@ home:
   tab4: Windows, window
   alt5: 'Podbalk on Windows 11: left 80%, right 70%, case 60% and about 3.5 to 5 hours of listening left'
   ex4: The window on Windows 11
-  ex4_a: You see the battery level in steps of 10%, whether an AirPod is in your ear and when the case was measured. Next to the clock is an icon with two bars, for left and right.
-  ex4_b: You cannot control sound modes or conversation detection on Windows.
-  windows_status: Version 1.0.0 is available.
-  windows_needs: For Windows 11 (64-bit, x64) on a PC with Bluetooth Low Energy. Shows the battery level only, without sound modes.
+  ex4_a: You see the battery level in steps of 10%, whether an AirPod is in your ear, what your AirPods are doing and when the case was measured. Next to the clock is an icon with two bars, for left and right.
+  ex4_b: Your music pauses when you take an AirPod out. You can turn that off. You cannot control sound modes or conversation detection on Windows.
+  windows_status: Version 1.1.0 is available.
+  windows_needs: For Windows 11 (64-bit, x64) on a PC with Bluetooth Low Energy. Shows the battery level and can pause your music, without sound modes.
   windows_link: Go to the Windows version

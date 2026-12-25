@@ -23,7 +23,7 @@ permalink: /es/features/
       <tr><th scope="row">Elegir el modo de sonido</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">No</td><td data-label="Android">Sí</td></tr>
       <tr><th scope="row">Detección de conversaciones</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">No</td><td data-label="Android">Sí</td></tr>
       <tr><th scope="row">Números de serie y firmware</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">No</td><td data-label="Android">Sí</td></tr>
-      <tr><th scope="row">Pausa al quitártelos</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">No</td><td data-label="Android">No</td></tr>
+      <tr><th scope="row">Pausa al quitártelos</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">Sí, con reproductores que responden a las teclas multimedia</td><td data-label="Android">No</td></tr>
       <tr><th scope="row">Aviso de batería baja</th><td data-label="Ubuntu">Al 20 % y al 10 %</td><td data-label="Windows">No</td><td data-label="Android">No</td></tr>
     </tbody>
   </table>
@@ -52,21 +52,24 @@ permalink: /es/features/
   <h2 id="windows">Podbalk en Windows 11</h2>
   <p><strong>Ya disponible.</strong> Ve a la <a href="{{ '/es/downloads/' | relative_url }}#windows">página de descargas</a>.</p>
   <div class="my-4">
-    <img class="light-only shot" src="{{ '/assets/img/windows-app-es-licht.webp' | relative_url }}" width="414" height="486" loading="lazy" alt="Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes">
-    <img class="dark-only shot" src="{{ '/assets/img/windows-app-es-donker.webp' | relative_url }}" width="414" height="486" loading="lazy" alt="Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes">
+    <img class="light-only shot" src="{{ '/assets/img/windows-app-es-licht.webp' | relative_url }}" width="414" height="615" loading="lazy" alt="Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes">
+    <img class="dark-only shot" src="{{ '/assets/img/windows-app-es-donker.webp' | relative_url }}" width="414" height="615" loading="lazy" alt="Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes">
   </div>
   <ul>
     <li><strong>Batería.</strong> Izquierda, derecha y estuche en pasos del 10 %. También ves qué se está cargando.</li>
     <li><strong>Junto al reloj.</strong> Un icono con dos barras, para izquierda y derecha. Pasa el ratón por encima para ver los porcentajes, también el del estuche. Haz clic para abrir la ventana.</li>
     <li><strong>Tiempo de escucha.</strong> Solo con los AirPods 5 con estuche de carga inalámbrica. Ves un intervalo basado en las cifras de Apple. En Windows, Podbalk no aprende de tu consumo.</li>
     <li><strong>En tus oídos.</strong> Ves si llevas puestos los AirPods.</li>
+    <li><strong>Actividad.</strong> Ves qué hacen tus AirPods: reproducir audio, en una llamada, sonando, conectados sin sonido o sin conexión. También cuando están conectados a otro dispositivo.</li>
+    <li><strong>Tapa.</strong> Ves si la tapa del estuche está abierta o cerrada, mientras haya un AirPod dentro.</li>
+    <li><strong>Pausar al quitártelos.</strong> Tu música se pausa cuando te quitas un AirPod y continúa si te lo vuelves a poner en un plazo de diez minutos. Está activado de forma predeterminada. Se desactiva con la casilla de la parte inferior de la ventana. Funciona con reproductores que responden a las teclas multimedia, y solo si tus AirPods son la salida de sonido de Windows. Después de iniciar la música, Podbalk puede tardar hasta 20 segundos en reaccionar.</li>
     <li><strong>Estuche.</strong> Ves cuánto hace que se midió el estuche.</li>
     <li><strong>Iniciar con Windows.</strong> Se activa en el menú del icono.</li>
     <li><strong>Claro y oscuro.</strong> La ventana sigue el modo de Windows.</li>
     <li><strong>Un solo archivo.</strong> No hay que instalar nada ni necesitas permisos de administrador.</li>
     <li><strong>Cinco idiomas.</strong> Podbalk está disponible en neerlandés, inglés, alemán, francés y español y sigue el idioma de Windows.</li>
   </ul>
-  <p class="notice"><strong>No es posible en Windows:</strong> elegir el modo de sonido, la detección de conversaciones, la batería con una precisión del 1 %, la pausa automática y los avisos de batería baja. Windows no permite que los programas normales se conecten directamente a los AirPods. Para eso hace falta un controlador firmado por Microsoft.</p>
+  <p class="notice"><strong>No es posible en Windows:</strong> elegir el modo de sonido, la detección de conversaciones, la batería con una precisión del 1 % y los avisos de batería baja. Windows no permite que los programas normales se conecten directamente a los AirPods. Para eso hace falta un controlador firmado por Microsoft.</p>
 
   <h2 id="android">Podbalk para Android</h2>
   <p><strong>Ya disponible como APK. La versión para Google Play está en pruebas.</strong> Ve a la <a href="{{ '/es/downloads/' | relative_url }}#android">página de descargas</a> o <a href="{{ '/es/downloads/' | relative_url }}#testers">participa en la prueba</a>.</p>
@@ -101,7 +104,7 @@ permalink: /es/features/
     <thead><tr><th scope="col">Versión</th><th scope="col">Hecha para</th><th scope="col">Probada en</th></tr></thead>
     <tbody>
       <tr><th scope="row">Ubuntu</th><td data-label="Hecha para">Ubuntu 25.04 o posterior, con GNOME 48, 49 o 50</td><td data-label="Probada en">Ubuntu 26.04 con GNOME 50</td></tr>
-      <tr><th scope="row">Windows</th><td data-label="Hecha para">Windows 11 (64 bits, x64), con Bluetooth Low Energy</td><td data-label="Probada en">El PC del propio responsable con Windows 11</td></tr>
+      <tr><th scope="row">Windows</th><td data-label="Hecha para">Windows 11 (64 bits, x64), con Bluetooth Low Energy</td><td data-label="Probada en">Una versión de prueba en Windows 11 en una máquina virtual</td></tr>
       <tr><th scope="row">Android</th><td data-label="Hecha para">Android 12 o posterior, con Bluetooth Low Energy. La conexión directa no funciona en todos los dispositivos.</td><td data-label="Probada en">Samsung Galaxy S23+ con Android 17</td></tr>
     </tbody>
   </table>

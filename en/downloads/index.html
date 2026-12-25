@@ -44,18 +44,18 @@ permalink: /en/downloads/
   <p>Your settings and the last case level are kept. The <a href="{{ '/en/privacy/' | relative_url }}#ubuntu">privacy policy</a> explains how to delete those too.</p>
 
   <h2 id="windows">Podbalk for Windows 11</h2>
-  <p>Podbalk shows the battery level of your AirPods in steps of 10%, with an icon next to the clock and a window. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
-  <p class="notice"><strong>This version does less than the ones for Ubuntu and Android.</strong> Not possible are: choosing sound modes, conversation detection, the battery level to the nearest 1%, automatic pausing and low battery notifications. Windows does not let ordinary programs connect directly to AirPods. That requires a driver signed by Microsoft.</p>
+  <p>Podbalk shows the battery level of your AirPods in steps of 10%, with an icon next to the clock and a window. Your music can pause when you take an AirPod out. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
+  <p class="notice"><strong>This version does less than the ones for Ubuntu and Android.</strong> Not possible are: choosing sound modes, conversation detection, the battery level to the nearest 1% and low battery notifications. Windows does not let ordinary programs connect directly to AirPods. That requires a driver signed by Microsoft.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download for Windows 11</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>76.1 MB (76,115,900 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>76.1 MB (76,122,064 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Windows 11 (64-bit, x64), on a PC with Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Tested on</th><td>The developer’s own Windows 11 PC, using AirPods 5 with a wireless charging case. On Windows Server 2025, only an automatic check that the program starts.</td></tr>
+      <tr><th scope="row">Tested on</th><td>A test version of the same code, in Windows 11 on a virtual machine, using AirPods 5 with a wireless charging case. This exact file has only had an automatic check that it starts, on Windows Server 2025.</td></tr>
     </tbody>
   </table>
   <p>Podbalk follows the language of Windows. If Podbalk does not support that language, it is in English.</p>
@@ -81,6 +81,8 @@ permalink: /en/downloads/
     <li>Turn off <strong>Start with Windows</strong> in the icon’s menu.</li>
     <li>Choose <strong>Quit</strong> in the same menu.</li>
     <li>Delete the downloaded file and the folder <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+    <li>If you have ever changed <strong>Pause when taken out</strong>, delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor.</li>
+    <li>In <code>%TEMP%\.net</code>, delete the folder whose name starts with <code>podbalk</code>. It contains unpacked parts of the program.</li>
   </ol>
   <p>The <a href="{{ '/en/privacy/' | relative_url }}#windows">privacy policy</a> explains what Podbalk keeps on your PC.</p>
 

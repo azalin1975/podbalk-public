@@ -44,18 +44,18 @@ permalink: /downloads/
   <p>Je instellingen en de laatste stand van het doosje blijven dan staan. In de <a href="{{ '/privacy/' | relative_url }}#ubuntu">privacyverklaring</a> lees je hoe je die ook wist.</p>
 
   <h2 id="windows">Podbalk voor Windows 11</h2>
-  <p>Podbalk toont de batterij van je AirPods per 10%, met een pictogram bij de klok en een venster. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
-  <p class="notice"><strong>Deze versie kan minder dan die voor Ubuntu en Android.</strong> Niet mogelijk zijn: geluidsmodi kiezen, gespreksdetectie, de batterij per 1%, automatisch pauzeren en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden. Dat vraagt een stuurprogramma dat door Microsoft is ondertekend.</p>
+  <p>Podbalk toont de batterij van je AirPods per 10%, met een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
+  <p class="notice"><strong>Deze versie kan minder dan die voor Ubuntu en Android.</strong> Niet mogelijk zijn: geluidsmodi kiezen, gespreksdetectie, de batterij per 1% en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden. Dat vraagt een stuurprogramma dat door Microsoft is ondertekend.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download voor Windows 11</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>76,1 MB (76.115.900 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>76,1 MB (76.122.064 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Windows 11 (64-bits, x64), op een pc met Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getest op</th><td>Een eigen Windows 11-pc van de maker, met AirPods 5 met draadloos oplaaddoosje. Op Windows Server 2025 is alleen automatisch gecontroleerd of het programma start.</td></tr>
+      <tr><th scope="row">Getest op</th><td>Een testversie van dezelfde code, in Windows 11 op een virtuele machine, met AirPods 5 met draadloos oplaaddoosje. Van dit bestand zelf is alleen automatisch gecontroleerd of het start, op Windows Server 2025.</td></tr>
     </tbody>
   </table>
   <p>Podbalk volgt de taal van Windows. Ondersteunt Podbalk die taal niet, dan is het in het Engels.</p>
@@ -81,6 +81,8 @@ permalink: /downloads/
     <li>Zet <strong>Starten met Windows</strong> uit in het menu van het pictogram.</li>
     <li>Kies in hetzelfde menu <strong>Afsluiten</strong>.</li>
     <li>Verwijder het gedownloade bestand en de map <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+    <li>Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>.</li>
+    <li>Verwijder in <code>%TEMP%\.net</code> de map waarvan de naam met <code>podbalk</code> begint. Daarin staan uitgepakte onderdelen van het programma.</li>
   </ol>
   <p>In de <a href="{{ '/privacy/' | relative_url }}#windows">privacyverklaring</a> lees je wat Podbalk op je pc bewaart.</p>
 

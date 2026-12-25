@@ -44,18 +44,18 @@ permalink: /fr/downloads/
   <p>Vos réglages et le dernier niveau du boîtier sont conservés. La <a href="{{ '/fr/privacy/' | relative_url }}#ubuntu">politique de confidentialité</a> explique comment les supprimer aussi.</p>
 
   <h2 id="windows">Podbalk pour Windows 11</h2>
-  <p>Podbalk affiche la batterie de vos AirPods par paliers de 10 %, avec une icône à côté de l’horloge et une fenêtre. Consultez <a href="{{ '/fr/features/' | relative_url }}#windows">toutes les fonctions</a>.</p>
-  <p class="notice"><strong>Cette version en fait moins que celles pour Ubuntu et Android.</strong> Ne sont pas possibles : choisir le mode sonore, la détection des conversations, la batterie à 1 % près, la pause automatique et les notifications de batterie faible. Windows ne permet pas aux programmes ordinaires de se connecter directement aux AirPods. Il faut pour cela un pilote signé par Microsoft.</p>
+  <p>Podbalk affiche la batterie de vos AirPods par paliers de 10 %, avec une icône à côté de l’horloge et une fenêtre. Votre musique peut se mettre en pause quand vous retirez un AirPod. Consultez <a href="{{ '/fr/features/' | relative_url }}#windows">toutes les fonctions</a>.</p>
+  <p class="notice"><strong>Cette version en fait moins que celles pour Ubuntu et Android.</strong> Ne sont pas possibles : choisir le mode sonore, la détection des conversations, la batterie à 1 % près et les notifications de batterie faible. Windows ne permet pas aux programmes ordinaires de se connecter directement aux AirPods. Il faut pour cela un pilote signé par Microsoft.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Télécharger pour Windows 11</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Fichier</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Taille</th><td>76,1 Mo (76 115 900 octets)</td></tr>
+      <tr><th scope="row">Taille</th><td>76,1 Mo (76 122 064 octets)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Langues</th><td>Néerlandais, anglais, allemand, français et espagnol</td></tr>
       <tr><th scope="row">Configuration requise</th><td>Windows 11 (64 bits, x64), sur un PC doté du Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Testé sur</th><td>Le PC personnel de l’éditeur sous Windows 11, avec des AirPods 5 à boîtier de charge sans fil. Sur Windows Server 2025, seul le démarrage du programme a été vérifié automatiquement.</td></tr>
+      <tr><th scope="row">Testé sur</th><td>Une version de test du même code, sous Windows 11 dans une machine virtuelle, avec des AirPods 5 à boîtier de charge sans fil. Pour ce fichier précis, seul le démarrage a été vérifié automatiquement, sur Windows Server 2025.</td></tr>
     </tbody>
   </table>
   <p>Podbalk suit la langue de Windows. Si Podbalk ne prend pas cette langue en charge, il s’affiche en anglais.</p>
@@ -81,6 +81,8 @@ permalink: /fr/downloads/
     <li>Désactivez <strong>Démarrer avec Windows</strong> dans le menu de l’icône.</li>
     <li>Choisissez <strong>Quitter</strong> dans le même menu.</li>
     <li>Supprimez le fichier téléchargé et le dossier <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+    <li>Si vous avez déjà modifié <strong>Pause au retrait</strong>, supprimez la clé <code>HKEY_CURRENT_USER\Software\Podbalk</code> avec l’Éditeur du Registre.</li>
+    <li>Dans <code>%TEMP%\.net</code>, supprimez le dossier dont le nom commence par <code>podbalk</code>. Il contient des éléments décompressés du programme.</li>
   </ol>
   <p>La <a href="{{ '/fr/privacy/' | relative_url }}#windows">politique de confidentialité</a> explique ce que Podbalk conserve sur votre PC.</p>
 
