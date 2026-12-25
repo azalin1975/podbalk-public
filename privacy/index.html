@@ -9,7 +9,7 @@ permalink: /privacy/
 <article class="container reading">
   <h1>Privacyverklaring</h1>
   {% include gewijzigd.html %}
-  <p>Laatste verandering voor je gegevens: de Android-app vraagt nu ook aan Android of je AirPods voor geluid of gesprekken met je telefoon verbonden zijn, maar bewaart dat niet.</p>
+  <p>Laatste verandering voor je gegevens: op Windows laat de <a href="#driver">experimentele driver</a> vanaf versie 1.3.1 alleen nog Podbalk zelf toe en geen andere programma's.</p>
 
   <div class="summary">
     <p><strong>In het kort</strong></p>
@@ -173,10 +173,11 @@ permalink: /privacy/
     <li><strong>Gespreksdetectie.</strong> De AirPods melden alleen of je praat of niet. Podbalk gebruikt de microfoon niet en ontvangt geen geluid. Gaat het geluid naar je AirPods, dan zet de app het volume van die geluidsuitgang lager zolang je praat.</li>
     <li><strong>Leren van je verbruik.</strong> De app leert per geluidsmodus hoelang een volle lading meegaat. Daarvoor vraagt hij aan Windows of er iets speelt en of het geluid naar je AirPods gaat, ook als <strong>Pauzeren bij uitdoen</strong> uit staat. Podbalk bewaart niet wanneer je luistert.</li>
     <li><strong>Sleutel ophalen.</strong> De app vraagt de sleutels pas bij je AirPods op als je bij <strong>Batterij per 1%</strong> op <strong>Ophalen</strong> klikt. Hij bewaart ze versleuteld, net als sleutels uit een bestand.</li>
-    <li><strong>Andere programma's.</strong> Elk programma dat op je pc draait terwijl je bent aangemeld, kan de driver gebruiken als Podbalk dat niet doet. Zo'n programma kan dan dezelfde gegevens bij je AirPods opvragen, ook de serienummers en de sleutels.</li>
+    <li><strong>Andere programma's.</strong> Vanaf versie 1.3.1 laat de driver alleen Podbalk toe, en dan alleen het exemplaar in <code>C:\Program Files\Podbalk</code>. Alleen een beheerder kan dat bestand vervangen. Andere programma's krijgen geen toegang. Schadelijke software die onder jouw account draait en Podbalk zelf misbruikt, houdt dit niet tegen. Die kan dan bij dezelfde gegevens, ook de serienummers en de sleutels.</li>
+    <li><strong>Driver van versie 1.3.0.</strong> Die laat nog elk programma toe dat op je pc draait terwijl je bent aangemeld. <a href="{{ '/downloads/' | relative_url }}#driver-opnieuw">Installeer de driver opnieuw</a> met de nieuwste versie van Podbalk.</li>
   </ul>
-  <p>De installatie zet de driver in Windows. Ze zet ook het testcertificaat van Podbalk (<code>Podbalk TEST</code>) in twee certificaatwinkels van de computer: die voor vertrouwde basiscertificaten en die voor vertrouwde uitgevers. Windows vertrouwt daardoor alles wat met dat certificaat is ondertekend. Dit geldt voor alle gebruikers van de pc.</p>
-  <p>Je verwijdert de driver en het certificaat in de app, met <strong>Geluidsmodi op Windows (experimenteel)</strong> en daarna <strong>Driver verwijderen</strong>. Verwijder je alleen het programma, dan blijven ze staan. Hoe je de beveiliging van Windows weer aanzet, lees je op de <a href="{{ '/downloads/' | relative_url }}#driver">downloadpagina</a>.</p>
+  <p>De installatie zet Podbalk zelf in <code>C:\Program Files\Podbalk</code> en de driver in Windows. In die map komen geen gegevens over jou of je AirPods. De installatie zet ook het testcertificaat van Podbalk (<code>Podbalk TEST</code>) in twee certificaatwinkels van de computer: die voor vertrouwde basiscertificaten en die voor vertrouwde uitgevers. Windows vertrouwt daardoor alles wat met dat certificaat is ondertekend. Dit geldt voor alle gebruikers van de pc. Het certificaat is 20 jaar geldig. De sleutel om ermee te ondertekenen verdwijnt zodra die versie van Podbalk is gebouwd.</p>
+  <p>Je verwijdert de driver en het certificaat in de app, met <strong>Geluidsmodi op Windows (experimenteel)</strong> en daarna <strong>Driver verwijderen</strong>. Verwijder je alleen het programma, dan blijven ze staan. Draait Podbalk vanuit Program Files, dan blijft het daar na het verwijderen van de driver staan. Het werkt dan verder zonder driver. Hoe je de beveiliging van Windows weer aanzet, lees je op de <a href="{{ '/downloads/' | relative_url }}#driver">downloadpagina</a>.</p>
 
   <h3>Welke gegevens worden opgeslagen</h3>
   <table>
@@ -199,7 +200,7 @@ permalink: /privacy/
   <p>Windows kan een gedownload programma laten controleren door Microsoft. Microsoft verwerkt daarbij gegevens volgens de <a href="https://privacy.microsoft.com/nl-nl/privacystatement">privacyverklaring van Microsoft</a>.</p>
 
   <h3>Wissen</h3>
-  <p>Heb je de <a href="#driver">experimentele driver</a> geïnstalleerd, verwijder die dan eerst in de app. Zet daarna <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Daarmee is ook de sleutel van je AirPods weg. Heb je het opgeslagen sleutelbestand nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
+  <p>Heb je de <a href="#driver">experimentele driver</a> geïnstalleerd, verwijder die dan eerst in de app. Zet daarna <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Staat er een map <code>C:\Program Files\Podbalk</code>, verwijder die dan ook. Windows vraagt daarvoor beheerdersrechten. Met de eerste map is ook de sleutel van je AirPods weg. Heb je het opgeslagen sleutelbestand nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
 
   <h2 id="koppelingen">Koppelingen in de apps</h2>
   <p>Vanaf Android 0.5.0 en Ubuntu 1.3.0, en in elke versie voor Windows, heeft Podbalk een scherm Over Podbalk. Daarin staan koppelingen naar deze website, deze privacyverklaring en de meldingenpagina op GitHub. Op Ubuntu en Windows staat er ook een koppeling naar LibrePods.</p>
