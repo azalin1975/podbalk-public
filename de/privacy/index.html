@@ -8,12 +8,12 @@ permalink: /de/privacy/
 ---
 <article class="container reading">
   <h1>Datenschutzerklärung</h1>
-  <p class="dim">Version 13, gültig ab <time datetime="2026-12-25">25. Dezember 2026</time></p>
+  <p class="dim">Version 14, gültig ab <time datetime="2026-12-25">25. Dezember 2026</time></p>
   <div class="summary">
   <p><strong>Kurz gesagt</strong></p>
   <ul>
     <li>Podbalk sendet keine Daten an den Anbieter oder an andere.</li>
-    <li>Podbalk speichert den letzten Stand deiner AirPods und die gelernte Akkulaufzeit auf deinem eigenen Gerät. Unter Ubuntu kommen eine Einstellung und die Bluetooth-Adresse deiner AirPods hinzu. Unter Windows speichert Podbalk den letzten Stand, deine Einstellungen und, wenn du ihn einrichtest, den Schlüssel deiner AirPods.</li>
+    <li>Podbalk speichert den letzten Stand deiner AirPods und die gelernte Akkulaufzeit auf deinem eigenen Gerät. Unter Android kommt ab Version 0.7.0 eine Einstellung hinzu. Unter Ubuntu kommen eine Einstellung und die Bluetooth-Adresse deiner AirPods hinzu. Unter Windows speichert Podbalk den letzten Stand, deine Einstellungen und, wenn du ihn einrichtest, den Schlüssel deiner AirPods.</li>
     <li>Du brauchst kein Konto. Es gibt keine Werbung und die App enthält keine Analysedienste.</li>
     <li>Die Android-Apps nutzen deinen Standort nicht.</li>
     <li>Diese Website zählt Seitenaufrufe ohne Cookies.</li>
@@ -57,16 +57,17 @@ permalink: /de/privacy/
     <thead><tr><th scope="col">Daten</th><th scope="col">Zweck</th><th scope="col">Wo und wie lange</th></tr></thead>
     <tbody>
       <tr><th scope="row">Akkustand von links, rechts und Case und ob sie laden</th><td data-label="Zweck">Anzeige in App und Widgets, Schätzung der Hörzeit</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis ein neuer Stand den alten ersetzt oder du die Daten löschst</td></tr>
-      <tr><th scope="row">Ob ein AirPod im Ohr ist</th><td data-label="Zweck">Anzeige in der App</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
+      <tr><th scope="row">Ob ein AirPod im Ohr ist</th><td data-label="Zweck">Anzeige in der App und Pausieren deiner Musik (ab Version 0.7.0)</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
       <tr><th scope="row">Modellcode der AirPods</th><td data-label="Zweck">Erkennen des Modells</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
       <tr><th scope="row">Signalstärke</th><td data-label="Zweck">Auswahl des nächstgelegenen Signals und Anzeige in der App</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
       <tr><th scope="row">Zeitpunkt des letzten Stands und der letzten Messung des Case</th><td data-label="Zweck">Anzeigen, wie alt ein Stand ist</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
       <tr><th scope="row">Ob der Akkustand auf 1 % genau oder in Schritten von 10 % gemessen wurde</th><td data-label="Zweck">Anzeige in der App</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
       <tr><th scope="row">Gelernte Akkulaufzeit: die Stunden pro voller Ladung, für jeden Klangmodus (ab Version 0.5.0)</th><td data-label="Zweck">Die Hörzeit besser schätzen</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis eine neue Messung den Wert anpasst oder du die Daten löschst</td></tr>
       <tr><th scope="row">Ob du schon nach der Berechtigung für Benachrichtigungen gefragt wurdest</th><td data-label="Zweck">Nicht immer wieder fragen</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis du die Daten löschst</td></tr>
+      <tr><th scope="row">Ob Pause beim Herausnehmen eingeschaltet ist (ab Version 0.7.0)</th><td data-label="Zweck">Deine Wahl merken</td><td data-label="Wo und wie lange">Auf deinem Gerät, sobald du den Schalter änderst, bis du die Daten löschst</td></tr>
     </tbody>
   </table>
-  <p>Podbalk speichert nur den letzten Stand und die gelernte Akkulaufzeit und legt keinen Verlauf an. Die App speichert weder Bluetooth-Adresse noch Seriennummer oder Namen deiner AirPods.</p>
+  <p>Von deinen AirPods speichert Podbalk nur den letzten Stand und die gelernte Akkulaufzeit und legt keinen Verlauf an. Die App speichert weder Bluetooth-Adresse noch Seriennummer oder Namen deiner AirPods.</p>
 
   <h3>Daten während der direkten Verbindung</h3>
   <ul>
@@ -74,6 +75,7 @@ permalink: /de/privacy/
     <li><strong>Gerätedaten.</strong> Die AirPods übermitteln dann auch ihre Modellnummer, Firmwareversion und Seriennummern. Die App zeigt sie an und hält sie nur im Arbeitsspeicher, solange die Verbindung besteht. Sie werden nicht gespeichert.</li>
     <li><strong>Gesprächserkennung.</strong> Die AirPods erkennen selbst, dass du sprichst, und melden nur das. Podbalk nutzt das Mikrofon nicht und empfängt keinen Ton.</li>
     <li><strong>Lernen aus deinem Verbrauch.</strong> Ab Version 0.5.0 lernt die App bei AirPods 5 mit kabellosem Ladecase, wie lange eine volle Ladung reicht. Während sie die direkte Verbindung zu deinen AirPods aufbaut oder hält, prüft sie dafür, ob Medien, ein Spiel oder Ton unbekannter Art läuft. Android meldet nur, dass Ton läuft und welcher Art er ist, nicht aus welcher App er kommt. Podbalk hört oder speichert den Ton nicht und speichert auch nicht, wann du hörst. Dafür ist keine zusätzliche Berechtigung nötig.</li>
+    <li><strong>Pause beim Herausnehmen.</strong> Ab Version 0.7.0 kann die App deine Musik oder dein Video pausieren, wenn du einen AirPod herausnimmst, und fortsetzen, wenn du ihn innerhalb von zehn Minuten wieder einsetzt. Das ist standardmäßig eingeschaltet und klappt nur mit einer direkten Verbindung. Du schaltest es mit dem Schalter unter Gesprächserkennung aus. Podbalk fragt dafür Android, ob Musik oder Video läuft und ob der Ton an deine AirPods geht. Dazu vergleicht es das Ende der Bluetooth-Adresse der Tonausgabe mit dem deiner AirPods. Das geschieht nur im Arbeitsspeicher und die Adresse wird nicht gespeichert. Danach sendet die App einen Befehl zum Pausieren oder Abspielen, wie eine Taste an einem Kopfhörer. Podbalk bekommt weder Titel noch Interpret oder Namen des Players zu sehen. Der Zeitpunkt der Pause bleibt nur im Arbeitsspeicher. Dafür ist keine zusätzliche Berechtigung nötig.</li>
   </ul>
 
   <h3 id="sleutel-android">Schlüssel für Windows speichern</h3>
@@ -238,6 +240,7 @@ permalink: /de/privacy/
   <table>
     <thead><tr><th scope="col">Datum</th><th scope="col">Änderung</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 14: Podbalk 0.7.0 für Android, mit Pause beim Herausnehmen</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 13: Podbalk 0.6.0 für Android kann den Schlüssel für Windows speichern</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 12: Podbalk 1.2.0 für Windows und 1.4.0 für Ubuntu, mit einem Schlüssel für den Akkustand auf 1 % genau</td></tr>
       <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 11: Podbalk 1.1.0 für Windows, mit Pause beim Herausnehmen, Aktivität und Deckel</td></tr>

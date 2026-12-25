@@ -8,12 +8,12 @@ permalink: /fr/privacy/
 ---
 <article class="container reading">
   <h1>Politique de confidentialité</h1>
-  <p class="dim">Version 13, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
+  <p class="dim">Version 14, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
   <div class="summary">
   <p><strong>En bref</strong></p>
   <ul>
     <li>Podbalk n’envoie aucune donnée à son éditeur ni à d’autres.</li>
-    <li>Podbalk conserve le dernier relevé de vos AirPods et l’autonomie apprise sur votre propre appareil. Sur Ubuntu s’y ajoutent un réglage et l’adresse Bluetooth de vos AirPods. Sur Windows, Podbalk conserve le dernier relevé, vos réglages et, si vous la configurez, la clé de vos AirPods.</li>
+    <li>Podbalk conserve le dernier relevé de vos AirPods et l’autonomie apprise sur votre propre appareil. Sur Android, il conserve aussi un réglage à partir de la version 0.7.0. Sur Ubuntu s’y ajoutent un réglage et l’adresse Bluetooth de vos AirPods. Sur Windows, Podbalk conserve le dernier relevé, vos réglages et, si vous la configurez, la clé de vos AirPods.</li>
     <li>Vous n’avez pas besoin de compte. Il n’y a pas de publicité et l’application ne contient aucun outil d’analyse.</li>
     <li>Les applications Android n’utilisent pas votre position.</li>
     <li>Ce site compte les pages vues sans cookies.</li>
@@ -57,16 +57,17 @@ permalink: /fr/privacy/
     <thead><tr><th scope="col">Donnée</th><th scope="col">Utilité</th><th scope="col">Où et combien de temps</th></tr></thead>
     <tbody>
       <tr><th scope="row">Batterie gauche, droite et du boîtier, et si ces éléments sont en charge</th><td data-label="Utilité">Affichage dans l’application et les widgets, estimation du temps d’écoute</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à ce qu’un nouveau relevé remplace l’ancien ou que vous supprimiez les données</td></tr>
-      <tr><th scope="row">Si un AirPod est dans votre oreille</th><td data-label="Utilité">Affichage dans l’application</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
+      <tr><th scope="row">Si un AirPod est dans votre oreille</th><td data-label="Utilité">Affichage dans l’application et mise en pause de votre musique (à partir de la version 0.7.0)</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
       <tr><th scope="row">Code de modèle des AirPods</th><td data-label="Utilité">Reconnaître le modèle</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
       <tr><th scope="row">Puissance du signal</th><td data-label="Utilité">Choisir le signal le plus proche et l’afficher dans l’application</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
       <tr><th scope="row">Heure du dernier relevé et de la dernière mesure du boîtier</th><td data-label="Utilité">Indiquer l’ancienneté d’un relevé</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
       <tr><th scope="row">Si la batterie a été mesurée à 1 % près ou par paliers de 10 %</th><td data-label="Utilité">Affichage dans l’application</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
       <tr><th scope="row">Autonomie apprise : le nombre d’heures par charge complète, pour chaque mode sonore (à partir de la version 0.5.0)</th><td data-label="Utilité">Mieux estimer le temps d’écoute</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à ce qu’une nouvelle mesure ajuste ce nombre ou que vous supprimiez les données</td></tr>
       <tr><th scope="row">Si l’autorisation des notifications vous a déjà été demandée</th><td data-label="Utilité">Ne pas la redemander sans cesse</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à ce que vous supprimiez les données</td></tr>
+      <tr><th scope="row">Si Pause au retrait est activé (à partir de la version 0.7.0)</th><td data-label="Utilité">Mémoriser votre choix</td><td data-label="Où et combien de temps">Sur votre appareil, dès que vous modifiez l’option, jusqu’à ce que vous supprimiez les données</td></tr>
     </tbody>
   </table>
-  <p>Podbalk ne conserve que le dernier relevé et l’autonomie apprise et ne constitue aucun historique. L’application n’enregistre ni l’adresse Bluetooth, ni le numéro de série, ni le nom de vos AirPods.</p>
+  <p>De vos AirPods, Podbalk ne conserve que le dernier relevé et l’autonomie apprise et ne constitue aucun historique. L’application n’enregistre ni l’adresse Bluetooth, ni le numéro de série, ni le nom de vos AirPods.</p>
 
   <h3>Données pendant la connexion directe</h3>
   <ul>
@@ -74,6 +75,7 @@ permalink: /fr/privacy/
     <li><strong>Données de l’appareil.</strong> Les AirPods transmettent alors aussi leur numéro de modèle, la version du firmware et leurs numéros de série. L’application les affiche et ne les garde qu’en mémoire vive, tant que la connexion existe. Ils ne sont pas enregistrés.</li>
     <li><strong>Détection des conversations.</strong> Les AirPods détectent eux-mêmes que vous parlez et ne signalent que cela. Podbalk n’utilise pas le micro et ne reçoit aucun son.</li>
     <li><strong>Apprentissage de votre utilisation.</strong> À partir de la version 0.5.0, l’application apprend combien de temps dure une charge complète avec les AirPods 5 à boîtier de charge sans fil. Pendant qu’elle établit ou maintient la connexion directe à vos AirPods, elle vérifie pour cela si un média, un jeu ou un son de type inconnu est en cours de lecture. Android indique seulement qu’un son est lu et de quel type il s’agit, pas de quelle application il vient. Podbalk n’entend pas et n’enregistre pas le son, et n’enregistre pas quand vous écoutez. Aucune autorisation supplémentaire n’est nécessaire.</li>
+    <li><strong>Pause au retrait.</strong> À partir de la version 0.7.0, l’application peut mettre votre musique ou votre vidéo en pause quand vous retirez un AirPod et la reprendre si vous le remettez dans les dix minutes. Cette fonction est activée par défaut et ne marche qu’avec une connexion directe. Vous la désactivez avec l’option sous Détection des conversations. Pour cela, Podbalk demande à Android si de la musique ou une vidéo est en cours de lecture et si le son va vers vos AirPods. Il compare alors la fin de l’adresse Bluetooth de la sortie audio avec celle de vos AirPods. Cela se fait uniquement en mémoire vive et l’adresse n’est pas enregistrée. L’application envoie ensuite une commande de pause ou de lecture, comme un bouton sur un casque. Podbalk ne voit ni le titre, ni l’artiste, ni le nom du lecteur. Le moment de la pause reste uniquement en mémoire vive. Aucune autorisation supplémentaire n’est nécessaire.</li>
   </ul>
 
   <h3 id="sleutel-android">Enregistrer la clé pour Windows</h3>
@@ -238,6 +240,7 @@ permalink: /fr/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Modification</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 14 : Podbalk 0.7.0 pour Android, avec pause au retrait</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 13 : Podbalk 0.6.0 pour Android peut enregistrer la clé pour Windows</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 12 : Podbalk 1.2.0 pour Windows et 1.4.0 pour Ubuntu, avec une clé pour la batterie à 1 % près</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 11 : Podbalk 1.1.0 pour Windows, avec pause au retrait, activité et couvercle</td></tr>

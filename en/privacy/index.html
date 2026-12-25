@@ -8,12 +8,12 @@ permalink: /en/privacy/
 ---
 <article class="container reading">
   <h1>Privacy policy</h1>
-  <p class="dim">Version 13, effective from <time datetime="2026-12-25">25 December 2026</time></p>
+  <p class="dim">Version 14, effective from <time datetime="2026-12-25">25 December 2026</time></p>
   <div class="summary">
   <p><strong>In short</strong></p>
   <ul>
     <li>Podbalk does not send any data to the developer or to anyone else.</li>
-    <li>Podbalk keeps the latest reading from your AirPods and the learned battery life on your own device. On Ubuntu it also keeps one setting and the Bluetooth address of your AirPods. On Windows, Podbalk keeps the latest reading, your settings and, if you set it, the key of your AirPods.</li>
+    <li>Podbalk keeps the latest reading from your AirPods and the learned battery life on your own device. On Android it also keeps one setting from version 0.7.0. On Ubuntu it also keeps one setting and the Bluetooth address of your AirPods. On Windows, Podbalk keeps the latest reading, your settings and, if you set it, the key of your AirPods.</li>
     <li>You do not need an account. There are no ads and the app contains no analytics.</li>
     <li>The Android apps do not use your location.</li>
     <li>This website counts page views without cookies.</li>
@@ -57,16 +57,17 @@ permalink: /en/privacy/
     <thead><tr><th scope="col">Data</th><th scope="col">Purpose</th><th scope="col">Where and how long</th></tr></thead>
     <tbody>
       <tr><th scope="row">Battery level of the left and right AirPod and the case, and whether they are charging</th><td data-label="Purpose">Showing it in the app and widgets, and estimating the listening time</td><td data-label="Where and how long">On your device, until a new reading replaces the old one or you delete the data</td></tr>
-      <tr><th scope="row">Whether an AirPod is in your ear</th><td data-label="Purpose">Showing it in the app</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
+      <tr><th scope="row">Whether an AirPod is in your ear</th><td data-label="Purpose">Showing it in the app, and pausing your music (from version 0.7.0)</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
       <tr><th scope="row">Model code of the AirPods</th><td data-label="Purpose">Recognising the model</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
       <tr><th scope="row">Signal strength</th><td data-label="Purpose">Choosing the nearest signal and showing it in the app</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
       <tr><th scope="row">Time of the latest reading and of the last case measurement</th><td data-label="Purpose">Showing how old a reading is</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
       <tr><th scope="row">Whether the battery level was measured to the nearest 1% or in steps of 10%</th><td data-label="Purpose">Showing it in the app</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
       <tr><th scope="row">Learned battery life: the number of hours per full charge, for each sound mode (from version 0.5.0)</th><td data-label="Purpose">Estimating the listening time better</td><td data-label="Where and how long">On your device, until a new measurement adjusts the number or you delete the data</td></tr>
       <tr><th scope="row">Whether you have already been asked for the notification permission</th><td data-label="Purpose">Not asking again and again</td><td data-label="Where and how long">On your device, until you delete the data</td></tr>
+      <tr><th scope="row">Whether Pause when taken out is on (from version 0.7.0)</th><td data-label="Purpose">Remembering your choice</td><td data-label="Where and how long">On your device, once you change the switch, until you delete the data</td></tr>
     </tbody>
   </table>
-  <p>Podbalk only keeps the latest reading and the learned battery life and does not build up a history. The app does not store the Bluetooth address, serial number or name of your AirPods.</p>
+  <p>Of your AirPods, Podbalk only keeps the latest reading and the learned battery life and does not build up a history. The app does not store the Bluetooth address, serial number or name of your AirPods.</p>
 
   <h3>Data during the direct connection</h3>
   <ul>
@@ -74,6 +75,7 @@ permalink: /en/privacy/
     <li><strong>Device details.</strong> The AirPods then also report their model number, firmware version and serial numbers. The app shows these and only keeps them in working memory for as long as the connection exists. They are not stored.</li>
     <li><strong>Conversation detection.</strong> The AirPods notice by themselves that you are talking and only report that. Podbalk does not use the microphone and receives no audio.</li>
     <li><strong>Learning from your use.</strong> From version 0.5.0, the app learns how long a full charge lasts with AirPods 5 with a wireless charging case. While the app is setting up or has a direct connection to your AirPods, it checks whether media, a game or sound of an unknown type is playing. Android only reports that sound is playing and what type it is, not which app it comes from. Podbalk does not hear or store the sound and does not store when you listen. No extra permission is needed for this.</li>
+    <li><strong>Pause when taken out.</strong> From version 0.7.0, the app can pause your music or video when you take an AirPod out, and resume it if you put it back in within ten minutes. This is on by default and only works with a direct connection. You turn it off with the switch below Conversation detection. To do this, Podbalk asks Android whether music or video is playing and whether the sound goes to your AirPods. It then compares the end of the Bluetooth address of the sound output with that of your AirPods. This only happens in working memory and the address is not stored. The app then sends a command to pause or play, like a button on a pair of headphones. Podbalk does not get to see the title, artist or name of the player. The time of the pause is only kept in working memory. No extra permission is needed for this.</li>
   </ul>
 
   <h3 id="sleutel-android">Saving the key for Windows</h3>
@@ -238,6 +240,7 @@ permalink: /en/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Change</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 14: Podbalk 0.7.0 for Android, with pause when taken out</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 13: Podbalk 0.6.0 for Android can save the key for Windows</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 12: Podbalk 1.2.0 for Windows and 1.4.0 for Ubuntu, with a key for the battery level to the nearest 1%</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 11: Podbalk 1.1.0 for Windows, with pause when taken out, activity and lid</td></tr>
