@@ -55,7 +55,7 @@ permalink: /es/downloads/
   <p>Tus ajustes y el último nivel del estuche se conservan. En la <a href="{{ '/es/privacy/' | relative_url }}#ubuntu">política de privacidad</a> se explica cómo borrarlos también.</p>
 
   <h2 id="windows">Podbalk para Windows 11</h2>
-  <p>Podbalk muestra la batería de tus AirPods en pasos del 10 %, o <a href="#sleutel">con una precisión del 1 % con una clave</a> de Podbalk en Ubuntu. Hay un icono junto al reloj y una ventana. Tu música puede pausarse cuando te quitas un AirPod. Consulta <a href="{{ '/es/features/' | relative_url }}#windows">todas las funciones</a>.</p>
+  <p>Podbalk muestra la batería de tus AirPods en pasos del 10 %, o <a href="#sleutel">con una precisión del 1 % con una clave</a> de Podbalk en Ubuntu o Android. Hay un icono junto al reloj y una ventana. Tu música puede pausarse cuando te quitas un AirPod. Consulta <a href="{{ '/es/features/' | relative_url }}#windows">todas las funciones</a>.</p>
   <p class="notice"><strong>Esta versión hace menos que las de Ubuntu y Android.</strong> No es posible: elegir el modo de sonido, la detección de conversaciones ni los avisos de batería baja. Windows no permite que los programas normales se conecten directamente a los AirPods. Los modos de sonido y la detección de conversaciones requieren un controlador firmado por Microsoft.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Descargar para Windows 11</a></p>
   <table>
@@ -86,16 +86,20 @@ permalink: /es/downloads/
   <p>Si no ves el icono, haz clic en la flecha junto al reloj. Arrastra el icono a la barra de tareas para verlo siempre. Si cierras la ventana, Podbalk sigue junto al reloj. Haz clic con el botón derecho en el icono para ver <strong>Iniciar con Windows</strong> y <strong>Salir</strong>.</p>
 
   <h3 id="sleutel">Batería con una precisión del 1 %</h3>
-  <p>Sin ningún paso adicional, ves la batería en pasos del 10 %. Si también usas Podbalk en Ubuntu, puedes guardar allí un archivo de clave. Después, Podbalk en Windows muestra la batería con una precisión del 1 % y reconoce tus propios AirPods. Solo hay que hacerlo una vez.</p>
+  <p>Sin ningún paso adicional, ves la batería en pasos del 10 %. Con un archivo de clave de Podbalk en Ubuntu o Android, Podbalk en Windows la muestra con una precisión del 1 % y reconoce tus propios AirPods. Solo hay que hacerlo una vez. Si no puedes usar ninguno de los dos, la batería sigue en pasos del 10 %.</p>
+  <p>Primero guarda la clave. Elige una de estas dos formas:</p>
+  <ul>
+    <li><strong>En Ubuntu.</strong> Instala <a href="#ubuntu">Podbalk 1.4.0 o posterior</a> y conecta tus AirPods. Abre <strong>Podbalk</strong> y, en <strong>Ajustes avanzados</strong>, elige <strong>Guardar la clave para Windows</strong>.</li>
+    <li><strong>En Android.</strong> Instala <a href="#android">Podbalk volledig 0.6.0 o posterior</a> y conecta tus AirPods al teléfono. Debajo de <strong>Detección de conversaciones</strong>, toca <strong>Guardar la clave para Windows</strong> y después <strong>Guardar</strong>. Elige una carpeta en el propio teléfono, no una carpeta en la nube. El botón solo aparece si la aplicación está conectada directamente a tus AirPods. Eso no funciona en todos los dispositivos.</li>
+  </ul>
+  <p>Después, continúa así:</p>
   <ol>
-    <li>En Ubuntu, instala <a href="#ubuntu">Podbalk 1.4.0 o posterior</a> y conecta tus AirPods.</li>
-    <li>Abre <strong>Podbalk</strong> en Ubuntu. En <strong>Ajustes avanzados</strong>, elige <strong>Guardar la clave para Windows</strong>.</li>
-    <li>Pasa el archivo a tu PC con Windows, por ejemplo con una memoria USB.</li>
-    <li>Abre la ventana de Podbalk en Windows. Junto a <strong>Batería en pasos del 1 %</strong>, haz clic en <strong>Elegir archivo…</strong> y elige el archivo de clave.</li>
-    <li>Borra el archivo de clave en los dos ordenadores y también de la memoria USB.</li>
+    <li>Pasa el archivo <code>podbalk-sleutel.json</code> a tu PC con Windows, por ejemplo con un cable USB o una memoria USB.</li>
+    <li>Abre la ventana de Podbalk en Windows. Junto a <strong>Batería en pasos del 1 %</strong>, haz clic en <strong>Elegir archivo…</strong> y elige el archivo de clave. La ventana solo menciona Ubuntu, pero un archivo de Android tiene el mismo formato.</li>
+    <li>Borra el archivo de clave en tu teléfono u ordenador con Ubuntu y también en tu PC con Windows. Si has usado una memoria USB, bórralo también allí.</li>
   </ol>
   <p class="notice"><strong>No compartas el archivo de clave con nadie.</strong> Quien lo tenga puede reconocer tus AirPods cerca y leer su batería. El archivo no está cifrado.</p>
-  <p>La clave solo se puede guardar con Podbalk en Ubuntu, no con la aplicación para Android. En los AirPods 5 probados, la clave siguió igual después de volver a vincularlos. No se han probado otros modelos ni el restablecimiento de fábrica.</p>
+  <p>En los AirPods 5 probados, la clave siguió igual después de volver a vincularlos. Android dio allí las mismas claves que Ubuntu. Todavía no se ha abierto en Windows un archivo de Android. No se han probado otros modelos ni el restablecimiento de fábrica.</p>
 
   <h3>Actualizar y eliminar en Windows</h3>
   <p>Podbalk no se actualiza solo. Las versiones nuevas aparecerán en esta página. Cuando haya una, cierra la versión antigua, inicia la nueva y borra el archivo antiguo.</p>
@@ -143,7 +147,7 @@ permalink: /es/downloads/
     <tbody>
       <tr><th scope="row">Versión</th><td>{{ site.data.apk.version }}</td></tr>
       <tr><th scope="row">Archivo</th><td><code>{{ site.data.apk.file }}</code></td></tr>
-      <tr><th scope="row">Tamaño</th><td>1,9 MB (1 892 702 bytes)</td></tr>
+      <tr><th scope="row">Tamaño</th><td>1,9 MB (1 913 182 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.apk.sha256 }}</code></td></tr>
       <tr><th scope="row">ID de la aplicación</th><td><code>nl.podbalk.volledig</code></td></tr>
       <tr><th scope="row">Idiomas</th><td>Neerlandés, inglés, alemán, francés y español</td></tr>
@@ -151,7 +155,7 @@ permalink: /es/downloads/
       <tr><th scope="row">Probado en</th><td>Solo en un Samsung Galaxy S23+ con Android 17, con unos AirPods 5 con estuche de carga inalámbrica</td></tr>
     </tbody>
   </table>
-  <p>En tu teléfono, esta aplicación se llama <strong>Podbalk volledig</strong>. «Volledig» significa «completo» en neerlandés. Muestra la batería con una precisión del 1 % y controla los modos de sonido y la detección de conversaciones. Consulta <a href="{{ '/es/features/' | relative_url }}#android">todas las funciones</a>. La aplicación que ahora se <a href="#testers">prueba</a> a través de Google Play tiene las mismas funciones. No uses las dos a la vez: dos aplicaciones conectadas al mismo tiempo a los mismos AirPods dan problemas.</p>
+  <p>En tu teléfono, esta aplicación se llama <strong>Podbalk volledig</strong>. «Volledig» significa «completo» en neerlandés. Muestra la batería con una precisión del 1 % y controla los modos de sonido y la detección de conversaciones. Consulta <a href="{{ '/es/features/' | relative_url }}#android">todas las funciones</a>. La aplicación que ahora se <a href="#testers">prueba</a> a través de Google Play tiene las mismas funciones. Una versión nueva puede aparecer en Google Play más tarde que aquí. No uses las dos a la vez: dos aplicaciones conectadas al mismo tiempo a los mismos AirPods dan problemas.</p>
   <p>La aplicación sigue el idioma de tu teléfono. Si no admite ese idioma, aparece en inglés. A partir de Android 13 también puedes elegir un idioma propio para la aplicación en los ajustes de Android.</p>
 
   <h3 id="vooraf">Lo que debes saber antes de instalarla</h3>

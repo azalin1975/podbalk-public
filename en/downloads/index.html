@@ -55,7 +55,7 @@ permalink: /en/downloads/
   <p>Your settings and the last case level are kept. The <a href="{{ '/en/privacy/' | relative_url }}#ubuntu">privacy policy</a> explains how to delete those too.</p>
 
   <h2 id="windows">Podbalk for Windows 11</h2>
-  <p>Podbalk shows the battery level of your AirPods in steps of 10%, or <a href="#sleutel">to the nearest 1% with a key</a> from Podbalk on Ubuntu. There is an icon next to the clock and a window. Your music can pause when you take an AirPod out. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
+  <p>Podbalk shows the battery level of your AirPods in steps of 10%, or <a href="#sleutel">to the nearest 1% with a key</a> from Podbalk on Ubuntu or Android. There is an icon next to the clock and a window. Your music can pause when you take an AirPod out. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
   <p class="notice"><strong>This version does less than the ones for Ubuntu and Android.</strong> Not possible are: choosing sound modes, conversation detection and low battery notifications. Windows does not let ordinary programs connect directly to AirPods. Sound modes and conversation detection require a driver signed by Microsoft.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download for Windows 11</a></p>
   <table>
@@ -86,16 +86,20 @@ permalink: /en/downloads/
   <p>If you do not see the icon, click the arrow next to the clock. Drag the icon to the taskbar to keep it in view. If you close the window, Podbalk stays next to the clock. Right-click the icon for <strong>Start with Windows</strong> and <strong>Quit</strong>.</p>
 
   <h3 id="sleutel">Battery level to the nearest 1%</h3>
-  <p>Without any extra steps, you see the battery level in steps of 10%. If you also use Podbalk on Ubuntu, you can save a key file there. Podbalk on Windows then shows the battery level to the nearest 1% and recognises your own AirPods. You only need to do this once.</p>
+  <p>Without any extra steps, you see the battery level in steps of 10%. With a key file from Podbalk on Ubuntu or Android, Podbalk on Windows shows it to the nearest 1% and recognises your own AirPods. You only need to do this once. If you cannot use either, the level stays in steps of 10%.</p>
+  <p>First save the key. Choose one of these two ways:</p>
+  <ul>
+    <li><strong>On Ubuntu.</strong> Install <a href="#ubuntu">Podbalk 1.4.0 or later</a> and connect your AirPods. Open <strong>Podbalk</strong> and, under <strong>Advanced settings</strong>, choose <strong>Save key for Windows</strong>.</li>
+    <li><strong>On Android.</strong> Install <a href="#android">Podbalk volledig 0.6.0 or later</a> and connect your AirPods to your phone. Below <strong>Conversation detection</strong>, tap <strong>Save key for Windows</strong> and then <strong>Save</strong>. Choose a folder on your phone itself, not a cloud folder. The button is only there when the app is directly connected to your AirPods. That does not work on every device.</li>
+  </ul>
+  <p>Then continue like this:</p>
   <ol>
-    <li>On Ubuntu, install <a href="#ubuntu">Podbalk 1.4.0 or later</a> and connect your AirPods.</li>
-    <li>Open <strong>Podbalk</strong> on Ubuntu. Under <strong>Advanced settings</strong>, choose <strong>Save key for Windows</strong>.</li>
-    <li>Transfer the file to your Windows PC, for example with a USB stick.</li>
-    <li>Open the Podbalk window on Windows. Next to <strong>Battery in steps of 1%</strong>, click <strong>Choose file…</strong> and choose the key file.</li>
-    <li>Delete the key file on both computers, and from the USB stick as well.</li>
+    <li>Transfer the file <code>podbalk-sleutel.json</code> to your Windows PC, for example with a USB cable or USB stick.</li>
+    <li>Open the Podbalk window on Windows. Next to <strong>Battery in steps of 1%</strong>, click <strong>Choose file…</strong> and choose the key file. The window only mentions Ubuntu, but a file from Android has the same format.</li>
+    <li>Delete the key file on your phone or Ubuntu computer and on your Windows PC. If you used a USB stick, delete it there too.</li>
   </ol>
   <p class="notice"><strong>Do not share the key file with anyone.</strong> Whoever has it can recognise your AirPods nearby and read their battery level. The file is not encrypted.</p>
-  <p>You can only save the key with Podbalk on Ubuntu, not with the Android app. On the AirPods 5 we tested, the key stayed the same after pairing them again. Other models and a factory reset have not been tested.</p>
+  <p>On the AirPods 5 we tested, the key stayed the same after pairing them again. Android gave the same keys as Ubuntu there. A file from Android has not been opened on Windows yet. Other models and a factory reset have not been tested.</p>
 
   <h3>Update and remove on Windows</h3>
   <p>Podbalk does not update itself. New versions will appear on this page. When there is one, quit the old version, start the new one and delete the old file.</p>
@@ -143,7 +147,7 @@ permalink: /en/downloads/
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.apk.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.apk.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>1.9 MB (1,892,702 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>1.9 MB (1,913,182 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.apk.sha256 }}</code></td></tr>
       <tr><th scope="row">App ID</th><td><code>nl.podbalk.volledig</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
@@ -151,7 +155,7 @@ permalink: /en/downloads/
       <tr><th scope="row">Tested on</th><td>Only on a Samsung Galaxy S23+ with Android 17, using AirPods 5 with a wireless charging case</td></tr>
     </tbody>
   </table>
-  <p>On your phone this app is called <strong>Podbalk volledig</strong>. ‘Volledig’ is Dutch for ‘full’. It shows the battery level to the nearest 1% and controls the sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#android">all features</a>. The app now being <a href="#testers">tested</a> through Google Play has the same features. Do not use them side by side: two apps connecting to the same AirPods at once cause problems.</p>
+  <p>On your phone this app is called <strong>Podbalk volledig</strong>. ‘Volledig’ is Dutch for ‘full’. It shows the battery level to the nearest 1% and controls the sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#android">all features</a>. The app now being <a href="#testers">tested</a> through Google Play has the same features. A new version may appear on Google Play later than here. Do not use them side by side: two apps connecting to the same AirPods at once cause problems.</p>
   <p>The app follows your phone’s language. If the app does not support that language, it is in English. From Android 13, you can also choose a separate language for the app in Android’s settings.</p>
 
   <h3 id="vooraf">What you should know beforehand</h3>

@@ -55,7 +55,7 @@ permalink: /downloads/
   <p>Je instellingen en de laatste stand van het doosje blijven dan staan. In de <a href="{{ '/privacy/' | relative_url }}#ubuntu">privacyverklaring</a> lees je hoe je die ook wist.</p>
 
   <h2 id="windows">Podbalk voor Windows 11</h2>
-  <p>Podbalk toont de batterij van je AirPods per 10%, of <a href="#sleutel">per 1% met een sleutel</a> uit Podbalk op Ubuntu. Er is een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
+  <p>Podbalk toont de batterij van je AirPods per 10%, of <a href="#sleutel">per 1% met een sleutel</a> uit Podbalk op Ubuntu of Android. Er is een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
   <p class="notice"><strong>Deze versie kan minder dan die voor Ubuntu en Android.</strong> Niet mogelijk zijn: geluidsmodi kiezen, gespreksdetectie en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden. Geluidsmodi en gespreksdetectie vragen een stuurprogramma dat door Microsoft is ondertekend.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download voor Windows 11</a></p>
   <table>
@@ -86,16 +86,20 @@ permalink: /downloads/
   <p>Zie je het pictogram niet, klik dan op het pijltje naast de klok. Sleep het pictogram naar de taakbalk om het altijd te zien. Sluit je het venster, dan blijft Podbalk bij de klok staan. Klik met de rechtermuisknop op het pictogram voor <strong>Starten met Windows</strong> en <strong>Afsluiten</strong>.</p>
 
   <h3 id="sleutel">Batterij per 1%</h3>
-  <p>Zonder extra stap zie je de batterij per 10%. Gebruik je Podbalk ook op Ubuntu, dan kun je daar een sleutelbestand opslaan. Podbalk op Windows toont de batterij daarna per 1% en herkent je eigen AirPods. Dit hoef je maar één keer te doen.</p>
+  <p>Zonder extra stap zie je de batterij per 10%. Met een sleutelbestand uit Podbalk op Ubuntu of Android toont Podbalk op Windows de batterij per 1% en herkent het je eigen AirPods. Dit hoef je maar één keer te doen. Kun je geen van beide gebruiken, dan blijft de batterij per 10%.</p>
+  <p>Sla eerst de sleutel op. Kies één van deze twee manieren:</p>
+  <ul>
+    <li><strong>Op Ubuntu.</strong> Installeer <a href="#ubuntu">Podbalk 1.4.0 of nieuwer</a> en verbind je AirPods. Open <strong>Podbalk</strong> en kies bij <strong>Geavanceerde instellingen</strong> voor <strong>Sleutel voor Windows opslaan</strong>.</li>
+    <li><strong>Op Android.</strong> Installeer <a href="#android">Podbalk volledig 0.6.0 of nieuwer</a> en verbind je AirPods met je telefoon. Tik onder <strong>Gespreksdetectie</strong> op <strong>Sleutel voor Windows opslaan</strong> en daarna op <strong>Opslaan</strong>. Kies een map op je telefoon zelf, geen cloudmap. De knop is er alleen als de app rechtstreeks met je AirPods verbonden is. Dat lukt niet op elk toestel.</li>
+  </ul>
+  <p>Ga daarna zo verder:</p>
   <ol>
-    <li>Installeer op Ubuntu <a href="#ubuntu">Podbalk 1.4.0 of nieuwer</a> en verbind je AirPods.</li>
-    <li>Open <strong>Podbalk</strong> op Ubuntu. Kies bij <strong>Geavanceerde instellingen</strong> voor <strong>Sleutel voor Windows opslaan</strong>.</li>
-    <li>Zet het bestand over naar je Windows-pc, bijvoorbeeld met een usb-stick.</li>
-    <li>Open het venster van Podbalk op Windows. Klik bij <strong>Batterij per 1%</strong> op <strong>Kies bestand…</strong> en kies het sleutelbestand.</li>
-    <li>Verwijder het sleutelbestand op beide computers, en ook van de usb-stick.</li>
+    <li>Zet het bestand <code>podbalk-sleutel.json</code> over naar je Windows-pc, bijvoorbeeld met een usb-kabel of usb-stick.</li>
+    <li>Open het venster van Podbalk op Windows. Klik bij <strong>Batterij per 1%</strong> op <strong>Kies bestand…</strong> en kies het sleutelbestand. Het venster noemt alleen Ubuntu, maar een bestand van Android heeft dezelfde vorm.</li>
+    <li>Verwijder het sleutelbestand op je telefoon of Ubuntu-computer én op je Windows-pc. Gebruikte je een usb-stick, verwijder het daar dan ook.</li>
   </ol>
   <p class="notice"><strong>Deel het sleutelbestand met niemand.</strong> Wie het heeft, kan je AirPods in de buurt herkennen en hun batterij aflezen. Het bestand is niet versleuteld.</p>
-  <p>Je kunt de sleutel alleen opslaan met Podbalk op Ubuntu, niet met de Android-app. Op de geteste AirPods 5 bleef de sleutel gelijk na opnieuw koppelen. Andere modellen en terugzetten naar fabrieksinstellingen zijn niet getest.</p>
+  <p>Op de geteste AirPods 5 bleef de sleutel gelijk na opnieuw koppelen. Android gaf daar dezelfde sleutels als Ubuntu. Een bestand van Android is nog niet op Windows geopend. Andere modellen en terugzetten naar fabrieksinstellingen zijn niet getest.</p>
 
   <h3>Bijwerken en verwijderen op Windows</h3>
   <p>Podbalk werkt zichzelf niet bij. Een nieuwe versie komt op deze pagina te staan. Sluit dan de oude versie af, start de nieuwe en verwijder het oude bestand.</p>
@@ -143,7 +147,7 @@ permalink: /downloads/
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.apk.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.apk.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>1,9 MB (1.892.702 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>1,9 MB (1.913.182 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.apk.sha256 }}</code></td></tr>
       <tr><th scope="row">App-ID</th><td><code>nl.podbalk.volledig</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
@@ -151,7 +155,7 @@ permalink: /downloads/
       <tr><th scope="row">Getest op</th><td>Alleen op een Samsung Galaxy S23+ met Android 17, met AirPods 5 met draadloos oplaaddoosje</td></tr>
     </tbody>
   </table>
-  <p>Deze app heet op je telefoon <strong>Podbalk volledig</strong>. Hij toont de batterij per 1% en bedient de geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#android">alle functies</a>. De app die nu via Google Play wordt <a href="#testers">getest</a>, heeft dezelfde functies. Gebruik ze niet naast elkaar: twee apps die tegelijk met dezelfde AirPods verbinden, geven problemen.</p>
+  <p>Deze app heet op je telefoon <strong>Podbalk volledig</strong>. Hij toont de batterij per 1% en bedient de geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#android">alle functies</a>. De app die nu via Google Play wordt <a href="#testers">getest</a>, heeft dezelfde functies. Een nieuwe versie kan in Google Play later verschijnen dan hier. Gebruik ze niet naast elkaar: twee apps die tegelijk met dezelfde AirPods verbinden, geven problemen.</p>
   <p>De app volgt de taal van je telefoon. Ondersteunt de app die taal niet, dan is hij in het Engels. Vanaf Android 13 kun je in de instellingen van Android ook een eigen taal voor de app kiezen.</p>
 
   <h3 id="vooraf">Wat je vooraf moet weten</h3>

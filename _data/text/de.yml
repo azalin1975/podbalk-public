@@ -63,7 +63,7 @@ home:
   q2: Warum sehe ich keinen Akkustand für das Case?
   a2: Das Case meldet seinen Stand nur, wenn ein AirPod darin liegt. Lege kurz einen hinein, um zu messen. Podbalk merkt sich danach den letzten Stand und zeigt, wie alt er ist.
   q3: Warum zeigt Android den Akkustand manchmal in 10-%-Schritten?
-  a3: Dann besteht keine direkte Verbindung zu deinen AirPods. Podbalk liest in diesem Fall das Bluetooth-Signal, das sie selbst aussenden, und genauer ist es nicht. Mit einer direkten Verbindung siehst du den Stand auf 1 % genau. Diese Verbindung klappt nicht auf jedem Gerät. Unter Windows siehst du den Stand auf 1 % genau, wenn du einmalig eine Schlüsseldatei aus Podbalk unter Ubuntu auswählst. Sonst siehst du ihn in Schritten von 10 %.
+  a3: Dann besteht keine direkte Verbindung zu deinen AirPods. Podbalk liest in diesem Fall das Bluetooth-Signal, das sie selbst aussenden, und genauer ist es nicht. Mit einer direkten Verbindung siehst du den Stand auf 1 % genau. Diese Verbindung klappt nicht auf jedem Gerät. Unter Windows siehst du den Stand auf 1 % genau, wenn du einmalig eine Schlüsseldatei aus Podbalk unter Ubuntu oder Android auswählst. Sonst siehst du ihn in Schritten von 10 %.
   q4: Versendet Podbalk Daten?
   a4: Nein. Die Android-Apps fordern keine Internetberechtigung an. Die Versionen für Ubuntu und Windows stellen selbst keine Internetverbindung her.
   a4_link: Lies die Datenschutzerklärung.
@@ -76,7 +76,7 @@ home:
   tab4: Windows, Fenster
   alt5: 'Podbalk unter Windows 11: links 80 %, rechts 70 %, Case 60 % und noch etwa 3,5 bis 5 Stunden Wiedergabe'
   ex4: Das Fenster unter Windows 11
-  ex4_a: Du siehst den Akkustand in Schritten von 10 %, oder auf 1 % genau mit einem Schlüssel aus Podbalk unter Ubuntu. Du siehst auch, ob ein AirPod im Ohr ist, was deine AirPods gerade tun und wann das Case gemessen wurde. Neben der Uhr steht ein Symbol mit zwei Balken, für links und rechts.
+  ex4_a: Du siehst den Akkustand in Schritten von 10 %, oder auf 1 % genau mit einem Schlüssel aus Podbalk unter Ubuntu oder Android. Du siehst auch, ob ein AirPod im Ohr ist, was deine AirPods gerade tun und wann das Case gemessen wurde. Neben der Uhr steht ein Symbol mit zwei Balken, für links und rechts.
   ex4_b: Deine Musik pausiert, wenn du einen AirPod herausnimmst. Das kannst du ausschalten. Klangmodi und Gesprächserkennung lassen sich unter Windows nicht steuern.
   windows_status: Version 1.2.0 ist verfügbar.
   windows_needs: Für Windows 11 (64 Bit, x64) auf einem PC mit Bluetooth Low Energy. Zeigt den Akkustand und kann deine Musik pausieren, ohne Klangmodi.
