@@ -16,7 +16,7 @@ nav:
   privacy: Privacy
 home:
   eyebrow: For Ubuntu and Android
-  title: See how much charge your AirPods have left
+  title: See how much battery your AirPods have left
   intro: Podbalk shows the battery level of your left and right AirPod and the charging case. On Ubuntu it sits in the top bar, on Android it is an app with a widget.
   download: Download
   features: See the features
