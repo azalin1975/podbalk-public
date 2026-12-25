@@ -56,13 +56,13 @@ permalink: /downloads/
 
   <h2 id="windows">Podbalk voor Windows 11</h2>
   <p>Podbalk toont de batterij van je AirPods per 10%, of <a href="#sleutel">per 1% met een sleutel</a> uit Podbalk op Ubuntu of Android. Er is een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
-  <p class="notice"><strong>Deze versie kan minder dan die voor Ubuntu en Android.</strong> Niet mogelijk zijn: geluidsmodi kiezen, gespreksdetectie en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden. Geluidsmodi en gespreksdetectie vragen een stuurprogramma dat door Microsoft is ondertekend.</p>
+  <p class="notice"><strong>Zonder driver kan deze versie minder dan die voor Ubuntu en Android.</strong> Geluidsmodi kiezen, gespreksdetectie en meldingen bij een lage batterij werken alleen met een <a href="#driver">experimentele driver</a>. Daarvoor moet je beveiliging van Windows uitzetten. Voor de meeste mensen raden we Podbalk zonder driver aan.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download voor Windows 11</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>76,1 MB (76.125.409 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>76,2 MB (76.176.943 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Windows 11 (64-bits, x64), op een pc met Bluetooth Low Energy</td></tr>
@@ -86,7 +86,7 @@ permalink: /downloads/
   <p>Zie je het pictogram niet, klik dan op het pijltje naast de klok. Sleep het pictogram naar de taakbalk om het altijd te zien. Sluit je het venster, dan blijft Podbalk bij de klok staan. Klik met de rechtermuisknop op het pictogram voor <strong>Starten met Windows</strong> en <strong>Afsluiten</strong>.</p>
 
   <h3 id="sleutel">Batterij per 1%</h3>
-  <p>Zonder extra stap zie je de batterij per 10%. Met een sleutelbestand uit Podbalk op Ubuntu of Android toont Podbalk op Windows de batterij per 1% en herkent het je eigen AirPods. Dit hoef je maar één keer te doen. Kun je geen van beide gebruiken, dan blijft de batterij per 10%.</p>
+  <p>Zonder extra stap zie je de batterij per 10%. Met een sleutelbestand uit Podbalk op Ubuntu of Android toont Podbalk op Windows de batterij per 1% en herkent het je eigen AirPods. Dit hoef je maar één keer te doen. Kun je geen van beide gebruiken, dan blijft de batterij per 10%. Met de <a href="#driver">experimentele driver</a> kan Podbalk de sleutel zelf ophalen; dan is er geen sleutelbestand om te verwijderen.</p>
   <p>Sla eerst de sleutel op. Kies één van deze twee manieren:</p>
   <ul>
     <li><strong>Op Ubuntu.</strong> Installeer <a href="#ubuntu">Podbalk 1.4.0 of nieuwer</a> en verbind je AirPods. Open <strong>Podbalk</strong> en kies bij <strong>Geavanceerde instellingen</strong> voor <strong>Sleutel voor Windows opslaan</strong>.</li>
@@ -95,16 +95,47 @@ permalink: /downloads/
   <p>Ga daarna zo verder:</p>
   <ol>
     <li>Zet het bestand <code>podbalk-sleutel.json</code> over naar je Windows-pc, bijvoorbeeld met een usb-kabel of usb-stick.</li>
-    <li>Open het venster van Podbalk op Windows. Klik bij <strong>Batterij per 1%</strong> op <strong>Kies bestand…</strong> en kies het sleutelbestand. Het venster noemt alleen Ubuntu, maar een bestand van Android heeft dezelfde vorm.</li>
+    <li>Open het venster van Podbalk op Windows. Klik bij <strong>Batterij per 1%</strong> op <strong>Kies bestand…</strong> en kies het sleutelbestand.</li>
     <li>Verwijder het sleutelbestand op je telefoon of Ubuntu-computer én op je Windows-pc. Gebruikte je een usb-stick, verwijder het daar dan ook.</li>
   </ol>
   <p class="notice"><strong>Deel het sleutelbestand met niemand.</strong> Wie het heeft, kan je AirPods in de buurt herkennen en hun batterij aflezen. Het bestand is niet versleuteld.</p>
   <p>Beide manieren, met Ubuntu en met Android 0.6.0, zijn getest met AirPods 5 met draadloos oplaaddoosje. De sleutel bleef daarop gelijk na opnieuw koppelen. Andere modellen en terugzetten naar fabrieksinstellingen zijn niet getest.</p>
 
+  <h3 id="driver">Geluidsmodi op Windows (experimenteel)</h3>
+  <p>Podbalk 1.3.0 bevat ook een experimentele driver voor geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#windows-driver">wat er met de driver kan</a>. Je kiest zelf of je hem installeert. Zonder driver blijft Podbalk gewoon werken, en voor de meeste mensen is dat de beste keuze.</p>
+  <p class="notice"><strong>Met deze driver is je pc minder goed beschermd tegen schadelijke software.</strong> Doe dit niet op een pc van je werk of met gevoelige gegevens. Een fout in een driver kan Windows laten vastlopen.</p>
+  <h4>Wat je vooraf moet weten</h4>
+  <ul>
+    <li><strong>Secure Boot uit én de testmodus aan.</strong> De driver heeft geen handtekening van Microsoft. Windows laadt hem daarom alleen als allebei zo staan. De testmodus is ook nodig op een pc zonder Secure Boot.</li>
+    <li><strong>Podbalk verandert dit nooit zelf.</strong> Klopt de stand van Windows niet, dan installeert de app niets.</li>
+    <li><strong>Beheerdersrechten.</strong> Windows vraagt daarom bij het installeren en verwijderen. Na het installeren vertrouwt Windows het testcertificaat van Podbalk.</li>
+    <li><strong>Alleen voor een x64-processor.</strong> Op een pc met een ARM-processor biedt de app de driver niet aan.</li>
+    <li><strong>Beperkt getest.</strong> De maker heeft de driver getest met AirPods 5 in een virtuele machine met Windows 11, niet op een gewone pc.</li>
+  </ul>
+  <h4>Installeren op eigen risico</h4>
+  <p>Wil je de driver toch gebruiken, dan gaat het zo:</p>
+  <ol>
+    <li>Bewaar je BitLocker-herstelsleutel. Windows kan erom vragen.</li>
+    <li>Zet Secure Boot uit in de UEFI-instellingen van je pc.</li>
+    <li>Open Terminal als administrator en voer dit uit:<pre><code>bcdedit /set testsigning on</code></pre></li>
+    <li>Start Windows opnieuw op.</li>
+    <li>Open Podbalk en klik onder in het venster op <strong>Geluidsmodi op Windows (experimenteel)</strong>. Klik daarna op <strong>Driver installeren</strong>.</li>
+    <li>Verbind je AirPods met je pc.</li>
+  </ol>
+  <h4>Verwijderen en beveiliging weer aanzetten</h4>
+  <ol>
+    <li>Klik in Podbalk op <strong>Geluidsmodi op Windows (experimenteel)</strong> en daarna op <strong>Driver verwijderen</strong>. Dat haalt de driver en het testcertificaat weg.</li>
+    <li>Open Terminal als administrator en voer dit uit:<pre><code>bcdedit /set testsigning off</code></pre></li>
+    <li>Start Windows opnieuw op.</li>
+    <li>Zet Secure Boot weer aan in de UEFI-instellingen.</li>
+  </ol>
+  <p>Doe dit voordat je Podbalk weggooit. Verwijder je alleen het programma, dan blijft de driver op je pc staan. In de <a href="{{ '/privacy/' | relative_url }}#driver">privacyverklaring</a> lees je wat de driver doet en wat de installatie op je pc zet.</p>
+
   <h3>Bijwerken en verwijderen op Windows</h3>
   <p>Podbalk werkt zichzelf niet bij. Een nieuwe versie komt op deze pagina te staan. Sluit dan de oude versie af, start de nieuwe en verwijder het oude bestand.</p>
   <p>Verwijderen doe je zo:</p>
   <ol>
+    <li>Heb je de <a href="#driver">experimentele driver</a> geïnstalleerd, verwijder die dan eerst in de app. Anders blijft de driver op je pc staan.</li>
     <li>Zet <strong>Starten met Windows</strong> uit in het menu van het pictogram.</li>
     <li>Kies in hetzelfde menu <strong>Afsluiten</strong>.</li>
     <li>Verwijder het gedownloade bestand en de map <code>%LOCALAPPDATA%\Podbalk</code>.</li>

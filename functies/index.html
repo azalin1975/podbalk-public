@@ -15,15 +15,15 @@ permalink: /functies/
     <thead><tr><th scope="col">Functie</th><th scope="col">Ubuntu</th><th scope="col">Windows</th><th scope="col">Android</th></tr></thead>
     <tbody>
       <tr><th scope="row">Verkrijgbaar</th><td data-label="Ubuntu">Download als .deb</td><td data-label="Windows">Download als .exe</td><td data-label="Android">Download als APK, of als tester via Google Play</td></tr>
-      <tr><th scope="row">Batterij links, rechts en doosje</th><td data-label="Ubuntu">Per 1%</td><td data-label="Windows">Per 10%, of per 1% met een sleutel uit Podbalk op Ubuntu of Android</td><td data-label="Android">Per 1% met een rechtstreekse verbinding, anders per 10%</td></tr>
-      <tr><th scope="row">Geschatte luistertijd</th><td data-label="Ubuntu">Ja, leert van je verbruik</td><td data-label="Windows">Ja, als bereik, zonder te leren van je verbruik en alleen bij AirPods 5 met draadloos oplaaddoosje</td><td data-label="Android">Ja, leert van je verbruik met een rechtstreekse verbinding, alleen bij AirPods 5 met draadloos oplaaddoosje</td></tr>
+      <tr><th scope="row">Batterij links, rechts en doosje</th><td data-label="Ubuntu">Per 1%</td><td data-label="Windows">Per 10%, of per 1% met een sleutel uit Podbalk op Ubuntu of Android of met de experimentele driver</td><td data-label="Android">Per 1% met een rechtstreekse verbinding, anders per 10%</td></tr>
+      <tr><th scope="row">Geschatte luistertijd</th><td data-label="Ubuntu">Ja, leert van je verbruik</td><td data-label="Windows">Ja, als bereik en alleen bij AirPods 5 met draadloos oplaaddoosje. Leert alleen met de experimentele driver van je verbruik.</td><td data-label="Android">Ja, leert van je verbruik met een rechtstreekse verbinding, alleen bij AirPods 5 met draadloos oplaaddoosje</td></tr>
       <tr><th scope="row">Altijd in beeld</th><td data-label="Ubuntu">Widget in de bovenbalk</td><td data-label="Windows">Pictogram bij de klok</td><td data-label="Android">Widgets van 4x2 en 3x1, en een melding</td></tr>
       <tr><th scope="row">Zien of je oortjes in zijn</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Ja</td><td data-label="Android">Ja</td></tr>
-      <tr><th scope="row">Geluidsmodus kiezen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nee</td><td data-label="Android">Ja</td></tr>
-      <tr><th scope="row">Gespreksdetectie</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nee</td><td data-label="Android">Ja</td></tr>
-      <tr><th scope="row">Serienummers en firmware</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nee</td><td data-label="Android">Ja</td></tr>
+      <tr><th scope="row">Geluidsmodus kiezen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Alleen met de experimentele driver</td><td data-label="Android">Ja</td></tr>
+      <tr><th scope="row">Gespreksdetectie</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Alleen met de experimentele driver</td><td data-label="Android">Ja</td></tr>
+      <tr><th scope="row">Serienummers en firmware</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Alleen met de experimentele driver</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Pauzeren bij uitdoen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Ja, met spelers die op de mediatoetsen reageren</td><td data-label="Android">Ja, met een rechtstreekse verbinding en spelers die op koptelefoonknoppen reageren</td></tr>
-      <tr><th scope="row">Melding bij lage batterij</th><td data-label="Ubuntu">Bij 20% en 10%</td><td data-label="Windows">Nee</td><td data-label="Android">Nee</td></tr>
+      <tr><th scope="row">Melding bij lage batterij</th><td data-label="Ubuntu">Bij 20% en 10%</td><td data-label="Windows">Alleen met de experimentele driver</td><td data-label="Android">Nee</td></tr>
     </tbody>
   </table>
 
@@ -49,25 +49,43 @@ permalink: /functies/
   <h2 id="windows">Podbalk op Windows 11</h2>
   <p><strong>Nu te downloaden.</strong> Ga naar de <a href="{{ '/downloads/' | relative_url }}#windows">downloadpagina</a>.</p>
   <div class="my-4">
-    <img class="light-only shot" src="{{ '/assets/img/windows-precies-nl-licht.webp' | relative_url }}" width="414" height="686" loading="lazy" alt="Podbalk op Windows 11: links 83%, rechts 76%, doosje 64% en nog ongeveer 4 tot 5,5 uur luisteren">
-    <img class="dark-only shot" src="{{ '/assets/img/windows-precies-nl-donker.webp' | relative_url }}" width="414" height="686" loading="lazy" alt="Podbalk op Windows 11: links 83%, rechts 76%, doosje 64% en nog ongeveer 4 tot 5,5 uur luisteren">
+    <img class="light-only shot" src="{{ '/assets/img/windows-precies-nl-licht.webp' | relative_url }}" width="414" height="726" loading="lazy" alt="Podbalk op Windows 11: links 83%, rechts 76%, doosje 64% en nog ongeveer 4 tot 5,5 uur luisteren">
+    <img class="dark-only shot" src="{{ '/assets/img/windows-precies-nl-donker.webp' | relative_url }}" width="414" height="726" loading="lazy" alt="Podbalk op Windows 11: links 83%, rechts 76%, doosje 64% en nog ongeveer 4 tot 5,5 uur luisteren">
   </div>
   <p class="dim">Dit voorbeeld toont de batterij per 1%, met een ingestelde sleutel. Zonder sleutel zie je stappen van 10%.</p>
   <ul>
     <li><strong>Batterij.</strong> Links, rechts en doosje in stappen van 10%. Met een <a href="{{ '/downloads/' | relative_url }}#sleutel">sleutelbestand uit Podbalk op Ubuntu of Android</a> zie je ze per 1%. Je ziet ook wat er laadt.</li>
     <li><strong>Bij de klok.</strong> Een pictogram met twee staafjes, voor links en rechts. Houd de muis erop voor de percentages, ook van het doosje. Klik voor het venster.</li>
-    <li><strong>Luistertijd.</strong> Alleen bij AirPods 5 met draadloos oplaaddoosje. Je ziet een bereik op basis van de opgave van Apple. Podbalk leert op Windows niet van je gebruik.</li>
+    <li><strong>Luistertijd.</strong> Alleen bij AirPods 5 met draadloos oplaaddoosje. Je ziet een bereik op basis van de opgave van Apple. Podbalk leert op Windows alleen met de experimentele driver van je gebruik.</li>
     <li><strong>In je oor.</strong> Je ziet of je oortjes in je oren zitten.</li>
     <li><strong>Activiteit.</strong> Je ziet wat je AirPods doen: geluid afspelen, in gesprek, gaat over, verbonden zonder geluid of niet verbonden. Dat geldt ook als ze met een ander apparaat verbonden zijn.</li>
     <li><strong>Deksel.</strong> Je ziet of het deksel van het doosje open of dicht is, zolang er een oortje in ligt.</li>
-    <li><strong>Pauzeren bij uitdoen.</strong> Je muziek pauzeert als je een oortje uitdoet en speelt verder als je het binnen tien minuten weer indoet. Dit staat standaard aan. Je zet het uit met het vakje in het venster. Het werkt met spelers die op de mediatoetsen reageren, en alleen als je AirPods de geluidsuitgang van Windows zijn. Na het starten van muziek kan het tot 20 seconden duren voordat Podbalk meekijkt.</li>
+    <li><strong>Pauzeren bij uitdoen.</strong> Je muziek pauzeert als je een oortje uitdoet en speelt verder als je het binnen tien minuten weer indoet. Dit staat standaard aan. Je zet het uit met het vakje in het venster. Het werkt met spelers die op de mediatoetsen reageren, en alleen als je AirPods de geluidsuitgang van Windows zijn. Na het starten van muziek kan het tot 20 seconden duren voordat Podbalk meekijkt. Met de experimentele driver pauzeert Podbalk meteen.</li>
     <li><strong>Doosje.</strong> Je ziet hoe lang geleden het doosje is gemeten.</li>
     <li><strong>Starten met Windows.</strong> Je zet dit aan in het menu van het pictogram.</li>
     <li><strong>Licht en donker.</strong> Het venster volgt de modus van Windows. Op een klein scherm kun je erin scrollen.</li>
-    <li><strong>Eén bestand.</strong> Je hoeft niets te installeren en hebt geen beheerdersrechten nodig.</li>
+    <li><strong>Eén bestand.</strong> Je hoeft niets te installeren en hebt geen beheerdersrechten nodig. Voor de experimentele driver is dat anders.</li>
     <li><strong>Vijf talen.</strong> Podbalk is er in het Nederlands, Engels, Duits, Frans en Spaans en volgt de taal van Windows.</li>
   </ul>
-  <p class="notice"><strong>Wat niet kan op Windows:</strong> geluidsmodi kiezen, gespreksdetectie en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden. Geluidsmodi en gespreksdetectie vragen een stuurprogramma dat door Microsoft is ondertekend.</p>
+  <p class="notice"><strong>Alleen met de experimentele driver:</strong> geluidsmodi kiezen, gespreksdetectie, serienummers en firmware, en meldingen bij een lage batterij. Windows laat gewone programma's niet rechtstreeks met de AirPods verbinden.</p>
+
+  <h3 id="windows-driver">Geluidsmodi op Windows (experimenteel)</h3>
+  <p>In Podbalk 1.3.0 zit een experimentele driver, die je zelf kunt installeren. Voor de meeste mensen raden we Podbalk zonder driver aan.</p>
+  <p class="notice"><strong>Je pc is met deze driver minder goed beschermd tegen schadelijke software.</strong> De driver heeft geen handtekening van Microsoft. Windows laadt hem alleen met Secure Boot uit én de testmodus aan. Doe dit niet op een pc van je werk of met gevoelige gegevens. Een fout in een driver kan Windows laten vastlopen. Lees eerst <a href="{{ '/downloads/' | relative_url }}#driver">de risico's, de stappen en hoe je alles terugdraait</a>.</p>
+  <p>Zijn je AirPods met je pc verbonden, dan kan Podbalk met de driver ook dit:</p>
+  <ul>
+    <li><strong>Geluidsmodus.</strong> Kies uit, ANC, transparant of adaptief. Bij adaptief kies je uit drie niveaus voor omgevingsgeluid.</li>
+    <li><strong>Gespreksdetectie.</strong> Het geluid gaat zachter als je begint te praten en komt daarna terug.</li>
+    <li><strong>Batterij per 1%.</strong> Daar is dan geen sleutelbestand voor nodig. De app kan de sleutel ook zelf bij je AirPods ophalen, voor als ze niet verbonden zijn.</li>
+    <li><strong>Melding.</strong> Je krijgt een melding zodra het leegste oortje op 20% en op 10% komt.</li>
+    <li><strong>Luistertijd.</strong> Podbalk leert bij AirPods 5 met draadloos oplaaddoosje per geluidsmodus hoelang een volle lading meegaat.</li>
+    <li><strong>Serienummers en firmware.</strong> Je ziet ook het modelnummer.</li>
+  </ul>
+  <div class="my-4">
+    <img class="light-only shot" src="{{ '/assets/img/windows-driver-nl-licht.webp' | relative_url }}" width="414" height="1020" loading="lazy" alt="Podbalk op Windows 11 met de experimentele driver: geluidsmodus op adaptief, gespreksdetectie aan en een volle lading van 5,3 uur in deze modus">
+    <img class="dark-only shot" src="{{ '/assets/img/windows-driver-nl-donker.webp' | relative_url }}" width="414" height="1020" loading="lazy" alt="Podbalk op Windows 11 met de experimentele driver: geluidsmodus op adaptief, gespreksdetectie aan en een volle lading van 5,3 uur in deze modus">
+  </div>
+  <p>De maker heeft de driver alleen getest met AirPods 5 in een virtuele machine met Windows 11, niet op een gewone pc.</p>
 
   <h2 id="android">Podbalk voor Android</h2>
   <p><strong>Nu te downloaden als APK. De versie voor Google Play wordt getest.</strong> Ga naar de <a href="{{ '/downloads/' | relative_url }}#android">downloadpagina</a> of <a href="{{ '/downloads/' | relative_url }}#testers">word tester</a>.</p>

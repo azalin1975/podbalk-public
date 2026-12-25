@@ -56,13 +56,13 @@ permalink: /de/downloads/
 
   <h2 id="windows">Podbalk für Windows 11</h2>
   <p>Podbalk zeigt den Akkustand deiner AirPods in Schritten von 10 %, oder <a href="#sleutel">auf 1 % genau mit einem Schlüssel</a> aus Podbalk unter Ubuntu oder Android. Es gibt ein Symbol neben der Uhr und ein Fenster. Deine Musik kann pausieren, wenn du einen AirPod herausnimmst. Hier siehst du <a href="{{ '/de/features/' | relative_url }}#windows">alle Funktionen</a>.</p>
-  <p class="notice"><strong>Diese Version kann weniger als die für Ubuntu und Android.</strong> Nicht möglich sind: Klangmodi wählen, Gesprächserkennung und Hinweise bei niedrigem Akkustand. Windows lässt gewöhnliche Programme keine direkte Verbindung zu den AirPods herstellen. Für Klangmodi und Gesprächserkennung ist ein von Microsoft signierter Treiber nötig.</p>
+  <p class="notice"><strong>Ohne Treiber kann diese Version weniger als die für Ubuntu und Android.</strong> Geräuschmodi wählen, Gesprächserkennung und Hinweise bei niedrigem Akkustand funktionieren nur mit einem <a href="#driver">experimentellen Treiber</a>. Dafür musst du Schutzfunktionen von Windows ausschalten. Den meisten empfehlen wir Podbalk ohne Treiber.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Für Windows 11 herunterladen</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Datei</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Größe</th><td>76,1 MB (76.125.409 Bytes)</td></tr>
+      <tr><th scope="row">Größe</th><td>76,2 MB (76.176.943 Bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Windows 11 (64 Bit, x64), auf einem PC mit Bluetooth Low Energy</td></tr>
@@ -86,7 +86,7 @@ permalink: /de/downloads/
   <p>Siehst du das Symbol nicht, klicke auf den Pfeil neben der Uhr. Ziehe das Symbol in die Taskleiste, damit es immer sichtbar ist. Schließt du das Fenster, bleibt Podbalk neben der Uhr. Klicke mit der rechten Maustaste auf das Symbol, um <strong>Mit Windows starten</strong> und <strong>Beenden</strong> zu sehen.</p>
 
   <h3 id="sleutel">Akkustand auf 1 % genau</h3>
-  <p>Ohne weiteren Schritt siehst du den Akkustand in Schritten von 10 %. Mit einer Schlüsseldatei aus Podbalk unter Ubuntu oder Android zeigt Podbalk unter Windows ihn auf 1 % genau und erkennt deine eigenen AirPods. Das ist nur einmal nötig. Kannst du keins von beiden nutzen, bleibt es bei Schritten von 10 %.</p>
+  <p>Ohne weiteren Schritt siehst du den Akkustand in Schritten von 10 %. Mit einer Schlüsseldatei aus Podbalk unter Ubuntu oder Android zeigt Podbalk unter Windows ihn auf 1 % genau und erkennt deine eigenen AirPods. Das ist nur einmal nötig. Kannst du keins von beiden nutzen, bleibt es bei Schritten von 10 %. Mit dem <a href="#driver">experimentellen Treiber</a> kann Podbalk den Schlüssel selbst abrufen; dann gibt es keine Schlüsseldatei zu löschen.</p>
   <p>Speichere zuerst den Schlüssel. Wähle einen dieser beiden Wege:</p>
   <ul>
     <li><strong>Unter Ubuntu.</strong> Installiere <a href="#ubuntu">Podbalk 1.4.0 oder neuer</a> und verbinde deine AirPods. Öffne <strong>Podbalk</strong> und wähle bei <strong>Erweiterte Einstellungen</strong> den Eintrag <strong>Schlüssel für Windows speichern</strong>.</li>
@@ -95,16 +95,47 @@ permalink: /de/downloads/
   <p>Danach geht es so weiter:</p>
   <ol>
     <li>Übertrage die Datei <code>podbalk-sleutel.json</code> auf deinen Windows-PC, zum Beispiel mit einem USB-Kabel oder USB-Stick.</li>
-    <li>Öffne das Fenster von Podbalk unter Windows. Klicke bei <strong>Akku in 1-%-Schritten</strong> auf <strong>Datei wählen…</strong> und wähle die Schlüsseldatei. Das Fenster nennt nur Ubuntu, aber eine Datei von Android hat dasselbe Format.</li>
+    <li>Öffne das Fenster von Podbalk unter Windows. Klicke bei <strong>Akku in 1-%-Schritten</strong> auf <strong>Datei wählen…</strong> und wähle die Schlüsseldatei.</li>
     <li>Lösche die Schlüsseldatei auf deinem Telefon oder Ubuntu-Computer und auf deinem Windows-PC. Hast du einen USB-Stick benutzt, lösche sie auch dort.</li>
   </ol>
   <p class="notice"><strong>Gib die Schlüsseldatei an niemanden weiter.</strong> Wer sie hat, kann deine AirPods in der Nähe erkennen und ihren Akkustand ablesen. Die Datei ist nicht verschlüsselt.</p>
   <p>Beide Wege, mit Ubuntu und mit Android 0.6.0, wurden mit AirPods 5 mit kabellosem Ladecase getestet. Der Schlüssel blieb dabei nach erneutem Koppeln gleich. Andere Modelle und das Zurücksetzen auf Werkseinstellungen wurden nicht getestet.</p>
 
+  <h3 id="driver">Geräuschmodi unter Windows (experimentell)</h3>
+  <p>Podbalk 1.3.0 enthält auch einen experimentellen Treiber für Geräuschmodi und Gesprächserkennung. Hier siehst du, <a href="{{ '/de/features/' | relative_url }}#windows-driver">was mit dem Treiber möglich ist</a>. Du entscheidest selbst, ob du ihn installierst. Ohne Treiber funktioniert Podbalk wie gewohnt, und für die meisten ist das die beste Wahl.</p>
+  <p class="notice"><strong>Mit diesem Treiber ist dein PC schlechter vor Schadsoftware geschützt.</strong> Mach das nicht auf einem Arbeits-PC oder mit sensiblen Daten. Ein Fehler in einem Treiber kann Windows abstürzen lassen.</p>
+  <h4>Was du vorab wissen solltest</h4>
+  <ul>
+    <li><strong>Secure Boot aus und Testmodus an.</strong> Der Treiber hat keine Signatur von Microsoft. Windows lädt ihn deshalb nur, wenn beides so eingestellt ist. Der Testmodus ist auch auf einem PC ohne Secure Boot nötig.</li>
+    <li><strong>Podbalk ändert das nie selbst.</strong> Stimmt die Einstellung von Windows nicht, installiert die App nichts.</li>
+    <li><strong>Administratorrechte.</strong> Windows fragt beim Installieren und Entfernen danach. Nach der Installation vertraut Windows dem Testzertifikat von Podbalk.</li>
+    <li><strong>Nur für einen x64-Prozessor.</strong> Auf einem PC mit ARM-Prozessor bietet die App den Treiber nicht an.</li>
+    <li><strong>Nur begrenzt getestet.</strong> Der Anbieter hat den Treiber mit AirPods 5 in einer virtuellen Maschine mit Windows 11 getestet, nicht auf einem normalen PC.</li>
+  </ul>
+  <h4>Installieren auf eigenes Risiko</h4>
+  <p>Möchtest du den Treiber trotzdem nutzen, geht das so:</p>
+  <ol>
+    <li>Sichere deinen BitLocker-Wiederherstellungsschlüssel. Windows fragt eventuell danach.</li>
+    <li>Schalte Secure Boot in den UEFI-Einstellungen deines PCs aus.</li>
+    <li>Öffne das Terminal als Administrator und führe aus:<pre><code>bcdedit /set testsigning on</code></pre></li>
+    <li>Starte Windows neu.</li>
+    <li>Öffne Podbalk und klicke unten im Fenster auf <strong>Geräuschmodi unter Windows (experimentell)</strong>. Klicke dann auf <strong>Treiber installieren</strong>.</li>
+    <li>Verbinde deine AirPods mit deinem PC.</li>
+  </ol>
+  <h4>Entfernen und Schutz wieder einschalten</h4>
+  <ol>
+    <li>Klicke in Podbalk auf <strong>Geräuschmodi unter Windows (experimentell)</strong> und dann auf <strong>Treiber entfernen</strong>. Das entfernt den Treiber und das Testzertifikat.</li>
+    <li>Öffne das Terminal als Administrator und führe aus:<pre><code>bcdedit /set testsigning off</code></pre></li>
+    <li>Starte Windows neu.</li>
+    <li>Schalte Secure Boot in den UEFI-Einstellungen wieder ein.</li>
+  </ol>
+  <p>Mach das, bevor du Podbalk löschst. Löschst du nur das Programm, bleibt der Treiber auf deinem PC. In der <a href="{{ '/de/privacy/' | relative_url }}#driver">Datenschutzerklärung</a> steht, was der Treiber tut und was die Installation auf deinem PC ablegt.</p>
+
   <h3>Unter Windows aktualisieren und entfernen</h3>
   <p>Podbalk aktualisiert sich nicht selbst. Neue Versionen erscheinen auf dieser Seite. Beende dann die alte Version, starte die neue und lösche die alte Datei.</p>
   <p>So entfernst du Podbalk:</p>
   <ol>
+    <li>Hast du den <a href="#driver">experimentellen Treiber</a> installiert, entferne ihn zuerst in der App. Sonst bleibt der Treiber auf deinem PC.</li>
     <li>Schalte <strong>Mit Windows starten</strong> im Menü des Symbols aus.</li>
     <li>Wähle im selben Menü <strong>Beenden</strong>.</li>
     <li>Lösche die heruntergeladene Datei und den Ordner <code>%LOCALAPPDATA%\Podbalk</code>.</li>

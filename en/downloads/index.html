@@ -56,13 +56,13 @@ permalink: /en/downloads/
 
   <h2 id="windows">Podbalk for Windows 11</h2>
   <p>Podbalk shows the battery level of your AirPods in steps of 10%, or <a href="#sleutel">to the nearest 1% with a key</a> from Podbalk on Ubuntu or Android. There is an icon next to the clock and a window. Your music can pause when you take an AirPod out. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
-  <p class="notice"><strong>This version does less than the ones for Ubuntu and Android.</strong> Not possible are: choosing sound modes, conversation detection and low battery notifications. Windows does not let ordinary programs connect directly to AirPods. Sound modes and conversation detection require a driver signed by Microsoft.</p>
+  <p class="notice"><strong>Without a driver, this version does less than the ones for Ubuntu and Android.</strong> Choosing sound modes, conversation detection and low battery notifications only work with an <a href="#driver">experimental driver</a>. You have to turn off Windows security features for it. For most people, we recommend Podbalk without the driver.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download for Windows 11</a></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>76.1 MB (76,125,409 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>76.2 MB (76,176,943 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Windows 11 (64-bit, x64), on a PC with Bluetooth Low Energy</td></tr>
@@ -86,7 +86,7 @@ permalink: /en/downloads/
   <p>If you do not see the icon, click the arrow next to the clock. Drag the icon to the taskbar to keep it in view. If you close the window, Podbalk stays next to the clock. Right-click the icon for <strong>Start with Windows</strong> and <strong>Quit</strong>.</p>
 
   <h3 id="sleutel">Battery level to the nearest 1%</h3>
-  <p>Without any extra steps, you see the battery level in steps of 10%. With a key file from Podbalk on Ubuntu or Android, Podbalk on Windows shows it to the nearest 1% and recognises your own AirPods. You only need to do this once. If you cannot use either, the level stays in steps of 10%.</p>
+  <p>Without any extra steps, you see the battery level in steps of 10%. With a key file from Podbalk on Ubuntu or Android, Podbalk on Windows shows it to the nearest 1% and recognises your own AirPods. You only need to do this once. If you cannot use either, the level stays in steps of 10%. With the <a href="#driver">experimental driver</a>, Podbalk can get the key itself; there is then no key file to delete.</p>
   <p>First save the key. Choose one of these two ways:</p>
   <ul>
     <li><strong>On Ubuntu.</strong> Install <a href="#ubuntu">Podbalk 1.4.0 or later</a> and connect your AirPods. Open <strong>Podbalk</strong> and, under <strong>Advanced settings</strong>, choose <strong>Save key for Windows</strong>.</li>
@@ -95,16 +95,47 @@ permalink: /en/downloads/
   <p>Then continue like this:</p>
   <ol>
     <li>Transfer the file <code>podbalk-sleutel.json</code> to your Windows PC, for example with a USB cable or USB stick.</li>
-    <li>Open the Podbalk window on Windows. Next to <strong>Battery in steps of 1%</strong>, click <strong>Choose file…</strong> and choose the key file. The window only mentions Ubuntu, but a file from Android has the same format.</li>
+    <li>Open the Podbalk window on Windows. Next to <strong>Battery in steps of 1%</strong>, click <strong>Choose file…</strong> and choose the key file.</li>
     <li>Delete the key file on your phone or Ubuntu computer and on your Windows PC. If you used a USB stick, delete it there too.</li>
   </ol>
   <p class="notice"><strong>Do not share the key file with anyone.</strong> Whoever has it can recognise your AirPods nearby and read their battery level. The file is not encrypted.</p>
   <p>Both ways, with Ubuntu and with Android 0.6.0, have been tested with AirPods 5 with a wireless charging case. On those, the key stayed the same after pairing them again. Other models and a factory reset have not been tested.</p>
 
+  <h3 id="driver">Sound modes on Windows (experimental)</h3>
+  <p>Podbalk 1.3.0 also contains an experimental driver for sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#windows-driver">what the driver makes possible</a>. You decide whether to install it. Without the driver, Podbalk keeps working as usual, and for most people that is the best choice.</p>
+  <p class="notice"><strong>With this driver, your PC is less protected against malicious software.</strong> Do not do this on a work PC or one with sensitive data. A fault in a driver can crash Windows.</p>
+  <h4>What you should know first</h4>
+  <ul>
+    <li><strong>Secure Boot off and test mode on.</strong> The driver is not signed by Microsoft. Windows therefore only loads it if both are set this way. Test mode is also needed on a PC without Secure Boot.</li>
+    <li><strong>Podbalk never changes this itself.</strong> If Windows is not set this way, the app installs nothing.</li>
+    <li><strong>Administrator rights.</strong> Windows asks for them when you install and remove the driver. After installation, Windows trusts the Podbalk test certificate.</li>
+    <li><strong>Only for an x64 processor.</strong> On a PC with an ARM processor, the app does not offer the driver.</li>
+    <li><strong>Limited testing.</strong> The developer has tested the driver with AirPods 5 in a virtual machine with Windows 11, not on a regular PC.</li>
+  </ul>
+  <h4>Installing at your own risk</h4>
+  <p>If you still want to use the driver, this is how it works:</p>
+  <ol>
+    <li>Save your BitLocker recovery key. Windows may ask for it.</li>
+    <li>Turn off Secure Boot in the UEFI settings of your PC.</li>
+    <li>Open Terminal as administrator and run:<pre><code>bcdedit /set testsigning on</code></pre></li>
+    <li>Restart Windows.</li>
+    <li>Open Podbalk and click <strong>Sound modes on Windows (experimental)</strong> at the bottom of the window. Then click <strong>Install driver</strong>.</li>
+    <li>Connect your AirPods to your PC.</li>
+  </ol>
+  <h4>Removing it and turning security back on</h4>
+  <ol>
+    <li>In Podbalk, click <strong>Sound modes on Windows (experimental)</strong> and then <strong>Remove driver</strong>. This removes the driver and the test certificate.</li>
+    <li>Open Terminal as administrator and run:<pre><code>bcdedit /set testsigning off</code></pre></li>
+    <li>Restart Windows.</li>
+    <li>Turn Secure Boot back on in the UEFI settings.</li>
+  </ol>
+  <p>Do this before you delete Podbalk. If you only delete the program, the driver stays on your PC. The <a href="{{ '/en/privacy/' | relative_url }}#driver">privacy policy</a> explains what the driver does and what the installation puts on your PC.</p>
+
   <h3>Update and remove on Windows</h3>
   <p>Podbalk does not update itself. New versions will appear on this page. When there is one, quit the old version, start the new one and delete the old file.</p>
   <p>To remove Podbalk:</p>
   <ol>
+    <li>If you installed the <a href="#driver">experimental driver</a>, remove it in the app first. Otherwise the driver stays on your PC.</li>
     <li>Turn off <strong>Start with Windows</strong> in the icon’s menu.</li>
     <li>Choose <strong>Quit</strong> in the same menu.</li>
     <li>Delete the downloaded file and the folder <code>%LOCALAPPDATA%\Podbalk</code>.</li>

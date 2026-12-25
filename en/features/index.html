@@ -16,15 +16,15 @@ permalink: /en/features/
     <thead><tr><th scope="col">Feature</th><th scope="col">Ubuntu</th><th scope="col">Windows</th><th scope="col">Android</th></tr></thead>
     <tbody>
       <tr><th scope="row">Availability</th><td data-label="Ubuntu">Download as .deb</td><td data-label="Windows">Download as .exe</td><td data-label="Android">Download as APK, or as a tester through Google Play</td></tr>
-      <tr><th scope="row">Battery level: left, right and case</th><td data-label="Ubuntu">To the nearest 1%</td><td data-label="Windows">In steps of 10%, or to the nearest 1% with a key from Podbalk on Ubuntu or Android</td><td data-label="Android">To the nearest 1% with a direct connection, otherwise in steps of 10%</td></tr>
-      <tr><th scope="row">Estimated listening time</th><td data-label="Ubuntu">Yes, learns from your use</td><td data-label="Windows">Yes, as a range, without learning from your use and only with AirPods 5 with a wireless charging case</td><td data-label="Android">Yes, learns from your use with a direct connection, only with AirPods 5 with a wireless charging case</td></tr>
+      <tr><th scope="row">Battery level: left, right and case</th><td data-label="Ubuntu">To the nearest 1%</td><td data-label="Windows">In steps of 10%, or to the nearest 1% with a key from Podbalk on Ubuntu or Android or with the experimental driver</td><td data-label="Android">To the nearest 1% with a direct connection, otherwise in steps of 10%</td></tr>
+      <tr><th scope="row">Estimated listening time</th><td data-label="Ubuntu">Yes, learns from your use</td><td data-label="Windows">Yes, as a range and only with AirPods 5 with a wireless charging case. Only learns from your use with the experimental driver.</td><td data-label="Android">Yes, learns from your use with a direct connection, only with AirPods 5 with a wireless charging case</td></tr>
       <tr><th scope="row">Always in view</th><td data-label="Ubuntu">Widget in the top bar</td><td data-label="Windows">Icon next to the clock</td><td data-label="Android">4x2 and 3x1 widgets, and a notification</td></tr>
       <tr><th scope="row">See whether your AirPods are in</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">Yes</td><td data-label="Android">Yes</td></tr>
-      <tr><th scope="row">Choose the sound mode</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">No</td><td data-label="Android">Yes</td></tr>
-      <tr><th scope="row">Conversation detection</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">No</td><td data-label="Android">Yes</td></tr>
-      <tr><th scope="row">Serial numbers and firmware</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">No</td><td data-label="Android">Yes</td></tr>
+      <tr><th scope="row">Choose the sound mode</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">Only with the experimental driver</td><td data-label="Android">Yes</td></tr>
+      <tr><th scope="row">Conversation detection</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">Only with the experimental driver</td><td data-label="Android">Yes</td></tr>
+      <tr><th scope="row">Serial numbers and firmware</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">Only with the experimental driver</td><td data-label="Android">Yes</td></tr>
       <tr><th scope="row">Pause when taken out</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">Yes, with players that respond to the media keys</td><td data-label="Android">Yes, with a direct connection and players that respond to headphone buttons</td></tr>
-      <tr><th scope="row">Low battery notification</th><td data-label="Ubuntu">At 20% and 10%</td><td data-label="Windows">No</td><td data-label="Android">No</td></tr>
+      <tr><th scope="row">Low battery notification</th><td data-label="Ubuntu">At 20% and 10%</td><td data-label="Windows">Only with the experimental driver</td><td data-label="Android">No</td></tr>
     </tbody>
   </table>
 
@@ -53,25 +53,43 @@ permalink: /en/features/
   <h2 id="windows">Podbalk on Windows 11</h2>
   <p><strong>Available now.</strong> Go to the <a href="{{ '/en/downloads/' | relative_url }}#windows">downloads page</a>.</p>
   <div class="my-4">
-    <img class="light-only shot" src="{{ '/assets/img/windows-precies-en-licht.webp' | relative_url }}" width="414" height="686" loading="lazy" alt="Podbalk on Windows 11: left 83%, right 76%, case 64% and about 4 to 5.5 hours of listening left">
-    <img class="dark-only shot" src="{{ '/assets/img/windows-precies-en-donker.webp' | relative_url }}" width="414" height="686" loading="lazy" alt="Podbalk on Windows 11: left 83%, right 76%, case 64% and about 4 to 5.5 hours of listening left">
+    <img class="light-only shot" src="{{ '/assets/img/windows-precies-en-licht.webp' | relative_url }}" width="414" height="726" loading="lazy" alt="Podbalk on Windows 11: left 83%, right 76%, case 64% and about 4 to 5.5 hours of listening left">
+    <img class="dark-only shot" src="{{ '/assets/img/windows-precies-en-donker.webp' | relative_url }}" width="414" height="726" loading="lazy" alt="Podbalk on Windows 11: left 83%, right 76%, case 64% and about 4 to 5.5 hours of listening left">
   </div>
   <p class="dim">This example shows the battery level to the nearest 1%, with a key set. Without a key, you see steps of 10%.</p>
   <ul>
     <li><strong>Battery.</strong> Left, right and case in steps of 10%. With a <a href="{{ '/en/downloads/' | relative_url }}#sleutel">key file from Podbalk on Ubuntu or Android</a>, you see them to the nearest 1%. You also see what is charging.</li>
     <li><strong>Next to the clock.</strong> An icon with two bars, for left and right. Hover over it for the percentages, including the case. Click it for the window.</li>
-    <li><strong>Listening time.</strong> Only with AirPods 5 with a wireless charging case. You see a range based on Apple’s figures. On Windows, Podbalk does not learn from your use.</li>
+    <li><strong>Listening time.</strong> Only with AirPods 5 with a wireless charging case. You see a range based on Apple’s figures. On Windows, Podbalk only learns from your use with the experimental driver.</li>
     <li><strong>In your ear.</strong> You see whether your AirPods are in your ears.</li>
     <li><strong>Activity.</strong> You see what your AirPods are doing: playing audio, on a call, ringing, connected without audio or not connected. This also applies when they are connected to another device.</li>
     <li><strong>Lid.</strong> You see whether the case lid is open or closed, as long as there is an AirPod in the case.</li>
-    <li><strong>Pause when taken out.</strong> Your music pauses when you take an AirPod out and resumes if you put it back in within ten minutes. This is on by default. You turn it off with the checkbox in the window. It works with players that respond to the media keys, and only when your AirPods are the Windows sound output. After you start music, it can take up to 20 seconds before Podbalk responds.</li>
+    <li><strong>Pause when taken out.</strong> Your music pauses when you take an AirPod out and resumes if you put it back in within ten minutes. This is on by default. You turn it off with the checkbox in the window. It works with players that respond to the media keys, and only when your AirPods are the Windows sound output. After you start music, it can take up to 20 seconds before Podbalk responds. With the experimental driver, Podbalk pauses right away.</li>
     <li><strong>Case.</strong> You see how long ago the case was measured.</li>
     <li><strong>Start with Windows.</strong> You turn this on in the icon’s menu.</li>
     <li><strong>Light and dark.</strong> The window follows the Windows mode. On a small screen, you can scroll in it.</li>
-    <li><strong>One file.</strong> There is nothing to install and you do not need administrator rights.</li>
+    <li><strong>One file.</strong> There is nothing to install and you do not need administrator rights. The experimental driver is different.</li>
     <li><strong>Five languages.</strong> Podbalk is available in Dutch, English, German, French and Spanish and follows the language of Windows.</li>
   </ul>
-  <p class="notice"><strong>Not possible on Windows:</strong> choosing sound modes, conversation detection and low battery notifications. Windows does not let ordinary programs connect directly to AirPods. Sound modes and conversation detection require a driver signed by Microsoft.</p>
+  <p class="notice"><strong>Only with the experimental driver:</strong> choosing sound modes, conversation detection, serial numbers and firmware, and low battery notifications. Windows does not let ordinary programs connect directly to AirPods.</p>
+
+  <h3 id="windows-driver">Sound modes on Windows (experimental)</h3>
+  <p>Podbalk 1.3.0 contains an experimental driver that you can choose to install. For most people, we recommend Podbalk without the driver.</p>
+  <p class="notice"><strong>With this driver, your PC is less protected against malicious software.</strong> The driver is not signed by Microsoft. Windows only loads it with Secure Boot off and test mode on. Do not do this on a work PC or one with sensitive data. A fault in a driver can crash Windows. First read <a href="{{ '/en/downloads/' | relative_url }}#driver">the risks, the steps and how to undo everything</a>.</p>
+  <p>When your AirPods are connected to your PC, the driver also lets Podbalk do this:</p>
+  <ul>
+    <li><strong>Sound mode.</strong> Choose off, ANC, transparent or adaptive. With adaptive, you choose from three levels of ambient sound.</li>
+    <li><strong>Conversation detection.</strong> The sound gets quieter when you start talking and comes back afterwards.</li>
+    <li><strong>Battery level to the nearest 1%.</strong> You do not need a key file for this. The app can also get the key from your AirPods itself, for when they are not connected.</li>
+    <li><strong>Notification.</strong> You get a notification when the emptiest AirPod reaches 20% and 10%.</li>
+    <li><strong>Listening time.</strong> With AirPods 5 with a wireless charging case, Podbalk learns how long a full charge lasts in each sound mode.</li>
+    <li><strong>Serial numbers and firmware.</strong> You also see the model number.</li>
+  </ul>
+  <div class="my-4">
+    <img class="light-only shot" src="{{ '/assets/img/windows-driver-en-licht.webp' | relative_url }}" width="414" height="1020" loading="lazy" alt="Podbalk on Windows 11 with the experimental driver: sound mode set to adaptive, conversation detection on and a full charge of 5.3 hours in this mode">
+    <img class="dark-only shot" src="{{ '/assets/img/windows-driver-en-donker.webp' | relative_url }}" width="414" height="1020" loading="lazy" alt="Podbalk on Windows 11 with the experimental driver: sound mode set to adaptive, conversation detection on and a full charge of 5.3 hours in this mode">
+  </div>
+  <p>The developer has only tested the driver with AirPods 5 in a virtual machine with Windows 11, not on a regular PC.</p>
 
   <h2 id="android">Podbalk for Android</h2>
   <p><strong>Available now as an APK. The Google Play version is being tested.</strong> Go to the <a href="{{ '/en/downloads/' | relative_url }}#android">downloads page</a> or <a href="{{ '/en/downloads/' | relative_url }}#testers">become a tester</a>.</p>
