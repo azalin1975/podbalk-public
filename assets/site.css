@@ -152,6 +152,7 @@ main details p { margin: .75rem 0 0; color: var(--pod-dim); }
 .reading h1 { font-size: clamp(2rem, 5vw, 2.8rem); overflow-wrap: anywhere; hyphens: auto; }
 .reading h2 { margin: 3rem 0 1rem; padding-top: 1.75rem; border-top: 1px solid var(--pod-line); }
 .reading h3 { margin: 1.75rem 0 .6rem; }
+.reading .gewijzigd { display: inline-block; margin: 0 0 1.5rem; padding: .5rem .9rem; border: 1px solid var(--pod-line); border-left: 4px solid var(--bs-link-color); border-radius: .4rem; }
 .reading h4 { margin: 1.5rem 0 .5rem; }
 .reading li + li { margin-top: .4rem; }
 .reading table { width: 100%; margin-block: 1.25rem; font-size: .95rem; }

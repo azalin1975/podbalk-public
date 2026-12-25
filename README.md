@@ -17,6 +17,7 @@ De site is gemaakt met Jekyll en Bootstrap 5.3.8 en wordt door GitHub Pages gebo
 | Gegevens van het .deb-pakket | `_data/deb.yml` |
 | Gegevens van de APK | `_data/apk.yml` |
 | Gegevens van de Windows-app | `_data/windows.yml` |
+| Tijd van de laatste wijziging | `_data/gewijzigd.yml`, gemaakt door `_gereedschap/gewijzigd.py` |
 | Vormgeving | `assets/site.css` |
 
 Houd de feiten in alle talen gelijk. De bestandsgrootte van een download staat in de downloadpagina zelf.
@@ -24,5 +25,20 @@ Installatiebestanden horen in een GitHub-release en niet in git.
 
 Wijzig je iets aan de gegevensverwerking van de app of de site, pas dan ook de privacyverklaring en de datum
 daarin aan. Het adres `/privacy/` moet hetzelfde blijven, omdat Google Play ernaar verwijst.
+
+## Laatst gewijzigd
+
+Elke pagina toont wanneer haar inhoud voor het laatst is gewijzigd, in Nederlandse tijd. Op de privacypagina's staat dat
+bovenaan bij het versienummer, op de andere pagina's in de footer. Het is de tijd per pagina, niet de bouwtijd van de site.
+
+- Inhoud is wat de bezoeker ziet: tekst, links, afbeeldingen, titel en omschrijving. Teksten en downloadgegevens uit `_data`
+  tellen dus mee. Menu, footer, opmaak en deze regel zelf tellen niet mee.
+- Zet na het klonen één keer de git-hooks aan: `git config core.hooksPath _gereedschap/hooks`. Daarna werkt elke commit
+  de tijden zelf bij. Een push gaat niet door als er een tijd niet klopt.
+- GitHub controleert elke push ook, voor wie de hooks niet gebruikt of in de browser wijzigt.
+- Zonder hooks: voer `python3 _gereedschap/gewijzigd.py` uit voor je commit. Wijzig `_data/gewijzigd.yml` niet met de hand.
+- `python3 _gereedschap/gewijzigd.py --geschiedenis` vergelijkt alle tijden met de git-geschiedenis.
+
+Nodig zijn Python 3.12 of nieuwer, Jinja2 en PyYAML.
 
 Podbalk is geen product van Apple. AirPods is een handelsmerk van Apple Inc.

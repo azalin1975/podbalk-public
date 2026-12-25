@@ -57,6 +57,7 @@
           <a href="#top">{{ t.top }}</a>
           {% if page.key != 'home' %}{% include kofi.html %}{% endif %}
         </div>
+        {% if page.key != 'privacy' %}{% include gewijzigd.html %}{% endif %}
         <p>{{ t.disclaimer }}</p>
         {% if jekyll.environment == 'production' %}
         <a class="analytics-badge" href="https://www.simpleanalytics.com?utm_source=azalin1975.github.io&amp;utm_content=badge"

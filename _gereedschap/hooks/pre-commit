@@ -1,0 +1,12 @@
+#!/bin/sh
+# Werkt de tijden bij voor precies de inhoud die in deze commit komt.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+map=$(mktemp -d)
+trap 'rm -rf "$map"' EXIT
+git checkout-index --all --prefix="$map/"
+python3 -I _gereedschap/gewijzigd.py --bron "$map" --commit
+if ! cmp -s "$map/_data/gewijzigd.yml" _data/gewijzigd.yml; then
+  cp "$map/_data/gewijzigd.yml" _data/gewijzigd.yml
+fi
+git add _data/gewijzigd.yml

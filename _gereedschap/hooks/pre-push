@@ -1,0 +1,8 @@
+#!/bin/sh
+# Houdt een push tegen als een tijd in de laatste commit niet klopt.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+map=$(mktemp -d)
+trap 'rm -rf "$map"' EXIT
+git archive HEAD | tar -x -C "$map"
+python3 -I _gereedschap/gewijzigd.py --bron "$map" --controleer
