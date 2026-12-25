@@ -1,0 +1,71 @@
+---
+layout: default
+title: "Functies | Podbalk"
+description: "Alle functies van Podbalk op Ubuntu en Android, met de verschillen en beperkingen op een rij."
+permalink: /functies/
+---
+<article class="container reading">
+  <h1>Functies</h1>
+  <p class="lead">De Ubuntu-versie en de Android-app werken verschillend en kunnen daarom niet hetzelfde. Hier zie je per versie wat je krijgt.</p>
+
+  <h2>Verschillen in het kort</h2>
+  <table>
+    <thead><tr><th scope="col">Functie</th><th scope="col">Ubuntu</th><th scope="col">Android</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Batterij links, rechts en doosje</th><td data-label="Ubuntu">Per 1%</td><td data-label="Android">Per 10%</td></tr>
+      <tr><th scope="row">Geschatte luistertijd</th><td data-label="Ubuntu">Ja, leert van je verbruik</td><td data-label="Android">Ja, als bereik, alleen bij AirPods 5 met draadloos oplaaddoosje</td></tr>
+      <tr><th scope="row">Altijd in beeld</th><td data-label="Ubuntu">Widget in de bovenbalk</td><td data-label="Android">Widgets van 4x2 en 3x1</td></tr>
+      <tr><th scope="row">Zien of je oortjes in zijn</th><td data-label="Ubuntu">Ja</td><td data-label="Android">Ja</td></tr>
+      <tr><th scope="row">Geluidsmodus kiezen</th><td data-label="Ubuntu">Ja</td><td data-label="Android">Nee</td></tr>
+      <tr><th scope="row">Gespreksdetectie</th><td data-label="Ubuntu">Ja</td><td data-label="Android">Nee</td></tr>
+      <tr><th scope="row">Pauzeren bij uitdoen</th><td data-label="Ubuntu">Ja</td><td data-label="Android">Nee</td></tr>
+      <tr><th scope="row">Melding bij lage batterij</th><td data-label="Ubuntu">Bij 20% en 10%</td><td data-label="Android">Nee</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="ubuntu">Podbalk op Ubuntu</h2>
+  <img class="shot my-4" src="{{ '/assets/img/ubuntu-bovenbalk.webp' | relative_url }}" width="444" height="372" loading="lazy" alt="De geopende widget in de bovenbalk, met batterijstanden en vier geluidsmodi">
+  <h3>Batterij en luistertijd</h3>
+  <ul>
+    <li><strong>In de bovenbalk.</strong> Je ziet links en rechts zolang je AirPods verbonden zijn. Klik voor het doosje en de bediening.</li>
+    <li><strong>Luistertijd.</strong> Podbalk begint met de opgave van Apple of een schatting en past die aan het gemeten verbruik aan, apart voor elke geluidsmodus.</li>
+    <li><strong>Melding.</strong> Je krijgt een melding zodra het leegste oortje op 20% en op 10% komt.</li>
+  </ul>
+  <h3>Geluid</h3>
+  <ul>
+    <li><strong>Geluidsmodus.</strong> Wissel tussen uit, ruisonderdrukking, transparantie en adaptief. Bij adaptief kies je uit drie niveaus voor omgevingsgeluid.</li>
+    <li><strong>Gespreksdetectie.</strong> Het geluid gaat zachter als je begint te praten en komt daarna terug.</li>
+    <li><strong>Pauzeren bij uitdoen.</strong> Je muziek pauzeert als je een oortje uitdoet en speelt verder als je het weer indoet. Dit werkt met spelers die de mediabediening van Ubuntu ondersteunen.</li>
+  </ul>
+  <h3>Informatie over je AirPods</h3>
+  <p>Bekijk het model, de serienummers, de firmware, de audiocodec en wanneer het doosje is gemeten. In het app-venster kun je elke waarde kopiëren.</p>
+
+  <h2 id="android">Podbalk op Android</h2>
+  <p><strong>Binnenkort in Google Play.</strong></p>
+  <img class="my-3" src="{{ '/assets/img/android-widget.webp' | relative_url }}" width="396" height="216" loading="lazy" alt="De widget van 4 bij 2 met links 80%, rechts 20% en doosje 50%">
+  <ul>
+    <li><strong>Batterij.</strong> Links, rechts en doosje in stappen van 10%, met een aanduiding als een onderdeel laadt.</li>
+    <li><strong>In je oor.</strong> Per oortje zie je of het in je oor zit.</li>
+    <li><strong>Luistertijd.</strong> Bij AirPods 5 met draadloos oplaaddoosje toont de app een bereik. Dat loopt van de opgave van Apple met ruisonderdrukking tot die met alles uit.</li>
+    <li><strong>Widgets.</strong> Een van 4x2 met het tijdstip van de laatste stand en een smalle van 3x1.</li>
+    <li><strong>Zuinig op de achtergrond.</strong> Podbalk luistert op de achtergrond alleen als je AirPods met je telefoon verbonden zijn. Er staat geen vaste melding in beeld.</li>
+    <li><strong>Kleuren van je telefoon.</strong> De app en de widgets volgen je kleuren en de lichte of donkere modus.</li>
+  </ul>
+
+  <h2>Beperkingen</h2>
+  <ul>
+    <li>De stand van het doosje komt alleen binnen als er een oortje in ligt. Tussendoor zie je de laatst bekende stand.</li>
+    <li>De luistertijd is een schatting. Volume, geluidsmodus en leeftijd van de batterij hebben invloed.</li>
+    <li>De Android-app kiest het sterkste signaal. Liggen er AirPods van iemand anders dichterbij, dan kun je de stand daarvan te zien krijgen.</li>
+    <li>Podbalk is getest met AirPods 5 met draadloos oplaaddoosje. Andere modellen zijn niet getest.</li>
+  </ul>
+
+  <h2>Wat je nodig hebt</h2>
+  <table>
+    <thead><tr><th scope="col">Versie</th><th scope="col">Gemaakt voor</th><th scope="col">Getest op</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Ubuntu</th><td data-label="Gemaakt voor">Ubuntu 25.04 of later, met GNOME 48, 49 of 50</td><td data-label="Getest op">Ubuntu 26.04 met GNOME 50</td></tr>
+      <tr><th scope="row">Android</th><td data-label="Gemaakt voor">Android 12 of nieuwer, met Bluetooth Low Energy</td><td data-label="Getest op">Samsung Galaxy S23+ met Android 17</td></tr>
+    </tbody>
+  </table>
+</article>

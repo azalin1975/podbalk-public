@@ -1,0 +1,20 @@
+<script>
+  // Vóór de eerste weergave, zodat een donkere pagina niet eerst licht oplicht.
+  const systemDark = matchMedia("(prefers-color-scheme: dark)");
+
+  /** De bewaarde keuze, of leeg om het apparaat te volgen. */
+  function savedTheme() {
+    try {
+      const theme = localStorage.getItem("podbalk.site.theme");
+      return theme === "dark" || theme === "light" ? theme : "";
+    } catch {
+      return "";
+    }
+  }
+
+  function applyTheme() {
+    document.documentElement.dataset.bsTheme = savedTheme() || (systemDark.matches ? "dark" : "light");
+  }
+
+  applyTheme();
+</script>

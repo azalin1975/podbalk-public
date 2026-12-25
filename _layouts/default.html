@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }}</title>
+    <meta name="description" content="{{ page.description }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Podbalk">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:title" content="{{ page.title }}">
+    <meta property="og:description" content="{{ page.description }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ '/assets/img/delen.png' | absolute_url }}">
+    <meta name="twitter:card" content="summary_large_image">
+    {% include theme-script.html %}
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/icoon.svg' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/vendor/bootstrap-5.3.8/bootstrap.min.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  </head>
+  <body id="top">
+    <a class="visually-hidden-focusable skip" href="#inhoud">Naar de inhoud</a>
+    <header class="site-header">
+      <nav class="navbar navbar-expand-md" aria-label="Hoofdnavigatie">
+        <div class="container">
+        <a class="navbar-brand" href="{{ '/' | relative_url }}">
+          <img src="{{ '/assets/img/icoon.svg' | relative_url }}" width="32" height="32" alt="">
+          Podbalk
+        </a>
+        <button class="theme-toggle order-md-3 ms-auto ms-md-3" type="button" aria-pressed="false" aria-label="Donkere modus" title="Donkere modus" hidden>
+          <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="currentColor" d="M8 1.75a6.25 6.25 0 0 1 0 12.5z"/></svg>
+        </button>
+        <button class="menu-toggle d-md-none ms-2" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+        <div class="site-menu flex-grow-1" id="menu">
+          <ul class="navbar-nav ms-auto">
+            {% include nav-links.html %}
+          </ul>
+        </div>
+        </div>
+      </nav>
+    </header>
+    <main id="inhoud" tabindex="-1">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-row">
+          <a class="fw-bold" href="{{ '/' | relative_url }}">Podbalk</a>
+          <ul class="footer-links">
+            {% include nav-links.html %}
+          </ul>
+          <a href="#top">Naar boven</a>
+          {% if page.url != '/' %}{% include kofi.html %}{% endif %}
+        </div>
+        <p>Podbalk is geen product van Apple en is niet aan Apple verbonden. AirPods is een handelsmerk van Apple Inc.</p>
+      </div>
+    </footer>
+    <script defer src="{{ '/assets/site.js' | relative_url }}"></script>
+    {% if jekyll.environment == 'production' %}
+    <script async
+            data-ignore-metrics="referrer,utm,country,session,timeonpage,scrolled,useragent,screensize,viewportsize,language,querykeys"
+            src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+    {% endif %}
+  </body>
+</html>
