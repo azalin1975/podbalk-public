@@ -1,0 +1,78 @@
+---
+layout: default
+key: features
+lang: de
+title: "Funktionen | Podbalk"
+description: "Alle Funktionen von Podbalk unter Ubuntu und Android, mit Unterschieden und Einschränkungen im Überblick."
+permalink: /de/features/
+---
+<article class="container reading">
+  <h1>Funktionen</h1>
+  <p class="lead">Die Ubuntu-Version und die Android-App arbeiten unterschiedlich und können deshalb nicht dasselbe. Hier siehst du, was jede Version bietet.</p>
+  <p class="notice">Podbalk selbst gibt es derzeit nur auf Niederländisch, deshalb sind auch die Screenshots niederländisch.</p>
+
+  <h2 id="overview">Die Unterschiede in Kürze</h2>
+  <table>
+    <thead><tr><th scope="col">Funktion</th><th scope="col">Ubuntu</th><th scope="col">Android</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Akkustand links, rechts und Case</th><td data-label="Ubuntu">Auf 1 % genau</td><td data-label="Android">In Schritten von 10 %</td></tr>
+      <tr><th scope="row">Geschätzte Hörzeit</th><td data-label="Ubuntu">Ja, lernt aus deinem Verbrauch</td><td data-label="Android">Ja, als Spanne, nur bei AirPods 5 mit kabellosem Ladecase</td></tr>
+      <tr><th scope="row">Immer im Blick</th><td data-label="Ubuntu">Widget in der oberen Leiste</td><td data-label="Android">Widgets in 4x2 und 3x1</td></tr>
+      <tr><th scope="row">Sehen, ob die AirPods im Ohr sind</th><td data-label="Ubuntu">Ja</td><td data-label="Android">Ja</td></tr>
+      <tr><th scope="row">Klangmodus wählen</th><td data-label="Ubuntu">Ja</td><td data-label="Android">Nein</td></tr>
+      <tr><th scope="row">Gesprächserkennung</th><td data-label="Ubuntu">Ja</td><td data-label="Android">Nein</td></tr>
+      <tr><th scope="row">Pause beim Herausnehmen</th><td data-label="Ubuntu">Ja</td><td data-label="Android">Nein</td></tr>
+      <tr><th scope="row">Hinweis bei niedrigem Akkustand</th><td data-label="Ubuntu">Bei 20 % und 10 %</td><td data-label="Android">Nein</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="ubuntu">Podbalk unter Ubuntu</h2>
+  <img class="shot my-4" src="{{ '/assets/img/ubuntu-bovenbalk.webp' | relative_url }}" width="444" height="372" loading="lazy" alt="Das geöffnete Widget in der oberen Leiste mit Akkuständen und vier Klangmodi">
+
+  <h3>Akku und Hörzeit</h3>
+  <ul>
+    <li><strong>In der oberen Leiste.</strong> Du siehst links und rechts, solange deine AirPods verbunden sind. Klicke darauf, um das Case und die Bedienung zu sehen.</li>
+    <li><strong>Hörzeit.</strong> Podbalk beginnt mit den Angaben von Apple oder einer Schätzung und passt sie an den gemessenen Verbrauch an, für jeden Klangmodus einzeln.</li>
+    <li><strong>Hinweis.</strong> Du bekommst eine Benachrichtigung, sobald der leerere AirPod 20 % und dann 10 % erreicht.</li>
+  </ul>
+
+  <h3>Klang</h3>
+  <ul>
+    <li><strong>Klangmodus.</strong> Wechsle zwischen Aus, Geräuschunterdrückung, Transparenz und Adaptiv. Bei Adaptiv wählst du aus drei Stufen für Umgebungsgeräusche.</li>
+    <li><strong>Gesprächserkennung.</strong> Der Ton wird leiser, wenn du zu sprechen beginnst, und kommt danach zurück.</li>
+    <li><strong>Pause beim Herausnehmen.</strong> Deine Musik pausiert, wenn du einen AirPod herausnimmst, und läuft weiter, wenn du ihn wieder einsetzt. Das funktioniert mit Playern, die die Mediensteuerung von Ubuntu unterstützen.</li>
+  </ul>
+
+  <h3>Informationen über deine AirPods</h3>
+  <p>Sieh dir Modell, Seriennummern, Firmware, Audiocodec und den Zeitpunkt der letzten Case-Messung an. Im App-Fenster kannst du jeden Wert kopieren.</p>
+
+  <h2 id="android">Podbalk unter Android</h2>
+  <p><strong>Demnächst bei Google Play.</strong></p>
+  <img class="my-3" src="{{ '/assets/img/android-widget.webp' | relative_url }}" width="396" height="216" loading="lazy" alt="Das Widget im Format 4 mal 2 mit links 80 %, rechts 20 % und Case 50 %">
+  <ul>
+    <li><strong>Akku.</strong> Links, rechts und Case in Schritten von 10 %, mit einem Zeichen, wenn ein Teil lädt.</li>
+    <li><strong>Im Ohr.</strong> Für jeden AirPod siehst du, ob er im Ohr ist.</li>
+    <li><strong>Hörzeit.</strong> Bei AirPods 5 mit kabellosem Ladecase zeigt die App eine Spanne. Sie reicht von Apples Angabe mit Geräuschunterdrückung bis zu der mit allem ausgeschaltet.</li>
+    <li><strong>Widgets.</strong> Eines in 4x2 mit der Uhrzeit des letzten Stands und ein schmales in 3x1.</li>
+    <li><strong>Sparsam im Hintergrund.</strong> Im Hintergrund lauscht Podbalk nur, solange deine AirPods mit dem Telefon verbunden sind. Es gibt keine dauerhafte Benachrichtigung.</li>
+    <li><strong>Farben deines Telefons.</strong> App und Widgets richten sich nach deinen Farben und dem hellen oder dunklen Modus.</li>
+  </ul>
+
+  <h2 id="limitations">Einschränkungen</h2>
+  <ul>
+    <li>Der Stand des Case kommt nur an, wenn ein AirPod darin liegt. Dazwischen siehst du den zuletzt bekannten Stand.</li>
+    <li>Die Hörzeit ist eine Schätzung. Lautstärke, Klangmodus und Alter des Akkus beeinflussen sie.</li>
+    <li>Die Android-App wählt das stärkste Signal. Liegen fremde AirPods näher, siehst du möglicherweise deren Stand.</li>
+    <li>Podbalk wurde mit AirPods 5 mit kabellosem Ladecase getestet. Andere Modelle wurden nicht getestet.</li>
+  </ul>
+
+  <h2 id="requirements">Was du brauchst</h2>
+  <table>
+    <thead><tr><th scope="col">Version</th><th scope="col">Gemacht für</th><th scope="col">Getestet auf</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Ubuntu</th><td data-label="Gemacht für">Ubuntu 25.04 oder neuer, mit GNOME 48, 49 oder 50</td><td data-label="Getestet auf">Ubuntu 26.04 mit GNOME 50</td></tr>
+      <tr><th scope="row">Android</th><td data-label="Gemacht für">Android 12 oder neuer, mit Bluetooth Low Energy</td><td data-label="Getestet auf">Samsung Galaxy S23+ mit Android 17</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk für Ubuntu findest du auf der <a href="{{ '/de/downloads/' | relative_url }}">Downloadseite</a>.</p>
+</article>

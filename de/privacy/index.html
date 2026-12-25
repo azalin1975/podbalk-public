@@ -1,0 +1,161 @@
+---
+layout: default
+key: privacy
+lang: de
+title: "Datenschutzerklärung | Podbalk"
+description: "Welche Daten Podbalk unter Android und Ubuntu verwendet, wo sie liegen, wie du sie löschst und was diese Website misst."
+permalink: /de/privacy/
+---
+<article class="container reading">
+  <h1>Datenschutzerklärung</h1>
+  <p class="dim">Version 4, gültig ab <time datetime="2026-12-25">25. Dezember 2026</time></p>
+  <div class="summary">
+  <p><strong>Kurz gesagt</strong></p>
+  <ul>
+    <li>Podbalk sendet keine Daten an den Anbieter oder an andere.</li>
+    <li>Podbalk speichert den letzten Stand deiner AirPods auf deinem eigenen Gerät. Unter Ubuntu kommen eine Einstellung, die gelernte Akkulaufzeit und die Bluetooth-Adresse deiner AirPods hinzu.</li>
+    <li>Du brauchst kein Konto. Es gibt keine Werbung und die App enthält keine Analysedienste.</li>
+    <li>Die Android-App nutzt deinen Standort nicht.</li>
+    <li>Diese Website zählt Seitenaufrufe ohne Cookies.</li>
+  </ul>
+  </div>
+  <nav aria-label="Inhalt der Datenschutzerklärung">
+    <ol class="toc">
+      <li><a href="#wie">Wer ist verantwortlich</a></li>
+      <li><a href="#android">Android über Google Play</a></li>
+      <li><a href="#ubuntu">Ubuntu</a></li>
+      <li><a href="#website">Diese Website</a></li>
+      <li><a href="#contact">Wenn du Kontakt aufnimmst</a></li>
+      <li><a href="#delen">Weitergabe, Werbung und Profile</a></li>
+      <li><a href="#beveiliging">Sicherheit</a></li>
+      <li><a href="#kinderen">Kinder</a></li>
+      <li><a href="#rechten">Deine Rechte</a></li>
+      <li><a href="#wijzigingen">Änderungen</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="wie">Wer ist verantwortlich</h2>
+  <p>Alex van Niel entwickelt und veröffentlicht Podbalk, ist damit der Anbieter und beantwortet Fragen zum Datenschutz. Diese Erklärung gilt für die Android-App <strong>Podbalk</strong> (<code>nl.podbalk</code>), Podbalk für Ubuntu und diese Website.</p>
+  <p>Schicke deine Frage oder Anfrage zum Datenschutz per E-Mail an <a href="mailto:alexvanniel@gmail.com">alexvanniel@gmail.com</a>.</p>
+  <p>Allgemeine Fragen und Fehler kannst du auch auf <a href="https://github.com/azalin1975/podbalk-public/issues">der Issues-Seite bei GitHub</a> melden. Dafür brauchst du ein GitHub-Konto. Issues sind öffentlich, schreibe also keine privaten Daten hinein.</p>
+
+  <h2 id="android">Android über Google Play</h2>
+  <p>Dieser Abschnitt betrifft die App <code>nl.podbalk</code>. AirPods senden über Bluetooth ein kurzes Signal aus, das unter anderem ihren Akkustand enthält. Podbalk empfängt dieses Signal und zeigt den Inhalt an. Die App fordert bei Android keine Internetberechtigung an und kann deshalb selbst keine Verbindung zum Internet herstellen.</p>
+
+  <h3>Welche Daten</h3>
+  <table>
+    <thead><tr><th scope="col">Daten</th><th scope="col">Zweck</th><th scope="col">Wo und wie lange</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Akkustand von links, rechts und Case und ob sie laden</th><td data-label="Zweck">Anzeige in App und Widgets, Schätzung der Hörzeit</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis ein neuer Stand den alten ersetzt oder du die Daten löschst</td></tr>
+      <tr><th scope="row">Ob ein AirPod im Ohr ist</th><td data-label="Zweck">Anzeige in der App</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
+      <tr><th scope="row">Modellcode der AirPods</th><td data-label="Zweck">Erkennen des Modells</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
+      <tr><th scope="row">Signalstärke</th><td data-label="Zweck">Auswahl des nächstgelegenen Signals und Anzeige in der App</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
+      <tr><th scope="row">Zeitpunkt des letzten Stands und der letzten Messung des Case</th><td data-label="Zweck">Anzeigen, wie alt ein Stand ist</td><td data-label="Wo und wie lange">Auf deinem Gerät, bis zu einem neuen Stand oder bis du die Daten löschst</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk speichert nur den letzten Stand und legt keinen Verlauf an. Die App speichert weder Bluetooth-Adresse noch Seriennummer oder Namen deiner AirPods.</p>
+
+  <h3>AirPods anderer Personen</h3>
+  <p>Das Signal von AirPods kann jedes Bluetooth-Gerät in der Nähe empfangen. Podbalk kann deshalb auch das Signal fremder AirPods empfangen. Die App nutzt das stärkste Signal und ignoriert schwache Signale. Ist ein fremdes Signal am stärksten, liegt dieser Stand als letzter Stand auf deinem Gerät, bis deine eigenen AirPods wieder empfangen werden. Podbalk speichert dabei nicht, von welchem Gerät das Signal kam.</p>
+
+  <h3>Berechtigungen</h3>
+  <table>
+    <thead><tr><th scope="col">Berechtigung in Android</th><th scope="col">Warum</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Warum">Das Signal von AirPods empfangen. Podbalk hat gegenüber Android erklärt, diese Berechtigung nicht zur Standortbestimmung zu nutzen (<code>neverForLocation</code>).</td></tr>
+      <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Warum">Erkennen, ob AirPods mit deinem Telefon verbunden sind, und darum bitten, Bluetooth einzuschalten, wenn es aus ist.</td></tr>
+    </tbody>
+  </table>
+  <p>Android fragt diese Berechtigungen unter dem Namen „Geräte in der Nähe“ ab. Du kannst sie jederzeit in den Android-Einstellungen widerrufen. Die App kann dann keine neuen Stände mehr abrufen. Podbalk verlangt keinen Zugriff auf Standort, Mikrofon, Kontakte, Dateien oder Kamera.</p>
+
+  <h3>Im Hintergrund</h3>
+  <p>Ist die App geöffnet, lauscht Podbalk ständig auf das Signal. Im Hintergrund lauscht die App nur, solange deine AirPods mit deinem Telefon verbunden sind, um die Widgets zu aktualisieren.</p>
+
+  <h3>Backup und Löschen</h3>
+  <p>Die Daten liegen im eigenen Speicher der App. Das Backup ist ausgeschaltet, sie gelangen also nicht in das Cloud-Backup von Android. Überträgst du alles direkt auf ein neues Gerät, können manche Hersteller die Daten der App trotzdem mitnehmen.</p>
+  <p>Du löschst alles in den Android-Einstellungen: Öffne <strong>Apps → Podbalk → Speicher</strong> und wähle <strong>Daten löschen</strong>. Die genauen Namen unterscheiden sich je nach Gerät. Wenn du die App deinstallierst, löscht Android die Daten ebenfalls.</p>
+
+  <h3>Google Play selbst</h3>
+  <p>Installierst du Podbalk über Google Play, verarbeitet Google Daten, um die App bereitzustellen und zu aktualisieren. Google kann dem Anbieter auch Statistiken und technische Fehlerberichte zur App anzeigen, je nachdem, was du auf deinem Gerät mit Google teilst. Sie stammen von Google und nicht aus Code in Podbalk. Lies die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</p>
+
+  <h2 id="ubuntu">Ubuntu</h2>
+  <p>Unter Ubuntu besteht Podbalk aus einem Hintergrunddienst, einem Widget in der oberen Leiste und einem App-Fenster. Der Dienst verbindet sich über Bluetooth mit deinen gekoppelten AirPods. Podbalk stellt keine Internetverbindung her.</p>
+
+  <h3>Welche Daten gespeichert werden</h3>
+  <table>
+    <thead><tr><th scope="col">Datei in deinem persönlichen Ordner</th><th scope="col">Inhalt</th><th scope="col">Wie lange</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>~/.config/podbalk/settings.json</code></th><td data-label="Inhalt">Ob die Pause beim Herausnehmen eingeschaltet ist</td><td data-label="Wie lange">Bis du die Datei löschst</td></tr>
+      <tr><th scope="row"><code>~/.local/state/podbalk/state.json</code></th><td data-label="Inhalt">Die gelernte Akkulaufzeit je Klangmodus. Je Bluetooth-Adresse deiner AirPods der letzte Stand des Case mit Zeitpunkt.</td><td data-label="Wie lange">Eine neue Messung ersetzt die vorige. Die Datei bleibt, bis du sie löschst.</td></tr>
+    </tbody>
+  </table>
+  <p>Die Bluetooth-Adresse ist nötig, um den Stand bei den richtigen AirPods anzuzeigen. Hast du dein System anders eingerichtet, können die Ordner <code>.config</code> und <code>.local/state</code> an einem anderen Ort liegen.</p>
+
+  <h3>Welche Daten nur angezeigt werden</h3>
+  <p>Der Name, den du deinen AirPods gegeben hast, Modell, Seriennummern, Firmware, Audiocodec, aktueller Akkustand und ob die AirPods im Ohr sind, liegen nur im Arbeitsspeicher. Podbalk schreibt sie nicht in eine Datei. Kopierst du einen Wert im App-Fenster, landet er in deiner Zwischenablage.</p>
+
+  <h3>Mediaplayer, Ton und Protokoll</h3>
+  <ul>
+    <li>Für die Pause beim Herausnehmen und zum Lernen der Akkulaufzeit fragt Podbalk Mediaplayer, ob sie etwas abspielen. Podbalk fragt nicht, was du hörst.</li>
+    <li>Bei der Gesprächserkennung passt Podbalk die Lautstärke deiner AirPods vorübergehend an. Die AirPods melden nur, dass du sprichst. Podbalk nutzt das Mikrofon nicht.</li>
+    <li>Der Dienst schreibt technische Meldungen wie „verbunden“ oder einen Verbindungsfehler in das Protokoll deines Systems. Dein System bestimmt, wie lange sie dort bleiben.</li>
+    <li>Der Status steht dem Widget und dem App-Fenster über den lokalen Sitzungsbus (D-Bus) zur Verfügung. Andere Programme in deiner Benutzersitzung können ihn ebenfalls abfragen.</li>
+  </ul>
+
+  <h3>Löschen</h3>
+  <p>Wenn du Podbalk entfernst, bleiben die beiden Dateien erhalten. Lösche danach selbst die Ordner <code>~/.config/podbalk</code> und <code>~/.local/state/podbalk</code>.</p>
+
+  <h2 id="website">Diese Website</h2>
+
+  <h3>Hosting über GitHub Pages</h3>
+  <p>GitHub, Inc. hostet diese Website. Bei einem Besuch erhält GitHub deine IP-Adresse und speichert sie aus Sicherheitsgründen, auch wenn du kein GitHub-Konto hast. Der Anbieter von Podbalk kann diese Protokolle nicht einsehen. GitHub ist ein US-amerikanisches Unternehmen und kann Daten außerhalb der Europäischen Union verarbeiten. Lies die <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Erläuterung zu GitHub Pages</a> und die <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+
+  <h3 id="downloads">Downloads</h3>
+  <p>Auch die Downloads liegen bei GitHub. Klickst du auf einen Download, ruft dein Browser die Datei bei GitHub ab und GitHub erhält deine IP-Adresse. GitHub zeigt für jede Datei, wie oft sie heruntergeladen wurde. Der Anbieter sieht nur diese Zahl und nicht, wer die Datei heruntergeladen hat.</p>
+
+  <h3>Statistik mit Simple Analytics</h3>
+  <p>Die Website nutzt Simple Analytics des niederländischen Unternehmens Simple Analytics B.V., um zu sehen, welche Seiten aufgerufen werden. Alle Messungen, die sich abschalten lassen, sind abgeschaltet, etwa Land, Sprache, Bildschirmgröße, Browser und die Website, von der du kommst. Übrig bleiben die Adresse der Seite, der Zeitpunkt und ob der Aufruf der Beginn eines Besuchs ist.</p>
+  <p>Simple Analytics setzt keine Cookies und speichert deine IP-Adresse nicht. Dein Browser verbindet sich aber mit den Servern von Simple Analytics, um das Skript zu laden und den Aufruf zu melden. Ist „Do Not Track“ in deinem Browser eingeschaltet, wird dein Besuch nicht gezählt. Die Zählungen lassen sich keiner Person zuordnen. Deshalb kann ein einzelner Besuch nachträglich weder gefunden noch gelöscht werden. Rechtsgrundlage für diese Zählung ist das berechtigte Interesse zu wissen, ob die Website genutzt wird. Lies, <a href="https://docs.simpleanalytics.com/data-collection">was Simple Analytics erfasst</a>.</p>
+
+  <h3>Speicherung in deinem Browser</h3>
+  <p>Wählst du selbst den hellen oder dunklen Modus, merkt sich dein Browser diese Wahl unter dem Namen <code>podbalk.site.theme</code>. Die Wahl wird nicht übertragen. Du löschst sie, indem du die Websitedaten in deinem Browser löschst. Die Sprachauswahl besteht aus normalen Links und speichert nichts. Die Website selbst setzt keine Cookies. Layout, Bilder und übrige Skripte kommen von der Website selbst und nicht aus einem externen Netzwerk.</p>
+
+  <h3>Ko-fi und andere Links</h3>
+  <p>Die Schaltfläche zu Ko-fi ist ein normaler Link. Erst wenn du darauf klickst, geht etwas an Ko-fi. Leistest du dort einen Beitrag, verarbeiten Ko-fi und der Zahlungsdienst deine Daten. Der Anbieter von Podbalk sieht dann, was Ko-fi über deinen Beitrag weitergibt, etwa deinen Namen, deine Nachricht und den Betrag. Lies die <a href="https://more.ko-fi.com/privacy">Datenschutzerklärung von Ko-fi</a>. Auch für andere Websites, die du über einen Link erreichst, gelten deren eigene Datenschutzerklärungen.</p>
+
+  <h2 id="contact">Wenn du Kontakt aufnimmst</h2>
+
+  <h3>Per E-Mail</h3>
+  <p>Schreibst du eine E-Mail, erhält der Anbieter deine E-Mail-Adresse, deinen Namen, falls er mitgesendet wird, deine Nachricht und eventuelle Anhänge. Der Anbieter nutzt diese Daten, um deine Frage zu beantworten und bei Bedarf weiterzuverfolgen. Rechtsgrundlage ist das berechtigte Interesse, Fragen zu bearbeiten. Bei einer Anfrage zu deinen Datenschutzrechten ist die Rechtsgrundlage die gesetzliche Pflicht, darauf zu reagieren.</p>
+  <p>Das Postfach liegt bei Gmail. Deshalb verarbeitet auch Google deine E-Mail und kann das außerhalb der Europäischen Union tun. Lies die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>. Du kannst jederzeit verlangen, dass deine E-Mail gelöscht wird.</p>
+
+  <h3>Über GitHub</h3>
+  <p>Eröffnest du ein Issue bei GitHub, sind dein Benutzername und deine Nachricht öffentlich. Der Anbieter nutzt sie, um deine Frage zu beantworten, auf derselben Rechtsgrundlage. Ein Issue bleibt bestehen, bis es gelöscht wird. Du kannst um Löschung bitten.</p>
+  <p>Schicke keine Seriennummern oder Bluetooth-Adressen mit. Sie sind nicht nötig, um eine Frage zu beantworten.</p>
+
+  <h2 id="delen">Weitergabe, Werbung und Profile</h2>
+  <p>Podbalk verkauft keine Daten und gibt keine weiter. Die App hat kein Konto, keine Werbung, keine Analysedienste und keine Käufe. Es werden keine Profile erstellt und es gibt keine automatisierte Entscheidungsfindung.</p>
+
+  <h2 id="beveiliging">Sicherheit</h2>
+  <p>Unter Android schützt das System den Speicher der App vor anderen Apps. Unter Ubuntu liegen die Dateien in deinem persönlichen Ordner. Podbalk verschlüsselt sie nicht zusätzlich. Da Podbalk nichts an den Anbieter sendet, liegen auch keine Daten aus der App auf einem Server des Anbieters.</p>
+
+  <h2 id="kinderen">Kinder</h2>
+  <p>Podbalk ist ein allgemeines Werkzeug und richtet sich nicht speziell an Kinder. Der Anbieter erhält über die App von niemandem Daten, also auch nicht von Kindern.</p>
+
+  <h2 id="rechten">Deine Rechte</h2>
+  <p>Nach der Datenschutz-Grundverordnung (DSGVO) kannst du Auskunft, Berichtigung, Löschung, Einschränkung oder Übertragung deiner personenbezogenen Daten verlangen. Du kannst auch einer Verarbeitung widersprechen, die auf einem berechtigten Interesse beruht.</p>
+  <p>Der Anbieter hat keinen Zugriff auf die Daten, die Podbalk auf deinem Gerät speichert, und kann sie deshalb nicht für dich suchen oder löschen. Das machst du selbst, wie oben für jede Version beschrieben. Für Daten, die der Anbieter hat, etwa eine E-Mail oder ein Issue, schicke deine Anfrage an <a href="mailto:alexvanniel@gmail.com">alexvanniel@gmail.com</a>.</p>
+  <p>Bist du nicht damit einverstanden, wie deine Daten verwendet werden, kannst du dich bei der niederländischen Datenschutzbehörde <a href="https://autoriteitpersoonsgegevens.nl/en">Autoriteit Persoonsgegevens</a> oder bei der Aufsichtsbehörde in deinem eigenen EU-Land beschweren.</p>
+
+  <h2 id="wijzigingen">Änderungen</h2>
+  <p>Ändert sich die App oder die Website so, dass andere Daten verwendet werden, wird diese Seite angepasst und erhält ein neues Datum. Frühere Versionen stehen im <a href="https://github.com/azalin1975/podbalk-public/commits/main/de/privacy/index.html">Änderungsverlauf bei GitHub</a>. Die Versionen 1 bis 3 gab es nur auf Niederländisch.</p>
+  <table>
+    <thead><tr><th scope="col">Datum</th><th scope="col">Änderung</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 4: Downloads über GitHub, Website in fünf Sprachen</td></tr>
+      <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 3: Text auf die App bei Google Play, Ubuntu und diese Website beschränkt</td></tr>
+      <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 2: Kontakt per E-Mail ergänzt</td></tr>
+      <tr><th scope="row">25. Dezember 2026</th><td data-label="Änderung">Version 1: erste Version</td></tr>
+    </tbody>
+  </table>
+</article>

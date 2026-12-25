@@ -1,0 +1,48 @@
+---
+layout: default
+key: downloads
+lang: nl
+title: "Downloads | Podbalk"
+description: "Download Podbalk voor Ubuntu als .deb-pakket, met eisen, controlegetal en uitleg voor het installeren."
+permalink: /downloads/
+---
+<article class="container reading">
+  <h1>Downloads</h1>
+  <p class="lead">Hier vind je Podbalk voor Ubuntu. De Android-app volgt binnenkort.</p>
+
+  <h2 id="ubuntu">Podbalk voor Ubuntu</h2>
+  <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download het .deb-pakket</a></p>
+  <table>
+    <tbody>
+      <tr><th scope="row">Versie</th><td>{{ site.data.deb.version }}</td></tr>
+      <tr><th scope="row">Bestand</th><td><code>{{ site.data.deb.file }}</code></td></tr>
+      <tr><th scope="row">Grootte</th><td>18,9 kB (18.850 bytes)</td></tr>
+      <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
+      <tr><th scope="row">Nodig</th><td>Ubuntu 25.04 of nieuwer, met GNOME 48, 49 of 50. Voor nieuwere versies van GNOME is de widget nog niet geschikt.</td></tr>
+      <tr><th scope="row">Getest op</th><td>Ubuntu 26.04 met GNOME 50, met AirPods 5 met draadloos oplaaddoosje</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Installeren</h3>
+  <ol>
+    <li>Koppel je AirPods in de Bluetooth-instellingen van Ubuntu, als je dat nog niet hebt gedaan.</li>
+    <li>Open een terminal in de map met het gedownloade bestand en voer dit uit:<pre><code>sudo apt install ./{{ site.data.deb.file }}</code></pre></li>
+    <li>Meld je af en weer aan.</li>
+    <li>Open <strong>Podbalk</strong> en klik bovenaan op <strong>Aanzetten</strong> om de widget in de bovenbalk te tonen. Zie je de widget dan nog niet, meld je dan nog een keer af en weer aan.</li>
+  </ol>
+
+  <h3>Bestand controleren</h3>
+  <p>Wil je zeker weten dat het bestand goed is aangekomen, vergelijk dan de uitkomst van deze opdracht met de SHA-256 hierboven:</p>
+  <pre><code>sha256sum {{ site.data.deb.file }}</code></pre>
+
+  <h3>Bijwerken en verwijderen</h3>
+  <p>Podbalk werkt zichzelf niet bij. Een nieuwe versie komt op deze pagina te staan. Verwijderen doe je met:</p>
+  <pre><code>sudo apt remove podbalk</code></pre>
+  <p>Je instellingen en de laatste stand van het doosje blijven dan staan. In de <a href="{{ '/privacy/' | relative_url }}#ubuntu">privacyverklaring</a> lees je hoe je die ook wist.</p>
+
+  <h2 id="android">Podbalk voor Android</h2>
+  <p><strong>De APK komt binnenkort op deze plek.</strong> Er is nu nog niets om te downloaden. Podbalk komt ook binnenkort in Google Play. Je hebt straks Android 12 of nieuwer nodig.</p>
+
+  <h2 id="github">Downloads via GitHub</h2>
+  <p>De bestanden staan bij <a href="https://github.com/azalin1975/podbalk-public/releases">GitHub</a>. Lees in de <a href="{{ '/privacy/' | relative_url }}#downloads">privacyverklaring</a> welke gegevens GitHub bij een download ontvangt.</p>
+</article>

@@ -58,9 +58,15 @@ code { color: inherit; overflow-wrap: anywhere; }
 .theme-toggle[hidden] { display: none; }
 .menu-toggle { padding: 0 .9rem; }
 .theme-toggle:hover, .menu-toggle:hover { background: var(--pod-surface); }
-@media (max-width: 767.98px) {
+@media (max-width: 991.98px) {
   .site-menu { flex-basis: 100%; padding-top: .5rem; }
   .menu-toggle:not([hidden])[aria-expanded=false] + .site-menu { display: none; }
+}
+@media (max-width: 359.98px) {
+  .navbar-brand { gap: .4rem; margin-right: 0; font-size: 1.05rem; }
+  .navbar-brand img { width: 26px; height: 26px; }
+  .site-header .theme-toggle, .site-header .menu-toggle { margin-left: .35rem !important; }
+  .languages summary, .menu-toggle { padding-inline: .5rem; }
 }
 .site-footer { border-top: 1px solid var(--pod-line); padding-block: 2rem; font-size: .95rem; }
 .site-footer p { margin: 1.25rem 0 0; color: var(--pod-dim); font-size: .875rem; }
@@ -70,6 +76,17 @@ code { color: inherit; overflow-wrap: anywhere; }
 .footer-links .nav-link { color: var(--bs-link-color); }
 .kofi { display: inline-block; }
 .kofi img { display: block; width: 9.5rem; }
+
+.languages { position: relative; margin-left: auto; }
+.languages summary { display: grid; place-items: center; min-width: 2.75rem; height: 2.5rem; padding: 0 .6rem; border: 1px solid var(--pod-line); border-radius: .5rem; list-style: none; cursor: pointer; }
+.languages summary::-webkit-details-marker { display: none; }
+.languages summary { grid-auto-flow: column; gap: .4rem; }
+.languages summary::after { content: ""; width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-.1rem) rotate(45deg); }
+.languages summary:hover { background: var(--pod-surface); }
+.languages ul { position: absolute; z-index: 3; top: calc(100% + .4rem); right: 0; min-width: 10rem; margin: 0; padding: .4rem; list-style: none; background: var(--bs-body-bg); border: 1px solid var(--pod-line); border-radius: .5rem; }
+.languages a { display: block; padding: .5rem .75rem; border-radius: .35rem; color: inherit; text-decoration: none; }
+.languages a:hover { background: var(--pod-surface); }
+.languages a[aria-current] { color: var(--bs-link-color); font-weight: 600; }
 
 /* Home */
 .section { padding-block: clamp(3rem, 7vw, 5rem); }
@@ -115,9 +132,9 @@ code { color: inherit; overflow-wrap: anywhere; }
   .hero-art { gap: .75rem; }
   .hero-art .phone { border-width: 4px; border-radius: 1.1rem; }
 }
-details { border-bottom: 1px solid var(--pod-line); padding-block: 1rem; }
-summary { font-weight: 600; cursor: pointer; }
-details p { margin: .75rem 0 0; color: var(--pod-dim); }
+main details { border-bottom: 1px solid var(--pod-line); padding-block: 1rem; }
+main summary { font-weight: 600; cursor: pointer; }
+main details p { margin: .75rem 0 0; color: var(--pod-dim); }
 
 /* Leespagina's */
 .reading { max-width: 54rem; padding-block: clamp(2.5rem, 6vw, 4rem); }
@@ -127,6 +144,7 @@ details p { margin: .75rem 0 0; color: var(--pod-dim); }
 .reading li + li { margin-top: .4rem; }
 .reading table { width: 100%; margin-block: 1.25rem; font-size: .95rem; }
 .reading th, .reading td { padding: .75rem; vertical-align: top; border: 1px solid var(--pod-line); overflow-wrap: anywhere; }
+@media (min-width: 576px) { .reading tbody th { min-width: 9.5rem; } }
 .reading thead th { background: var(--pod-surface); }
 .summary { padding: 1.5rem; margin-block: 1.75rem; border: 1px solid var(--pod-line); border-left: 4px solid var(--pod-blue); border-radius: .5rem; background: var(--pod-surface); }
 .summary > :last-child { margin-bottom: 0; }
@@ -140,5 +158,9 @@ details p { margin: .75rem 0 0; color: var(--pod-dim); }
   .reading tr { margin-bottom: 1rem; border: 1px solid var(--pod-line); border-radius: .5rem; }
   .reading tbody th, .reading td { border: 0; padding: .5rem .9rem; }
   .reading tbody th { background: var(--pod-surface); }
-  .reading td::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 600; color: var(--pod-dim); }
+  .reading td[data-label]::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 600; color: var(--pod-dim); }
 }
+
+/* Downloads */
+.reading pre { padding: 1rem; margin-block: .75rem 1.25rem; border: 1px solid var(--pod-line); border-radius: .5rem; background: var(--pod-surface); white-space: pre-wrap; overflow-wrap: anywhere; }
+.notice { padding: 1rem 1.25rem; margin-block: 1.5rem; border: 1px solid var(--pod-line); border-radius: .5rem; background: var(--pod-surface); }

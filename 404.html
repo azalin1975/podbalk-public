@@ -1,10 +1,31 @@
 ---
 layout: default
-title: "Pagina niet gevonden | Podbalk"
-description: "Deze pagina bestaat niet."
+key: notfound
+fallback: home
+lang: nl
+title: "404 | Podbalk"
+description: "Pagina niet gevonden. Page not found."
 permalink: /404.html
 ---
 <article class="container reading">
-  <h1>Pagina niet gevonden</h1>
-  <p>Deze pagina bestaat niet of is verplaatst. Ga naar <a href="{{ '/' | relative_url }}">Home</a> of bekijk de <a href="{{ '/functies/' | relative_url }}">functies</a>.</p>
+  <section lang="nl">
+    <h1>Pagina niet gevonden</h1>
+    <p>Deze pagina bestaat niet of is verplaatst. <a href="{{ '/' | relative_url }}">Naar de Nederlandse site</a></p>
+  </section>
+  <section lang="en">
+    <h2>Page not found</h2>
+    <p>This page does not exist or has moved. <a href="{{ '/en/' | relative_url }}">Go to the English site</a></p>
+  </section>
+  <section lang="de">
+    <h2>Seite nicht gefunden</h2>
+    <p>Diese Seite gibt es nicht oder sie wurde verschoben. <a href="{{ '/de/' | relative_url }}">Zur deutschen Website</a></p>
+  </section>
+  <section lang="fr">
+    <h2>Page introuvable</h2>
+    <p>Cette page n’existe pas ou a été déplacée. <a href="{{ '/fr/' | relative_url }}">Aller au site en français</a></p>
+  </section>
+  <section lang="es">
+    <h2>Página no encontrada</h2>
+    <p>Esta página no existe o se ha movido. <a href="{{ '/es/' | relative_url }}">Ir al sitio en español</a></p>
+  </section>
 </article>

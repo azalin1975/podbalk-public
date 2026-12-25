@@ -1,0 +1,78 @@
+---
+layout: default
+key: features
+lang: fr
+title: "Fonctions | Podbalk"
+description: "Toutes les fonctions de Podbalk sur Ubuntu et Android, avec leurs différences et leurs limites."
+permalink: /fr/features/
+---
+<article class="container reading">
+  <h1>Fonctions</h1>
+  <p class="lead">La version Ubuntu et l’application Android fonctionnent différemment et n’offrent donc pas les mêmes possibilités. Voici ce que propose chaque version.</p>
+  <p class="notice">Podbalk n’existe pour l’instant qu’en néerlandais, les captures d’écran sont donc en néerlandais.</p>
+
+  <h2 id="overview">Les différences en bref</h2>
+  <table>
+    <thead><tr><th scope="col">Fonction</th><th scope="col">Ubuntu</th><th scope="col">Android</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Batterie gauche, droite et boîtier</th><td data-label="Ubuntu">À 1 % près</td><td data-label="Android">Par paliers de 10 %</td></tr>
+      <tr><th scope="row">Temps d’écoute estimé</th><td data-label="Ubuntu">Oui, apprend de votre utilisation</td><td data-label="Android">Oui, sous forme de fourchette, uniquement avec les AirPods 5 à boîtier de charge sans fil</td></tr>
+      <tr><th scope="row">Toujours visible</th><td data-label="Ubuntu">Widget dans la barre supérieure</td><td data-label="Android">Widgets 4x2 et 3x1</td></tr>
+      <tr><th scope="row">Voir si les AirPods sont dans les oreilles</th><td data-label="Ubuntu">Oui</td><td data-label="Android">Oui</td></tr>
+      <tr><th scope="row">Choisir le mode sonore</th><td data-label="Ubuntu">Oui</td><td data-label="Android">Non</td></tr>
+      <tr><th scope="row">Détection des conversations</th><td data-label="Ubuntu">Oui</td><td data-label="Android">Non</td></tr>
+      <tr><th scope="row">Pause au retrait</th><td data-label="Ubuntu">Oui</td><td data-label="Android">Non</td></tr>
+      <tr><th scope="row">Notification de batterie faible</th><td data-label="Ubuntu">À 20 % et à 10 %</td><td data-label="Android">Non</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="ubuntu">Podbalk sur Ubuntu</h2>
+  <img class="shot my-4" src="{{ '/assets/img/ubuntu-bovenbalk.webp' | relative_url }}" width="444" height="372" loading="lazy" alt="Le widget ouvert dans la barre supérieure, avec les niveaux de batterie et quatre modes sonores">
+
+  <h3>Batterie et temps d’écoute</h3>
+  <ul>
+    <li><strong>Dans la barre supérieure.</strong> Vous voyez la gauche et la droite tant que vos AirPods sont connectés. Cliquez pour afficher le boîtier et les commandes.</li>
+    <li><strong>Temps d’écoute.</strong> Podbalk part des chiffres d’Apple ou d’une estimation, puis les adapte à la consommation mesurée, séparément pour chaque mode sonore.</li>
+    <li><strong>Notification.</strong> Vous recevez une notification quand l’AirPod le moins chargé atteint 20 %, puis 10 %.</li>
+  </ul>
+
+  <h3>Son</h3>
+  <ul>
+    <li><strong>Mode sonore.</strong> Passez de désactivé à réduction du bruit, transparence ou adaptatif. En mode adaptatif, vous choisissez parmi trois niveaux de son ambiant.</li>
+    <li><strong>Détection des conversations.</strong> Le son baisse quand vous commencez à parler, puis revient.</li>
+    <li><strong>Pause au retrait.</strong> La musique se met en pause quand vous retirez un AirPod et reprend quand vous le remettez. Cela fonctionne avec les lecteurs compatibles avec les commandes multimédias d’Ubuntu.</li>
+  </ul>
+
+  <h3>Informations sur vos AirPods</h3>
+  <p>Consultez le modèle, les numéros de série, le firmware, le codec audio et la date de la dernière mesure du boîtier. Dans la fenêtre de l’application, vous pouvez copier chaque valeur.</p>
+
+  <h2 id="android">Podbalk sur Android</h2>
+  <p><strong>Bientôt sur Google Play.</strong></p>
+  <img class="my-3" src="{{ '/assets/img/android-widget.webp' | relative_url }}" width="396" height="216" loading="lazy" alt="Le widget 4 par 2 avec gauche 80 %, droite 20 % et boîtier 50 %">
+  <ul>
+    <li><strong>Batterie.</strong> Gauche, droite et boîtier par paliers de 10 %, avec une indication lorsqu’un élément est en charge.</li>
+    <li><strong>Dans votre oreille.</strong> Vous voyez pour chaque AirPod s’il est dans votre oreille.</li>
+    <li><strong>Temps d’écoute.</strong> Avec les AirPods 5 à boîtier de charge sans fil, l’application affiche une fourchette. Elle va du chiffre d’Apple avec réduction du bruit à celui où tout est désactivé.</li>
+    <li><strong>Widgets.</strong> Un widget 4x2 avec l’heure du dernier relevé et un widget étroit 3x1.</li>
+    <li><strong>Économe en arrière-plan.</strong> En arrière-plan, Podbalk n’écoute que lorsque vos AirPods sont connectés à votre téléphone. Aucune notification permanente ne s’affiche.</li>
+    <li><strong>Les couleurs de votre téléphone.</strong> L’application et les widgets suivent vos couleurs et le mode clair ou sombre.</li>
+  </ul>
+
+  <h2 id="limitations">Limites</h2>
+  <ul>
+    <li>Le niveau du boîtier n’est transmis que si un AirPod s’y trouve. Entre-temps, vous voyez le dernier niveau connu.</li>
+    <li>Le temps d’écoute est une estimation. Le volume, le mode sonore et l’âge de la batterie ont une influence.</li>
+    <li>L’application Android choisit le signal le plus fort. Si les AirPods d’une autre personne sont plus proches, vous pouvez voir leur niveau.</li>
+    <li>Podbalk a été testé avec des AirPods 5 à boîtier de charge sans fil. Les autres modèles n’ont pas été testés.</li>
+  </ul>
+
+  <h2 id="requirements">Ce qu’il vous faut</h2>
+  <table>
+    <thead><tr><th scope="col">Version</th><th scope="col">Conçue pour</th><th scope="col">Testée sur</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Ubuntu</th><td data-label="Conçue pour">Ubuntu 25.04 ou version ultérieure, avec GNOME 48, 49 ou 50</td><td data-label="Testée sur">Ubuntu 26.04 avec GNOME 50</td></tr>
+      <tr><th scope="row">Android</th><td data-label="Conçue pour">Android 12 ou version ultérieure, avec Bluetooth Low Energy</td><td data-label="Testée sur">Samsung Galaxy S23+ sous Android 17</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk pour Ubuntu se trouve sur la <a href="{{ '/fr/downloads/' | relative_url }}">page des téléchargements</a>.</p>
+</article>

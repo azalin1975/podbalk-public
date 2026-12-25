@@ -1,6 +1,7 @@
 "use strict";
 
 const menuToggle = document.querySelector(".menu-toggle");
+const languages = document.querySelector(".languages");
 const themeToggle = document.querySelector(".theme-toggle");
 const choices = document.querySelectorAll(".choices button");
 const examples = document.querySelectorAll(".example");
@@ -40,9 +41,18 @@ systemDark.addEventListener("change", showTheme);
 window.addEventListener("storage", showTheme);
 menuToggle.addEventListener("click", () => setMenu(menuToggle.getAttribute("aria-expanded") !== "true"));
 document.addEventListener("keydown", event => {
-  if (event.key !== "Escape" || menuToggle.getAttribute("aria-expanded") !== "true") return;
+  if (event.key !== "Escape") return;
+  if (languages.open) {
+    languages.open = false;
+    languages.querySelector("summary").focus();
+    return;
+  }
+  if (menuToggle.getAttribute("aria-expanded") !== "true") return;
   setMenu(false);
   menuToggle.focus();
+});
+document.addEventListener("click", event => {
+  if (!languages.contains(event.target)) languages.open = false;
 });
 if (choices.length) {
   document.querySelector(".choices").hidden = false;

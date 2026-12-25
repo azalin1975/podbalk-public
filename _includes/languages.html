@@ -1,0 +1,8 @@
+<details class="languages order-lg-2">
+  <summary aria-label="{{ site.data.text[page.lang].language }}: {{ page.lang | upcase }}">{{ page.lang | upcase }}</summary>
+  <ul>
+    {% for item in site.data.pages %}{% if item.key == page.key or item.key == page.fallback %}{% for language in site.data.languages %}
+    <li><a href="{{ item.url[language.code] | relative_url }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.code == page.lang and item.key == page.key %} aria-current="page"{% endif %}>{{ language.name }}</a></li>
+    {% endfor %}{% endif %}{% endfor %}
+  </ul>
+</details>

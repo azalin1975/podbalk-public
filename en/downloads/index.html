@@ -1,0 +1,49 @@
+---
+layout: default
+key: downloads
+lang: en
+title: "Downloads | Podbalk"
+description: "Download Podbalk for Ubuntu as a .deb package, with requirements, checksum and installation steps."
+permalink: /en/downloads/
+---
+<article class="container reading">
+  <h1>Downloads</h1>
+  <p class="lead">This is where you find Podbalk for Ubuntu. The Android app will follow soon.</p>
+  <p class="notice">Podbalk itself is currently only available in Dutch.</p>
+
+  <h2 id="ubuntu">Podbalk for Ubuntu</h2>
+  <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download the .deb package</a></p>
+  <table>
+    <tbody>
+      <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
+      <tr><th scope="row">File</th><td><code>{{ site.data.deb.file }}</code></td></tr>
+      <tr><th scope="row">Size</th><td>18.9 kB (18,850 bytes)</td></tr>
+      <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
+      <tr><th scope="row">Requires</th><td>Ubuntu 25.04 or later, with GNOME 48, 49 or 50. The widget does not support newer versions of GNOME yet.</td></tr>
+      <tr><th scope="row">Tested on</th><td>Ubuntu 26.04 with GNOME 50, using AirPods 5 with a wireless charging case</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Install</h3>
+  <ol>
+    <li>Pair your AirPods in Ubuntu’s Bluetooth settings if you have not done so yet.</li>
+    <li>Open a terminal in the folder with the downloaded file and run:<pre><code>sudo apt install ./{{ site.data.deb.file }}</code></pre></li>
+    <li>Log out and log back in.</li>
+    <li>Open <strong>Podbalk</strong> and click <strong lang="nl">Aanzetten</strong> (Turn on) at the top to show the widget in the top bar. If the widget still does not appear, log out and back in once more.</li>
+  </ol>
+
+  <h3>Check the file</h3>
+  <p>To make sure the file arrived intact, compare the output of this command with the SHA-256 above:</p>
+  <pre><code>sha256sum {{ site.data.deb.file }}</code></pre>
+
+  <h3>Update and remove</h3>
+  <p>Podbalk does not update itself. New versions will appear on this page. To remove it, run:</p>
+  <pre><code>sudo apt remove podbalk</code></pre>
+  <p>Your settings and the last case level are kept. The <a href="{{ '/en/privacy/' | relative_url }}#ubuntu">privacy policy</a> explains how to delete those too.</p>
+
+  <h2 id="android">Podbalk for Android</h2>
+  <p><strong>The APK is coming to this page soon.</strong> There is nothing to download yet. Podbalk is also coming soon to Google Play. You will need Android 12 or later.</p>
+
+  <h2 id="github">Downloads through GitHub</h2>
+  <p>The files are hosted by <a href="https://github.com/azalin1975/podbalk-public/releases">GitHub</a>. The <a href="{{ '/en/privacy/' | relative_url }}#downloads">privacy policy</a> explains what data GitHub receives when you download a file.</p>
+</article>

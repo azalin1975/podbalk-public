@@ -1,0 +1,5 @@
+- { code: nl, name: Nederlands, locale: nl_NL }
+- { code: en, name: English, locale: en_GB }
+- { code: de, name: Deutsch, locale: de_DE }
+- { code: fr, name: Français, locale: fr_FR }
+- { code: es, name: Español, locale: es_ES }

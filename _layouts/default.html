@@ -1,14 +1,16 @@
-<!doctype html>
-<html lang="nl">
+{% assign t = site.data.text[page.lang] %}<!doctype html>
+<html lang="{{ page.lang }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ page.title }}</title>
     <meta name="description" content="{{ page.description }}">
-    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    {% if page.key != 'notfound' %}<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
+    {% for item in site.data.pages %}{% if item.key == page.key %}{% for language in site.data.languages %}<link rel="alternate" hreflang="{{ language.code }}" href="{{ item.url[language.code] | absolute_url }}">
+    {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ item.url.en | absolute_url }}">{% endif %}{% endfor %}
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Podbalk">
-    <meta property="og:locale" content="nl_NL">
+    <meta property="og:locale" content="{{ t.locale }}">
     <meta property="og:title" content="{{ page.title }}">
     <meta property="og:description" content="{{ page.description }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
@@ -20,18 +22,19 @@
     <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
   </head>
   <body id="top">
-    <a class="visually-hidden-focusable skip" href="#inhoud">Naar de inhoud</a>
+    <a class="visually-hidden-focusable skip" href="#inhoud">{{ t.skip }}</a>
     <header class="site-header">
-      <nav class="navbar navbar-expand-md" aria-label="Hoofdnavigatie">
+      <nav class="navbar navbar-expand-lg" aria-label="{{ t.navigation }}">
         <div class="container">
-        <a class="navbar-brand" href="{{ '/' | relative_url }}">
+        <a class="navbar-brand" href="{{ site.data.pages[0].url[page.lang] | relative_url }}">
           <img src="{{ '/assets/img/icoon.svg' | relative_url }}" width="32" height="32" alt="">
           Podbalk
         </a>
-        <button class="theme-toggle order-md-3 ms-auto ms-md-3" type="button" aria-pressed="false" aria-label="Donkere modus" title="Donkere modus" hidden>
+        {% include languages.html %}
+        <button class="theme-toggle order-lg-3 ms-2" type="button" aria-pressed="false" aria-label="{{ t.dark }}" title="{{ t.dark }}" hidden>
           <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="currentColor" d="M8 1.75a6.25 6.25 0 0 1 0 12.5z"/></svg>
         </button>
-        <button class="menu-toggle d-md-none ms-2" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+        <button class="menu-toggle d-lg-none ms-2" type="button" aria-expanded="false" aria-controls="menu" hidden>{{ t.menu }}</button>
         <div class="site-menu flex-grow-1" id="menu">
           <ul class="navbar-nav ms-auto">
             {% include nav-links.html %}
@@ -46,15 +49,15 @@
     <footer class="site-footer">
       <div class="container">
         <div class="footer-row">
-          <a class="fw-bold" href="{{ '/' | relative_url }}">Podbalk</a>
+          <a class="fw-bold" href="{{ site.data.pages[0].url[page.lang] | relative_url }}">Podbalk</a>
           <ul class="footer-links">
             {% include nav-links.html %}
           </ul>
-          <a href="mailto:alexvanniel@gmail.com">Contact</a>
-          <a href="#top">Naar boven</a>
-          {% if page.url != '/' %}{% include kofi.html %}{% endif %}
+          <a href="mailto:alexvanniel@gmail.com">{{ t.contact }}</a>
+          <a href="#top">{{ t.top }}</a>
+          {% if page.key != 'home' %}{% include kofi.html %}{% endif %}
         </div>
-        <p>Podbalk is geen product van Apple en is niet aan Apple verbonden. AirPods is een handelsmerk van Apple Inc.</p>
+        <p>{{ t.disclaimer }}</p>
       </div>
     </footer>
     <script defer src="{{ '/assets/site.js' | relative_url }}"></script>

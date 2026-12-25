@@ -1,0 +1,71 @@
+locale: en_GB
+language: Language
+navigation: Main navigation
+menu: Menu
+dark: Dark mode
+skip: Skip to content
+contact: Contact
+top: Back to top
+kofi: Support Podbalk on Ko-fi
+disclaimer: Podbalk is not an Apple product and is not affiliated with Apple. AirPods is a trademark of Apple Inc.
+nav:
+  home: Home
+  features: Features
+  downloads: Downloads
+  sources: Sources
+  privacy: Privacy
+home:
+  eyebrow: For Ubuntu and Android
+  title: See how much charge your AirPods have left
+  intro: Podbalk shows the battery level of your left and right AirPod and the charging case. On Ubuntu it sits in the top bar, on Android it is an app with a widget.
+  download: Download
+  features: See the features
+  fact1: No account
+  fact2: No ads
+  fact3: Your data stays on your device
+  alt_bar: 'Podbalk in the Ubuntu top bar: left 85%, right 82%, case 64% and about 4 hours and 5 minutes of listening left'
+  alt_phone: 'Podbalk on Android: left 80% and charging, right 20%, case 50%'
+  topics: What Podbalk does
+  battery: Battery level for each part
+  battery_text: See the left and right AirPod and the case separately. Green means a part is charging, red means it has 20% or less left.
+  time: Estimated listening time
+  time_text: Know whether your AirPods will last the train ride. On Ubuntu, Podbalk learns from your own use. On Android, the estimate is based on Apple’s figures.
+  sound: Sound controls on Ubuntu
+  sound_text: Choose noise cancellation, transparency, adaptive or off. Have your music pause when you take an AirPod out.
+  look: A look inside the app
+  look_text: Podbalk itself is currently only available in Dutch, so the screenshots are in Dutch. They show sample data.
+  choose: Choose an example
+  tab1: Ubuntu, app window
+  tab2: Android, app
+  tab3: Android, widgets
+  alt1: The Podbalk window on Ubuntu with battery levels, four sound modes and settings
+  ex1: The window on Ubuntu
+  ex1_a: 'Everything is in one place: battery levels to the nearest 1%, the sound mode, conversation detection and pausing when you take an AirPod out. Under <strong lang="nl">Alle informatie</strong> (All information) you find details such as the model and firmware.'
+  ex1_b: The widget in the top bar has the same controls. It appears as soon as your AirPods are connected.
+  alt2: The Android app with battery levels, listening time, model and signal strength
+  ex2: The app on Android
+  ex2_a: Podbalk reads the Bluetooth signal that AirPods broadcast themselves. That signal reports the battery level in steps of 10%.
+  ex2_b: You can also see whether an AirPod is in your ear or charging, and how long ago the case was measured.
+  alt3: 4 by 2 widget with three rings and the time of the last update
+  alt4: Narrow 3 by 1 widget with three percentages
+  ex3: Widgets on your home screen
+  ex3_a: Choose the large 4x2 widget, which shows the time of the latest reading, or the narrow 3x1 one. Tap it to open the app.
+  ex3_b: While your AirPods are connected to your phone, Podbalk updates the widgets in the background.
+  available: Availability
+  android_status: Coming soon to Google Play.
+  android_needs: For Android 12 or later, on a device with Bluetooth Low Energy.
+  ubuntu_status: Version 1.1.0 is available.
+  ubuntu_needs: Podbalk is made for Ubuntu 25.04 or later, with GNOME 48, 49 or 50.
+  ubuntu_link: Go to the download
+  faq: Good to know
+  q1: Does Podbalk work with my AirPods?
+  a1: Podbalk has been tested with AirPods 5 with a wireless charging case, on Ubuntu 26.04 with GNOME 50 and on a Samsung Galaxy S23+ with Android 17. Other models have not been tested.
+  q2: Why is there no battery level for the case?
+  a2: The case only reports its level while there is an AirPod in it. Put one in for a moment to take a reading. Podbalk then remembers the latest level and shows how old it is.
+  q3: Why does the battery level on Android go in steps of 10%?
+  a3: The Bluetooth signal is no more precise than that. On Ubuntu, Podbalk connects to the AirPods itself and gets the level to the nearest 1%.
+  q4: Does Podbalk send any data?
+  a4: No. The Android app for Google Play does not request internet access and the Ubuntu version makes no internet connection.
+  a4_link: Read the privacy policy.
+  support: Support Podbalk
+  support_text: Podbalk started as a tool for personal use. If it is useful to you, you can contribute through Ko-fi. This is voluntary and does not unlock extra features.

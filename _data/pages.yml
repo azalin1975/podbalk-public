@@ -1,0 +1,11 @@
+# Het adres van elke pagina per taal. /privacy/ moet blijven bestaan voor Google Play.
+- key: home
+  url: { nl: "/", en: "/en/", de: "/de/", fr: "/fr/", es: "/es/" }
+- key: features
+  url: { nl: "/functies/", en: "/en/features/", de: "/de/features/", fr: "/fr/features/", es: "/es/features/" }
+- key: downloads
+  url: { nl: "/downloads/", en: "/en/downloads/", de: "/de/downloads/", fr: "/fr/downloads/", es: "/es/downloads/" }
+- key: sources
+  url: { nl: "/bronnen/", en: "/en/sources/", de: "/de/sources/", fr: "/fr/sources/", es: "/es/sources/" }
+- key: privacy
+  url: { nl: "/privacy/", en: "/en/privacy/", de: "/de/privacy/", fr: "/fr/privacy/", es: "/es/privacy/" }

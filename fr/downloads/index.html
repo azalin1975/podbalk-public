@@ -1,0 +1,49 @@
+---
+layout: default
+key: downloads
+lang: fr
+title: "Téléchargements | Podbalk"
+description: "Téléchargez Podbalk pour Ubuntu sous forme de paquet .deb, avec la configuration requise, la somme de contrôle et les étapes d’installation."
+permalink: /fr/downloads/
+---
+<article class="container reading">
+  <h1>Téléchargements</h1>
+  <p class="lead">Vous trouverez ici Podbalk pour Ubuntu. L’application Android suivra bientôt.</p>
+  <p class="notice">Podbalk n’existe pour l’instant qu’en néerlandais.</p>
+
+  <h2 id="ubuntu">Podbalk pour Ubuntu</h2>
+  <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Télécharger le paquet .deb</a></p>
+  <table>
+    <tbody>
+      <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
+      <tr><th scope="row">Fichier</th><td><code>{{ site.data.deb.file }}</code></td></tr>
+      <tr><th scope="row">Taille</th><td>18,9 ko (18 850 octets)</td></tr>
+      <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
+      <tr><th scope="row">Configuration requise</th><td>Ubuntu 25.04 ou version ultérieure, avec GNOME 48, 49 ou 50. Le widget n’est pas encore compatible avec les versions plus récentes de GNOME.</td></tr>
+      <tr><th scope="row">Testé sur</th><td>Ubuntu 26.04 avec GNOME 50 et des AirPods 5 à boîtier de charge sans fil</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Installer</h3>
+  <ol>
+    <li>Associez vos AirPods dans les réglages Bluetooth d’Ubuntu, si ce n’est pas déjà fait.</li>
+    <li>Ouvrez un terminal dans le dossier du fichier téléchargé et exécutez :<pre><code>sudo apt install ./{{ site.data.deb.file }}</code></pre></li>
+    <li>Fermez votre session, puis rouvrez-la.</li>
+    <li>Ouvrez <strong>Podbalk</strong> et cliquez en haut sur <strong lang="nl">Aanzetten</strong> (Activer) pour afficher le widget dans la barre supérieure. S’il n’apparaît toujours pas, fermez et rouvrez encore une fois votre session.</li>
+  </ol>
+
+  <h3>Vérifier le fichier</h3>
+  <p>Pour vous assurer que le fichier est intact, comparez le résultat de cette commande avec la somme SHA-256 ci-dessus :</p>
+  <pre><code>sha256sum {{ site.data.deb.file }}</code></pre>
+
+  <h3>Mettre à jour et désinstaller</h3>
+  <p>Podbalk ne se met pas à jour tout seul. Les nouvelles versions seront publiées sur cette page. Pour le désinstaller, exécutez :</p>
+  <pre><code>sudo apt remove podbalk</code></pre>
+  <p>Vos réglages et le dernier niveau du boîtier sont conservés. La <a href="{{ '/fr/privacy/' | relative_url }}#ubuntu">politique de confidentialité</a> explique comment les supprimer aussi.</p>
+
+  <h2 id="android">Podbalk pour Android</h2>
+  <p><strong>Le fichier APK sera bientôt disponible ici.</strong> Il n’y a encore rien à télécharger. Podbalk arrivera aussi bientôt sur Google Play. Il vous faudra Android 12 ou une version ultérieure.</p>
+
+  <h2 id="github">Téléchargements via GitHub</h2>
+  <p>Les fichiers sont hébergés par <a href="https://github.com/azalin1975/podbalk-public/releases">GitHub</a>. La <a href="{{ '/fr/privacy/' | relative_url }}#downloads">politique de confidentialité</a> indique quelles données GitHub reçoit lors d’un téléchargement.</p>
+</article>

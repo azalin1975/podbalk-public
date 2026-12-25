@@ -1,2 +1,2 @@
-{% for item in site.data.navigation %}<li class="nav-item"><a class="nav-link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+{% for item in site.data.pages %}<li class="nav-item"><a class="nav-link" href="{{ item.url[page.lang] | relative_url }}"{% if page.key == item.key %} aria-current="page"{% endif %}>{{ site.data.text[page.lang].nav[item.key] }}</a></li>
 {% endfor %}

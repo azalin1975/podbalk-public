@@ -6,12 +6,19 @@ De site is gemaakt met Jekyll en Bootstrap 5.3.8 en wordt door GitHub Pages gebo
 
 | Onderdeel | Plek |
 | --- | --- |
-| Home | `index.html` |
 | Functies | `functies/index.html` |
 | Bronnen | `bronnen/index.html` |
 | Privacyverklaring | `privacy/index.html` |
-| Menu | `_data/navigation.yml` |
+| Downloads | `downloads/index.html` |
+| Andere talen | `en/`, `de/`, `fr/` en `es/` |
+| Menu en adressen per taal | `_data/pages.yml` |
+| Teksten van Home, menu en footer | `_data/text/` |
+| Opbouw van Home | `_includes/home.html` |
+| Gegevens van het .deb-pakket | `_data/deb.yml` |
 | Vormgeving | `assets/site.css` |
+
+Houd de feiten in alle talen gelijk. De bestandsgrootte van een download staat in de downloadpagina zelf.
+Installatiebestanden horen in een GitHub-release en niet in git.
 
 Wijzig je iets aan de gegevensverwerking van de app of de site, pas dan ook de privacyverklaring en de datum
 daarin aan. Het adres `/privacy/` moet hetzelfde blijven, omdat Google Play ernaar verwijst.
