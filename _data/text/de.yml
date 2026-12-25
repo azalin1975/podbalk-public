@@ -80,6 +80,6 @@ home:
   ex4: Das Fenster unter Windows 11
   ex4_a: Du siehst den Akkustand in Schritten von 10 %, oder auf 1 % genau mit einem Schlüssel aus Podbalk unter Ubuntu oder Android. Du siehst auch, ob ein AirPod im Ohr ist, was deine AirPods gerade tun und wann das Case gemessen wurde. Neben der Uhr steht ein Symbol mit zwei Balken, für links und rechts.
   ex4_b: Deine Musik pausiert, wenn du einen AirPod herausnimmst. Das kannst du ausschalten. Klangmodi und Gesprächserkennung funktionieren nur mit einem experimentellen Treiber. Dafür musst du Schutzfunktionen von Windows ausschalten. Lies deshalb zuerst die Risiken auf der Downloadseite.
-  windows_status: Version 1.3.0 ist verfügbar.
+  windows_status: Version 1.3.1 ist verfügbar.
   windows_needs: Für Windows 11 (64 Bit, x64) auf einem PC mit Bluetooth Low Energy. Zeigt den Akkustand und kann deine Musik pausieren. Klangmodi funktionieren nur mit einem experimentellen Treiber, für den du Schutzfunktionen von Windows ausschalten musst.
   windows_link: Zur Windows-Version

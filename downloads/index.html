@@ -64,7 +64,7 @@ permalink: /downloads/
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>76,2 MB (76.176.943 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>76,2 MB (76.180.476 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Windows 11 (64-bits, x64), op een pc met Bluetooth Low Energy</td></tr>
@@ -76,7 +76,7 @@ permalink: /downloads/
   <h3>Bestand controleren en starten</h3>
   <p>Het bestand is niet digitaal ondertekend. Controleer daarom eerst of je het juiste bestand hebt.</p>
   <ol>
-    <li>Zet het bestand op een vaste plek, bijvoorbeeld in een eigen map in <strong>Documenten</strong>. Podbalk wordt niet geïnstalleerd en start altijd vanaf die plek.</li>
+    <li>Zet het bestand op een vaste plek, bijvoorbeeld in een eigen map in <strong>Documenten</strong>. Podbalk wordt niet geïnstalleerd en start altijd vanaf die plek, behalve als je de <a href="#driver">experimentele driver</a> gebruikt.</li>
     <li>Open PowerShell in die map en voer dit uit:<pre><code>Get-FileHash .\{{ site.data.windows.file }}</code></pre></li>
     <li>Vergelijk de uitkomst met de SHA-256 hierboven. Hoofdletters en kleine letters maken geen verschil. Klopt het getal niet, start het bestand dan niet.</li>
     <li>Dubbelklik op het bestand. Waarschuwt Windows voor een onbekende uitgever en klopt de SHA-256, kies dan <strong>Meer informatie</strong> en daarna <strong>Toch uitvoeren</strong>.</li>
@@ -104,15 +104,16 @@ permalink: /downloads/
   <p>Beide manieren, met Ubuntu en met Android 0.6.0, zijn getest met AirPods 5 met draadloos oplaaddoosje. De sleutel bleef daarop gelijk na opnieuw koppelen. Andere modellen en terugzetten naar fabrieksinstellingen zijn niet getest.</p>
 
   <h3 id="driver">Geluidsmodi op Windows (experimenteel)</h3>
-  <p>Podbalk 1.3.0 bevat ook een experimentele driver voor geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#windows-driver">wat er met de driver kan</a>. Je kiest zelf of je hem installeert. Zonder driver blijft Podbalk gewoon werken, en voor de meeste mensen is dat de beste keuze.</p>
+  <p>Podbalk 1.3.1 bevat ook een experimentele driver voor geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#windows-driver">wat er met de driver kan</a>. Je kiest zelf of je hem installeert. Zonder driver blijft Podbalk gewoon werken, en voor de meeste mensen is dat de beste keuze.</p>
   <p class="notice"><strong>Met deze driver is je pc minder goed beschermd tegen schadelijke software.</strong> Doe dit niet op een pc van je werk of met gevoelige gegevens. Een fout in een driver kan Windows laten vastlopen.</p>
   <h4>Wat je vooraf moet weten</h4>
   <ul>
     <li><strong>Secure Boot uit én de testmodus aan.</strong> De driver heeft geen handtekening van Microsoft. Windows laadt hem daarom alleen als allebei zo staan. De testmodus is ook nodig op een pc zonder Secure Boot.</li>
     <li><strong>Podbalk verandert dit nooit zelf.</strong> Klopt de stand van Windows niet, dan installeert de app niets.</li>
     <li><strong>Beheerdersrechten.</strong> Windows vraagt daarom bij het installeren en verwijderen. Na het installeren vertrouwt Windows het testcertificaat van Podbalk.</li>
+    <li><strong>Podbalk komt in Program Files.</strong> Bij het installeren van de driver komt Podbalk in <code>C:\Program Files\Podbalk</code>. De driver laat alleen dat exemplaar toe en geen andere programma's. Schadelijke software die Podbalk zelf misbruikt, houdt dat niet tegen. Start je dezelfde versie vanaf een andere plek, dan opent het exemplaar in Program Files.</li>
     <li><strong>Alleen voor een x64-processor.</strong> Op een pc met een ARM-processor biedt de app de driver niet aan.</li>
-    <li><strong>Beperkt getest.</strong> De maker heeft de driver getest met AirPods 5 in een virtuele machine met Windows 11, niet op een gewone pc.</li>
+    <li><strong>Beperkt getest.</strong> De maker heeft de driver getest met AirPods 5 in een virtuele machine met Windows 11, niet op een gewone pc. Daarbij is ook getest dat de nieuwe driver Podbalk 1.3.0 weigert.</li>
   </ul>
   <h4>Installeren op eigen risico</h4>
   <p>Wil je de driver toch gebruiken, dan gaat het zo:</p>
@@ -124,9 +125,10 @@ permalink: /downloads/
     <li>Open Podbalk en klik onder in het venster op <strong>Geluidsmodi op Windows (experimenteel)</strong>. Klik daarna op <strong>Driver installeren</strong>.</li>
     <li>Verbind je AirPods met je pc.</li>
   </ol>
+  <p id="driver-opnieuw"><strong>Had je de driver van 1.3.0 al?</strong> Installeer hem dan in Podbalk 1.3.1 één keer opnieuw, via <strong>Geluidsmodi op Windows (experimenteel)</strong>. Bij een latere versie van Podbalk moet dat ook.</p>
   <h4>Verwijderen en beveiliging weer aanzetten</h4>
   <ol>
-    <li>Klik in Podbalk op <strong>Geluidsmodi op Windows (experimenteel)</strong> en daarna op <strong>Driver verwijderen</strong>. Dat haalt de driver en het testcertificaat weg.</li>
+    <li>Klik in Podbalk op <strong>Geluidsmodi op Windows (experimenteel)</strong> en daarna op <strong>Driver verwijderen</strong>. Dat haalt de driver en het testcertificaat weg. Podbalk zelf blijft in Program Files staan en werkt verder zonder driver.</li>
     <li>Open Terminal als administrator en voer dit uit:<pre><code>bcdedit /set testsigning off</code></pre></li>
     <li>Start Windows opnieuw op.</li>
     <li>Zet Secure Boot weer aan in de UEFI-instellingen.</li>
@@ -134,13 +136,14 @@ permalink: /downloads/
   <p>Doe dit voordat je Podbalk weggooit. Verwijder je alleen het programma, dan blijft de driver op je pc staan. In de <a href="{{ '/privacy/' | relative_url }}#driver">privacyverklaring</a> lees je wat de driver doet en wat de installatie op je pc zet.</p>
 
   <h3>Bijwerken en verwijderen op Windows</h3>
-  <p>Podbalk werkt zichzelf niet bij. Een nieuwe versie komt op deze pagina te staan. Sluit dan de oude versie af, start de nieuwe en verwijder het oude bestand.</p>
+  <p>Podbalk werkt zichzelf niet bij. Een nieuwe versie komt op deze pagina te staan. Sluit dan de oude versie af, start de nieuwe en verwijder het oude bestand. Gebruik je de experimentele driver, <a href="#driver-opnieuw">installeer die dan opnieuw</a> in de nieuwe versie.</p>
   <p>Verwijderen doe je zo:</p>
   <ol>
     <li>Heb je de <a href="#driver">experimentele driver</a> geïnstalleerd, verwijder die dan eerst in de app. Anders blijft de driver op je pc staan.</li>
     <li>Zet <strong>Starten met Windows</strong> uit in het menu van het pictogram.</li>
     <li>Kies in hetzelfde menu <strong>Afsluiten</strong>.</li>
     <li>Verwijder het gedownloade bestand en de map <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+    <li>Heb je de driver gebruikt, verwijder dan ook de map <code>C:\Program Files\Podbalk</code>. Windows vraagt daarvoor beheerdersrechten.</li>
     <li>Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>.</li>
     <li>Verwijder in <code>%TEMP%\.net</code> de map waarvan de naam met <code>podbalk</code> begint. Daarin staan uitgepakte onderdelen van het programma.</li>
   </ol>

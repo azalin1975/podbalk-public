@@ -64,7 +64,7 @@ permalink: /es/downloads/
     <tbody>
       <tr><th scope="row">Versión</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Archivo</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Tamaño</th><td>76,2 MB (76.176.943 bytes)</td></tr>
+      <tr><th scope="row">Tamaño</th><td>76,2 MB (76.180.476 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Idiomas</th><td>Neerlandés, inglés, alemán, francés y español</td></tr>
       <tr><th scope="row">Requisitos</th><td>Windows 11 (64 bits, x64), en un PC con Bluetooth Low Energy</td></tr>
@@ -76,7 +76,7 @@ permalink: /es/downloads/
   <h3>Comprobar e iniciar el archivo</h3>
   <p>El archivo no tiene firma digital. Por eso, comprueba primero que tienes el archivo correcto.</p>
   <ol>
-    <li>Pon el archivo en un lugar fijo, por ejemplo en una carpeta propia dentro de <strong>Documentos</strong>. Podbalk no se instala y siempre se inicia desde ese lugar.</li>
+    <li>Pon el archivo en un lugar fijo, por ejemplo en una carpeta propia dentro de <strong>Documentos</strong>. Podbalk no se instala y siempre se inicia desde ese lugar, salvo si usas el <a href="#driver">controlador experimental</a>.</li>
     <li>Abre PowerShell en esa carpeta y ejecuta:<pre><code>Get-FileHash .\{{ site.data.windows.file }}</code></pre></li>
     <li>Compara el resultado con la suma SHA-256 de arriba. Da igual que haya mayúsculas o minúsculas. Si no coincide, no inicies el archivo.</li>
     <li>Haz doble clic en el archivo. Si Windows avisa de un editor desconocido y la suma SHA-256 coincide, elige <strong>Más información</strong> y después <strong>Ejecutar de todas formas</strong>.</li>
@@ -104,15 +104,16 @@ permalink: /es/downloads/
   <p>Las dos formas, con Ubuntu y con Android 0.6.0, se han probado con unos AirPods 5 con estuche de carga inalámbrica. En ellos, la clave siguió igual después de volver a vincularlos. No se han probado otros modelos ni el restablecimiento de fábrica.</p>
 
   <h3 id="driver">Modos de sonido en Windows (experimental)</h3>
-  <p>Podbalk 1.3.0 también contiene un controlador experimental para los modos de sonido y la detección de conversaciones. Consulta <a href="{{ '/es/features/' | relative_url }}#windows-driver">qué permite el controlador</a>. Tú decides si lo instalas. Sin el controlador, Podbalk sigue funcionando como siempre, y para la mayoría es la mejor opción.</p>
+  <p>Podbalk 1.3.1 también contiene un controlador experimental para los modos de sonido y la detección de conversaciones. Consulta <a href="{{ '/es/features/' | relative_url }}#windows-driver">qué permite el controlador</a>. Tú decides si lo instalas. Sin el controlador, Podbalk sigue funcionando como siempre, y para la mayoría es la mejor opción.</p>
   <p class="notice"><strong>Con este controlador, tu PC queda menos protegido frente al software malicioso.</strong> No lo hagas en un PC del trabajo o con datos sensibles. Un fallo en un controlador puede bloquear Windows.</p>
   <h4>Lo que debes saber antes</h4>
   <ul>
     <li><strong>Secure Boot desactivado y modo de prueba activado.</strong> El controlador no está firmado por Microsoft. Por eso Windows solo lo carga si ambos están así. El modo de prueba también hace falta en un PC sin Secure Boot.</li>
     <li><strong>Podbalk nunca lo cambia por su cuenta.</strong> Si Windows no está configurado así, la aplicación no instala nada.</li>
     <li><strong>Permisos de administrador.</strong> Windows los pide al instalar y al eliminar el controlador. Después de la instalación, Windows confía en el certificado de prueba de Podbalk.</li>
+    <li><strong>Podbalk se coloca en Program Files.</strong> Al instalar el controlador, Podbalk se coloca en <code>C:\Program Files\Podbalk</code>. El controlador solo admite esa copia y ningún otro programa. Esto no detiene al software malicioso que se aprovecha del propio Podbalk. Si inicias la misma versión desde otro lugar, se abre la copia que está en Program Files.</li>
     <li><strong>Solo para un procesador x64.</strong> En un PC con procesador ARM, la aplicación no ofrece el controlador.</li>
-    <li><strong>Pruebas limitadas.</strong> El responsable ha probado el controlador con unos AirPods 5 en una máquina virtual con Windows 11, no en un PC normal.</li>
+    <li><strong>Pruebas limitadas.</strong> El responsable ha probado el controlador con unos AirPods 5 en una máquina virtual con Windows 11, no en un PC normal. También se ha probado que el nuevo controlador rechaza Podbalk 1.3.0.</li>
   </ul>
   <h4>Instalar por tu cuenta y riesgo</h4>
   <p>Si aun así quieres usar el controlador, se hace así:</p>
@@ -124,9 +125,10 @@ permalink: /es/downloads/
     <li>Abre Podbalk y haz clic en <strong>Modos de sonido en Windows (experimental)</strong>, en la parte inferior de la ventana. Después, haz clic en <strong>Instalar el controlador</strong>.</li>
     <li>Conecta tus AirPods a tu PC.</li>
   </ol>
+  <p id="driver-opnieuw"><strong>¿Ya tenías el controlador de la 1.3.0?</strong> Vuelve a instalarlo una vez en Podbalk 1.3.1, con <strong>Modos de sonido en Windows (experimental)</strong>. Con una versión posterior de Podbalk también hay que hacerlo.</p>
   <h4>Eliminar el controlador y volver a activar la protección</h4>
   <ol>
-    <li>En Podbalk, haz clic en <strong>Modos de sonido en Windows (experimental)</strong> y después en <strong>Eliminar el controlador</strong>. Así se eliminan el controlador y el certificado de prueba.</li>
+    <li>En Podbalk, haz clic en <strong>Modos de sonido en Windows (experimental)</strong> y después en <strong>Eliminar el controlador</strong>. Así se eliminan el controlador y el certificado de prueba. El propio Podbalk sigue en Program Files y continúa funcionando sin el controlador.</li>
     <li>Abre Terminal como administrador y ejecuta:<pre><code>bcdedit /set testsigning off</code></pre></li>
     <li>Reinicia Windows.</li>
     <li>Vuelve a activar Secure Boot en los ajustes UEFI.</li>
@@ -134,13 +136,14 @@ permalink: /es/downloads/
   <p>Hazlo antes de borrar Podbalk. Si solo borras el programa, el controlador permanece en tu PC. La <a href="{{ '/es/privacy/' | relative_url }}#driver">política de privacidad</a> explica qué hace el controlador y qué coloca la instalación en tu PC.</p>
 
   <h3>Actualizar y eliminar en Windows</h3>
-  <p>Podbalk no se actualiza solo. Las versiones nuevas aparecerán en esta página. Cuando haya una, cierra la versión antigua, inicia la nueva y borra el archivo antiguo.</p>
+  <p>Podbalk no se actualiza solo. Las versiones nuevas aparecerán en esta página. Cuando haya una, cierra la versión antigua, inicia la nueva y borra el archivo antiguo. Si usas el controlador experimental, <a href="#driver-opnieuw">vuelve a instalarlo</a> en la nueva versión.</p>
   <p>Para eliminar Podbalk:</p>
   <ol>
     <li>Si has instalado el <a href="#driver">controlador experimental</a>, elimínalo primero en la aplicación. Si no, el controlador permanece en tu PC.</li>
     <li>Desactiva <strong>Iniciar con Windows</strong> en el menú del icono.</li>
     <li>Elige <strong>Salir</strong> en el mismo menú.</li>
     <li>Borra el archivo descargado y la carpeta <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+    <li>Si has usado el controlador, borra también la carpeta <code>C:\Program Files\Podbalk</code>. Windows pide para ello permisos de administrador.</li>
     <li>Si alguna vez has cambiado <strong>Pausar al quitártelos</strong>, borra la clave <code>HKEY_CURRENT_USER\Software\Podbalk</code> con el Editor del Registro.</li>
     <li>En <code>%TEMP%\.net</code>, borra la carpeta cuyo nombre empieza por <code>podbalk</code>. Contiene partes descomprimidas del programa.</li>
   </ol>

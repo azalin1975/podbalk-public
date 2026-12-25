@@ -80,6 +80,6 @@ home:
   ex4: La fenêtre sur Windows 11
   ex4_a: Vous voyez la batterie par paliers de 10 %, ou à 1 % près avec une clé de Podbalk sur Ubuntu ou Android. Vous voyez aussi si un AirPod est dans votre oreille, ce que font vos AirPods et quand le boîtier a été mesuré. À côté de l’horloge se trouve une icône avec deux barres, pour la gauche et la droite.
   ex4_b: Votre musique se met en pause quand vous retirez un AirPod. Vous pouvez désactiver cette fonction. Les modes sonores et la détection des conversations ne marchent qu’avec un pilote expérimental. Il faut pour cela désactiver des protections de Windows. Lisez donc d’abord les risques sur la page des téléchargements.
-  windows_status: La version 1.3.0 est disponible.
+  windows_status: La version 1.3.1 est disponible.
   windows_needs: Pour Windows 11 (64 bits, x64) sur un PC doté du Bluetooth Low Energy. Affiche la batterie et peut mettre votre musique en pause. Les modes sonores ne marchent qu’avec un pilote expérimental, pour lequel il faut désactiver des protections de Windows.
   windows_link: Aller à la version Windows

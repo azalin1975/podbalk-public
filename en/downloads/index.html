@@ -64,7 +64,7 @@ permalink: /en/downloads/
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>76.2 MB (76,176,943 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>76.2 MB (76,180,476 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Windows 11 (64-bit, x64), on a PC with Bluetooth Low Energy</td></tr>
@@ -76,7 +76,7 @@ permalink: /en/downloads/
   <h3>Check and start the file</h3>
   <p>The file is not digitally signed. So first check that you have the right file.</p>
   <ol>
-    <li>Put the file in a permanent place, for example in its own folder in <strong>Documents</strong>. Podbalk is not installed and always starts from that place.</li>
+    <li>Put the file in a permanent place, for example in its own folder in <strong>Documents</strong>. Podbalk is not installed and always starts from that place, unless you use the <a href="#driver">experimental driver</a>.</li>
     <li>Open PowerShell in that folder and run:<pre><code>Get-FileHash .\{{ site.data.windows.file }}</code></pre></li>
     <li>Compare the result with the SHA-256 above. Upper and lower case make no difference. If it does not match, do not start the file.</li>
     <li>Double-click the file. If Windows warns about an unknown publisher and the SHA-256 matches, choose <strong>More info</strong> and then <strong>Run anyway</strong>.</li>
@@ -104,15 +104,16 @@ permalink: /en/downloads/
   <p>Both ways, with Ubuntu and with Android 0.6.0, have been tested with AirPods 5 with a wireless charging case. On those, the key stayed the same after pairing them again. Other models and a factory reset have not been tested.</p>
 
   <h3 id="driver">Sound modes on Windows (experimental)</h3>
-  <p>Podbalk 1.3.0 also contains an experimental driver for sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#windows-driver">what the driver makes possible</a>. You decide whether to install it. Without the driver, Podbalk keeps working as usual, and for most people that is the best choice.</p>
+  <p>Podbalk 1.3.1 also contains an experimental driver for sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#windows-driver">what the driver makes possible</a>. You decide whether to install it. Without the driver, Podbalk keeps working as usual, and for most people that is the best choice.</p>
   <p class="notice"><strong>With this driver, your PC is less protected against malicious software.</strong> Do not do this on a work PC or one with sensitive data. A fault in a driver can crash Windows.</p>
   <h4>What you should know first</h4>
   <ul>
     <li><strong>Secure Boot off and test mode on.</strong> The driver is not signed by Microsoft. Windows therefore only loads it if both are set this way. Test mode is also needed on a PC without Secure Boot.</li>
     <li><strong>Podbalk never changes this itself.</strong> If Windows is not set this way, the app installs nothing.</li>
     <li><strong>Administrator rights.</strong> Windows asks for them when you install and remove the driver. After installation, Windows trusts the Podbalk test certificate.</li>
+    <li><strong>Podbalk goes into Program Files.</strong> Installing the driver puts Podbalk in <code>C:\Program Files\Podbalk</code>. The driver only admits that copy and no other programs. This does not stop malicious software that misuses Podbalk itself. If you start the same version from another place, the copy in Program Files opens.</li>
     <li><strong>Only for an x64 processor.</strong> On a PC with an ARM processor, the app does not offer the driver.</li>
-    <li><strong>Limited testing.</strong> The developer has tested the driver with AirPods 5 in a virtual machine with Windows 11, not on a regular PC.</li>
+    <li><strong>Limited testing.</strong> The developer has tested the driver with AirPods 5 in a virtual machine with Windows 11, not on a regular PC. That included testing that the new driver refuses Podbalk 1.3.0.</li>
   </ul>
   <h4>Installing at your own risk</h4>
   <p>If you still want to use the driver, this is how it works:</p>
@@ -124,9 +125,10 @@ permalink: /en/downloads/
     <li>Open Podbalk and click <strong>Sound modes on Windows (experimental)</strong> at the bottom of the window. Then click <strong>Install driver</strong>.</li>
     <li>Connect your AirPods to your PC.</li>
   </ol>
+  <p id="driver-opnieuw"><strong>Already have the driver from 1.3.0?</strong> Install it once more in Podbalk 1.3.1, using <strong>Sound modes on Windows (experimental)</strong>. You also need to do this with a later version of Podbalk.</p>
   <h4>Removing it and turning security back on</h4>
   <ol>
-    <li>In Podbalk, click <strong>Sound modes on Windows (experimental)</strong> and then <strong>Remove driver</strong>. This removes the driver and the test certificate.</li>
+    <li>In Podbalk, click <strong>Sound modes on Windows (experimental)</strong> and then <strong>Remove driver</strong>. This removes the driver and the test certificate. Podbalk itself stays in Program Files and keeps working without the driver.</li>
     <li>Open Terminal as administrator and run:<pre><code>bcdedit /set testsigning off</code></pre></li>
     <li>Restart Windows.</li>
     <li>Turn Secure Boot back on in the UEFI settings.</li>
@@ -134,13 +136,14 @@ permalink: /en/downloads/
   <p>Do this before you delete Podbalk. If you only delete the program, the driver stays on your PC. The <a href="{{ '/en/privacy/' | relative_url }}#driver">privacy policy</a> explains what the driver does and what the installation puts on your PC.</p>
 
   <h3>Update and remove on Windows</h3>
-  <p>Podbalk does not update itself. New versions will appear on this page. When there is one, quit the old version, start the new one and delete the old file.</p>
+  <p>Podbalk does not update itself. New versions will appear on this page. When there is one, quit the old version, start the new one and delete the old file. If you use the experimental driver, <a href="#driver-opnieuw">install it again</a> in the new version.</p>
   <p>To remove Podbalk:</p>
   <ol>
     <li>If you installed the <a href="#driver">experimental driver</a>, remove it in the app first. Otherwise the driver stays on your PC.</li>
     <li>Turn off <strong>Start with Windows</strong> in the icon’s menu.</li>
     <li>Choose <strong>Quit</strong> in the same menu.</li>
     <li>Delete the downloaded file and the folder <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+    <li>If you used the driver, also delete the folder <code>C:\Program Files\Podbalk</code>. Windows asks for administrator rights for this.</li>
     <li>If you have ever changed <strong>Pause when taken out</strong>, delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor.</li>
     <li>In <code>%TEMP%\.net</code>, delete the folder whose name starts with <code>podbalk</code>. It contains unpacked parts of the program.</li>
   </ol>

@@ -64,7 +64,7 @@ permalink: /de/downloads/
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Datei</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Größe</th><td>76,2 MB (76.176.943 Bytes)</td></tr>
+      <tr><th scope="row">Größe</th><td>76,2 MB (76.180.476 Bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Windows 11 (64 Bit, x64), auf einem PC mit Bluetooth Low Energy</td></tr>
@@ -76,7 +76,7 @@ permalink: /de/downloads/
   <h3>Datei prüfen und starten</h3>
   <p>Die Datei ist nicht digital signiert. Prüfe deshalb zuerst, ob du die richtige Datei hast.</p>
   <ol>
-    <li>Lege die Datei an einem festen Ort ab, zum Beispiel in einem eigenen Ordner unter <strong>Dokumente</strong>. Podbalk wird nicht installiert und startet immer von dort.</li>
+    <li>Lege die Datei an einem festen Ort ab, zum Beispiel in einem eigenen Ordner unter <strong>Dokumente</strong>. Podbalk wird nicht installiert und startet immer von dort, außer wenn du den <a href="#driver">experimentellen Treiber</a> nutzt.</li>
     <li>Öffne PowerShell in diesem Ordner und führe Folgendes aus:<pre><code>Get-FileHash .\{{ site.data.windows.file }}</code></pre></li>
     <li>Vergleiche das Ergebnis mit der SHA-256-Prüfsumme oben. Groß- und Kleinschreibung spielt keine Rolle. Stimmt sie nicht überein, starte die Datei nicht.</li>
     <li>Doppelklicke auf die Datei. Warnt Windows vor einem unbekannten Herausgeber und stimmt die SHA-256-Prüfsumme, wähle <strong>Weitere Informationen</strong> und dann <strong>Trotzdem ausführen</strong>.</li>
@@ -104,15 +104,16 @@ permalink: /de/downloads/
   <p>Beide Wege, mit Ubuntu und mit Android 0.6.0, wurden mit AirPods 5 mit kabellosem Ladecase getestet. Der Schlüssel blieb dabei nach erneutem Koppeln gleich. Andere Modelle und das Zurücksetzen auf Werkseinstellungen wurden nicht getestet.</p>
 
   <h3 id="driver">Geräuschmodi unter Windows (experimentell)</h3>
-  <p>Podbalk 1.3.0 enthält auch einen experimentellen Treiber für Geräuschmodi und Gesprächserkennung. Hier siehst du, <a href="{{ '/de/features/' | relative_url }}#windows-driver">was mit dem Treiber möglich ist</a>. Du entscheidest selbst, ob du ihn installierst. Ohne Treiber funktioniert Podbalk wie gewohnt, und für die meisten ist das die beste Wahl.</p>
+  <p>Podbalk 1.3.1 enthält auch einen experimentellen Treiber für Geräuschmodi und Gesprächserkennung. Hier siehst du, <a href="{{ '/de/features/' | relative_url }}#windows-driver">was mit dem Treiber möglich ist</a>. Du entscheidest selbst, ob du ihn installierst. Ohne Treiber funktioniert Podbalk wie gewohnt, und für die meisten ist das die beste Wahl.</p>
   <p class="notice"><strong>Mit diesem Treiber ist dein PC schlechter vor Schadsoftware geschützt.</strong> Mach das nicht auf einem Arbeits-PC oder mit sensiblen Daten. Ein Fehler in einem Treiber kann Windows abstürzen lassen.</p>
   <h4>Was du vorab wissen solltest</h4>
   <ul>
     <li><strong>Secure Boot aus und Testmodus an.</strong> Der Treiber hat keine Signatur von Microsoft. Windows lädt ihn deshalb nur, wenn beides so eingestellt ist. Der Testmodus ist auch auf einem PC ohne Secure Boot nötig.</li>
     <li><strong>Podbalk ändert das nie selbst.</strong> Stimmt die Einstellung von Windows nicht, installiert die App nichts.</li>
     <li><strong>Administratorrechte.</strong> Windows fragt beim Installieren und Entfernen danach. Nach der Installation vertraut Windows dem Testzertifikat von Podbalk.</li>
+    <li><strong>Podbalk kommt nach Program Files.</strong> Beim Installieren des Treibers wird Podbalk in <code>C:\Program Files\Podbalk</code> abgelegt. Der Treiber lässt nur diese Kopie zu und keine anderen Programme. Schadsoftware, die Podbalk selbst missbraucht, hält das nicht auf. Startest du dieselbe Version von einem anderen Ort, öffnet sich die Kopie in Program Files.</li>
     <li><strong>Nur für einen x64-Prozessor.</strong> Auf einem PC mit ARM-Prozessor bietet die App den Treiber nicht an.</li>
-    <li><strong>Nur begrenzt getestet.</strong> Der Anbieter hat den Treiber mit AirPods 5 in einer virtuellen Maschine mit Windows 11 getestet, nicht auf einem normalen PC.</li>
+    <li><strong>Nur begrenzt getestet.</strong> Der Anbieter hat den Treiber mit AirPods 5 in einer virtuellen Maschine mit Windows 11 getestet, nicht auf einem normalen PC. Dabei wurde auch getestet, dass der neue Treiber Podbalk 1.3.0 abweist.</li>
   </ul>
   <h4>Installieren auf eigenes Risiko</h4>
   <p>Möchtest du den Treiber trotzdem nutzen, geht das so:</p>
@@ -124,9 +125,10 @@ permalink: /de/downloads/
     <li>Öffne Podbalk und klicke unten im Fenster auf <strong>Geräuschmodi unter Windows (experimentell)</strong>. Klicke dann auf <strong>Treiber installieren</strong>.</li>
     <li>Verbinde deine AirPods mit deinem PC.</li>
   </ol>
+  <p id="driver-opnieuw"><strong>Hattest du den Treiber von 1.3.0 schon?</strong> Installiere ihn dann in Podbalk 1.3.1 einmal erneut, über <strong>Geräuschmodi unter Windows (experimentell)</strong>. Bei einer späteren Version von Podbalk ist das auch nötig.</p>
   <h4>Entfernen und Schutz wieder einschalten</h4>
   <ol>
-    <li>Klicke in Podbalk auf <strong>Geräuschmodi unter Windows (experimentell)</strong> und dann auf <strong>Treiber entfernen</strong>. Das entfernt den Treiber und das Testzertifikat.</li>
+    <li>Klicke in Podbalk auf <strong>Geräuschmodi unter Windows (experimentell)</strong> und dann auf <strong>Treiber entfernen</strong>. Das entfernt den Treiber und das Testzertifikat. Podbalk selbst bleibt in Program Files und funktioniert ohne Treiber weiter.</li>
     <li>Öffne das Terminal als Administrator und führe aus:<pre><code>bcdedit /set testsigning off</code></pre></li>
     <li>Starte Windows neu.</li>
     <li>Schalte Secure Boot in den UEFI-Einstellungen wieder ein.</li>
@@ -134,13 +136,14 @@ permalink: /de/downloads/
   <p>Mach das, bevor du Podbalk löschst. Löschst du nur das Programm, bleibt der Treiber auf deinem PC. In der <a href="{{ '/de/privacy/' | relative_url }}#driver">Datenschutzerklärung</a> steht, was der Treiber tut und was die Installation auf deinem PC ablegt.</p>
 
   <h3>Unter Windows aktualisieren und entfernen</h3>
-  <p>Podbalk aktualisiert sich nicht selbst. Neue Versionen erscheinen auf dieser Seite. Beende dann die alte Version, starte die neue und lösche die alte Datei.</p>
+  <p>Podbalk aktualisiert sich nicht selbst. Neue Versionen erscheinen auf dieser Seite. Beende dann die alte Version, starte die neue und lösche die alte Datei. Nutzt du den experimentellen Treiber, <a href="#driver-opnieuw">installiere ihn erneut</a> in der neuen Version.</p>
   <p>So entfernst du Podbalk:</p>
   <ol>
     <li>Hast du den <a href="#driver">experimentellen Treiber</a> installiert, entferne ihn zuerst in der App. Sonst bleibt der Treiber auf deinem PC.</li>
     <li>Schalte <strong>Mit Windows starten</strong> im Menü des Symbols aus.</li>
     <li>Wähle im selben Menü <strong>Beenden</strong>.</li>
     <li>Lösche die heruntergeladene Datei und den Ordner <code>%LOCALAPPDATA%\Podbalk</code>.</li>
+    <li>Hast du den Treiber genutzt, lösche auch den Ordner <code>C:\Program Files\Podbalk</code>. Windows fragt dafür nach Administratorrechten.</li>
     <li>Hast du <strong>Pause beim Herausnehmen</strong> einmal geändert, lösche im Registrierungs-Editor den Schlüssel <code>HKEY_CURRENT_USER\Software\Podbalk</code>.</li>
     <li>Lösche in <code>%TEMP%\.net</code> den Ordner, dessen Name mit <code>podbalk</code> beginnt. Darin liegen entpackte Teile des Programms.</li>
   </ol>

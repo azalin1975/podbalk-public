@@ -80,6 +80,6 @@ home:
   ex4: La ventana en Windows 11
   ex4_a: Ves la batería en pasos del 10 %, o con una precisión del 1 % con una clave de Podbalk en Ubuntu o Android. También ves si llevas puesto un AirPod, qué hacen tus AirPods y cuándo se midió el estuche. Junto al reloj hay un icono con dos barras, para izquierda y derecha.
   ex4_b: Tu música se pausa cuando te quitas un AirPod. Puedes desactivarlo. Los modos de sonido y la detección de conversaciones solo funcionan con un controlador experimental. Para ello hay que desactivar protecciones de Windows, así que lee primero los riesgos en la página de descargas.
-  windows_status: La versión 1.3.0 está disponible.
+  windows_status: La versión 1.3.1 está disponible.
   windows_needs: Para Windows 11 (64 bits, x64) en un PC con Bluetooth Low Energy. Muestra la batería y puede pausar tu música. Los modos de sonido solo funcionan con un controlador experimental, para el que hay que desactivar protecciones de Windows.
   windows_link: Ir a la versión para Windows

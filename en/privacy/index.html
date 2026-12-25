@@ -9,7 +9,7 @@ permalink: /en/privacy/
 <article class="container reading">
   <h1>Privacy policy</h1>
   {% include gewijzigd.html %}
-  <p>Latest change for your data: the Android app now also asks Android whether your AirPods are connected to your phone for audio or calls, but does not store this.</p>
+  <p>Latest change for your data: on Windows, the <a href="#driver">experimental driver</a> from version 1.3.1 only admits Podbalk itself and no other programs.</p>
   <div class="summary">
   <p><strong>In short</strong></p>
   <ul>
@@ -171,10 +171,11 @@ permalink: /en/privacy/
     <li><strong>Conversation detection.</strong> The AirPods only report whether you are talking or not. Podbalk does not use the microphone and receives no audio. If the sound goes to your AirPods, the app lowers the volume of that sound output while you talk.</li>
     <li><strong>Learning from your use.</strong> The app learns how long a full charge lasts in each sound mode. To do this, it asks Windows whether something is playing and whether the sound goes to your AirPods, even if <strong>Pause when taken out</strong> is off. Podbalk does not store when you listen.</li>
     <li><strong>Getting the key.</strong> The app only requests the keys from your AirPods when you click <strong>Get</strong> next to <strong>Battery in steps of 1%</strong>. It stores them encrypted, just like keys from a file.</li>
-    <li><strong>Other programs.</strong> Any program running on your PC while you are signed in can use the driver when Podbalk is not using it. Such a program can then request the same data from your AirPods, including the serial numbers and the keys.</li>
+    <li><strong>Other programs.</strong> From version 1.3.1, the driver only admits Podbalk, and only the copy in <code>C:\Program Files\Podbalk</code>. Only an administrator can replace that file. Other programs are not given access. This does not stop malicious software that runs under your account and misuses Podbalk itself. Such software can then get at the same data, including the serial numbers and the keys.</li>
+    <li><strong>Driver from version 1.3.0.</strong> It still admits any program running on your PC while you are signed in. <a href="{{ '/en/downloads/' | relative_url }}#driver-opnieuw">Install the driver again</a> with the latest version of Podbalk.</li>
   </ul>
-  <p>The installation puts the driver in Windows. It also puts the Podbalk test certificate (<code>Podbalk TEST</code>) in two of the computer’s certificate stores: the one for trusted root certificates and the one for trusted publishers. Windows then trusts everything signed with that certificate. This applies to all users of the PC.</p>
-  <p>You remove the driver and the certificate in the app, with <strong>Sound modes on Windows (experimental)</strong> and then <strong>Remove driver</strong>. If you only delete the program, they stay in place. The <a href="{{ '/en/downloads/' | relative_url }}#driver">downloads page</a> explains how to turn Windows security back on.</p>
+  <p>The installation puts Podbalk itself in <code>C:\Program Files\Podbalk</code> and the driver in Windows. No data about you or your AirPods goes into that folder. The installation also puts the Podbalk test certificate (<code>Podbalk TEST</code>) in two of the computer’s certificate stores: the one for trusted root certificates and the one for trusted publishers. Windows then trusts everything signed with that certificate. This applies to all users of the PC. The certificate is valid for 20 years. The key used for signing with it disappears as soon as that version of Podbalk has been built.</p>
+  <p>You remove the driver and the certificate in the app, with <strong>Sound modes on Windows (experimental)</strong> and then <strong>Remove driver</strong>. If you only delete the program, they stay in place. If Podbalk is running from Program Files, it stays there after you remove the driver. It then keeps working without the driver. The <a href="{{ '/en/downloads/' | relative_url }}#driver">downloads page</a> explains how to turn Windows security back on.</p>
 
   <h3>What data is stored</h3>
   <table>
@@ -197,7 +198,7 @@ permalink: /en/privacy/
   <p>Windows can have a downloaded program checked by Microsoft. Microsoft then processes data as described in the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a>.</p>
 
   <h3>Deletion</h3>
-  <p>If you installed the <a href="#driver">experimental driver</a>, remove it in the app first. Then turn off <strong>Start with Windows</strong> and quit Podbalk from the icon’s menu. Then delete the program and the folder <code>%LOCALAPPDATA%\Podbalk</code>. This also deletes the key of your AirPods. If you still have the key file you saved, delete that too. If you have ever changed <strong>Pause when taken out</strong>, also delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor. In <code>%TEMP%\.net</code> you can also remove the folder whose name starts with <code>podbalk</code>.</p>
+  <p>If you installed the <a href="#driver">experimental driver</a>, remove it in the app first. Then turn off <strong>Start with Windows</strong> and quit Podbalk from the icon’s menu. Then delete the program and the folder <code>%LOCALAPPDATA%\Podbalk</code>. If there is a folder <code>C:\Program Files\Podbalk</code>, delete that too. Windows asks for administrator rights for this. Deleting the first folder also deletes the key of your AirPods. If you still have the key file you saved, delete that too. If you have ever changed <strong>Pause when taken out</strong>, also delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor. In <code>%TEMP%\.net</code> you can also remove the folder whose name starts with <code>podbalk</code>.</p>
 
   <h2 id="koppelingen">Links in the apps</h2>
   <p>From Android 0.5.0 and Ubuntu 1.3.0, and in every version for Windows, Podbalk has an About Podbalk screen. It has links to this website, this privacy policy and the issues page on GitHub. On Ubuntu and Windows there is also a link to LibrePods.</p>
