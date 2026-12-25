@@ -8,12 +8,12 @@ permalink: /en/privacy/
 ---
 <article class="container reading">
   <h1>Privacy policy</h1>
-  <p class="dim">Version 11, effective from <time datetime="2026-12-25">25 December 2026</time></p>
+  <p class="dim">Version 12, effective from <time datetime="2026-12-25">25 December 2026</time></p>
   <div class="summary">
   <p><strong>In short</strong></p>
   <ul>
     <li>Podbalk does not send any data to the developer or to anyone else.</li>
-    <li>Podbalk keeps the latest reading from your AirPods and the learned battery life on your own device. On Ubuntu it also keeps one setting and the Bluetooth address of your AirPods. On Windows, Podbalk only keeps the latest reading and your settings.</li>
+    <li>Podbalk keeps the latest reading from your AirPods and the learned battery life on your own device. On Ubuntu it also keeps one setting and the Bluetooth address of your AirPods. On Windows, Podbalk keeps the latest reading, your settings and, if you set it, the key of your AirPods.</li>
     <li>You do not need an account. There are no ads and the app contains no analytics.</li>
     <li>The Android apps do not use your location.</li>
     <li>This website counts page views without cookies.</li>
@@ -125,11 +125,16 @@ permalink: /en/privacy/
     <li>To pause when you take an AirPod out and to learn the battery life, Podbalk asks media players whether they are playing. Podbalk does not ask what you are listening to.</li>
     <li>For conversation detection, Podbalk temporarily adjusts the volume of your AirPods. The AirPods only report that you are talking. Podbalk does not use the microphone.</li>
     <li>The service writes technical messages, such as ‘connected’ or a connection error, to your system log. Your system decides how long they are kept.</li>
-    <li>The status is available to the widget and the app window through the local session bus (D-Bus). Other programs in your user session can request it too.</li>
+    <li>The status is available to the widget and the app window through the local session bus (D-Bus). Other programs in your user session can request it too. From version 1.4.0, this also applies to <a href="#sleutel">the keys</a> while your AirPods are connected.</li>
   </ul>
 
+  <h3 id="sleutel">Saving the key for Windows</h3>
+  <p>From version 1.4.0, you can save a key file on Ubuntu. It lets Podbalk on Windows show the battery level to the nearest 1%. Podbalk only requests the keys from your connected AirPods when you choose <strong>Save key for Windows</strong> and confirm. Podbalk does not keep them itself. They only go into the file that you save.</p>
+  <p>The file contains two keys. One recognises the changing Bluetooth address of your AirPods, the other decrypts the battery level in their signal. The file is not encrypted. Only your own user may read it, but that restriction often does not work on a USB stick.</p>
+  <p class="notice"><strong>Do not share the key file with anyone.</strong> Whoever has it can recognise your AirPods nearby and read their battery level. Delete it on both computers once you have transferred it.</p>
+
   <h3>Deletion</h3>
-  <p>If you remove Podbalk, the two files stay in place. After removing it, delete the folders <code>~/.config/podbalk</code> and <code>~/.local/state/podbalk</code> yourself.</p>
+  <p>If you remove Podbalk, the two files stay in place. After removing it, delete the folders <code>~/.config/podbalk</code> and <code>~/.local/state/podbalk</code> yourself. If you saved a key file, delete that yourself too.</p>
 
   <h2 id="windows">Windows</h2>
   <p>On Windows 11, Podbalk is a single program with an icon next to the clock. It does not connect to your AirPods, but listens for the short Bluetooth signal they broadcast themselves. Podbalk itself makes no internet connection.</p>
@@ -138,19 +143,21 @@ permalink: /en/privacy/
   <ul>
     <li><strong>Bluetooth signals.</strong> Podbalk receives signals from nearby Apple devices and only uses those from AirPods. The rest is ignored right away and not kept. While the window is open, Podbalk listens continuously. In the background it listens for about 8 seconds every half minute. If <strong>Pause when taken out</strong> is on, Podbalk also listens continuously while music is playing on your AirPods or while it is waiting to resume it.</li>
     <li><strong>Paired models.</strong> Podbalk reads in the Windows registry which Apple model numbers are paired with your PC. This lets it ignore AirPods of a different model. These model numbers are only kept in working memory.</li>
-    <li><strong>Paired AirPods.</strong> For <strong>Pause when taken out</strong>, Podbalk also reads the device number (ContainerID) of your paired AirPods in the registry. This shows whether your AirPods are the Windows sound output. The number is only kept in working memory. The registry keys that hold this number have the Bluetooth address in their name. Podbalk does not use or store that address.</li>
+    <li><strong>Paired AirPods.</strong> For <strong>Pause when taken out</strong>, Podbalk also reads the device number (ContainerID) of your paired AirPods in the registry. This shows whether your AirPods are the Windows sound output. The number is only kept in working memory. The registry keys that hold this number have the Bluetooth address in their name. Podbalk does not use or store the address from those names.</li>
+    <li><strong>Key of your AirPods.</strong> If you choose a <a href="#sleutel">key file</a>, Podbalk reads the two keys in it. Podbalk uses them to check the Bluetooth address in signals it receives from AirPods and to decrypt the battery level of your own AirPods. That address is only kept in working memory and is not stored.</li>
     <li><strong>Light or dark.</strong> Podbalk reads whether Windows uses light or dark mode, for the colours of the icon and the window.</li>
   </ul>
 
   <h3>Pause when taken out</h3>
-  <p>From version 1.1.0, Podbalk can pause your music when you take an AirPod out, and resume it if you put it back in within ten minutes. This is on by default. You turn it off with the checkbox at the bottom of the window.</p>
+  <p>From version 1.1.0, Podbalk can pause your music when you take an AirPod out, and resume it if you put it back in within ten minutes. This is on by default. You turn it off with the checkbox in the window.</p>
   <p>To do this, Podbalk asks Windows which media players there are and whether they are playing, and pauses or resumes them. Podbalk does not ask for the title, artist or name of the player and stores nothing about this.</p>
 
   <h3>What data is stored</h3>
   <table>
     <thead><tr><th scope="col">Location</th><th scope="col">Contents</th><th scope="col">How long</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Contents">The latest reading: model code, battery level of the left and right AirPod and the case, whether they are charging, whether the AirPods are in, signal strength, what the AirPods are doing (such as playing audio or a call), whether the case lid is open, and the time of the latest reading and of the case measurement</td><td data-label="How long">A new reading replaces the previous one. The file stays until you delete it.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Contents">The latest reading: model code, battery level of the left and right AirPod and the case, whether they are charging, whether the AirPods are in, whether the battery level was measured to the nearest 1% or in steps of 10%, signal strength, what the AirPods are doing (such as playing audio or a call), whether the case lid is open, and the time of the latest reading and of the case measurement</td><td data-label="How long">A new reading replaces the previous one. The file stays until you delete it.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\sleutel.dat</code>, only if you choose a key file</th><td data-label="Contents">The two keys of your AirPods, encrypted for your Windows user (DPAPI)</td><td data-label="How long">Until you click <strong>Remove</strong> next to <strong>Battery in steps of 1%</strong> in the window, or delete the folder</td></tr>
       <tr><th scope="row">Registry of your user account, only while <strong>Start with Windows</strong> is on</th><td data-label="Contents">The location of the program on your PC. This may include your username.</td><td data-label="How long">Until you turn off <strong>Start with Windows</strong></td></tr>
       <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Podbalk</code> in the registry, only once you change <strong>Pause when taken out</strong></th><td data-label="Contents">Whether <strong>Pause when taken out</strong> is on (<code>EarPause</code>)</td><td data-label="How long">Until you delete the key</td></tr>
       <tr><th scope="row"><code>%TEMP%\.net</code></th><td data-label="Contents">Parts of the program itself, which are unpacked when it starts. They contain no data about you or your AirPods.</td><td data-label="How long">Until you or Windows cleans them up</td></tr>
@@ -160,12 +167,13 @@ permalink: /en/privacy/
 
   <h3>Other people’s AirPods</h3>
   <p>Podbalk uses the strongest signal and skips weak ones. If the signal from someone else’s AirPods is the strongest, that reading may be kept on your PC as the latest one. This does not happen if those AirPods are a different model from the AirPods paired with your PC. Podbalk does not store which device the signal came from.</p>
+  <p>With the key, Podbalk recognises your own AirPods. Other AirPods then do not count for as long as Podbalk has picked up yours in the past ten minutes.</p>
 
   <h3>Checks by Windows</h3>
   <p>Windows can have a downloaded program checked by Microsoft. Microsoft then processes data as described in the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a>.</p>
 
   <h3>Deletion</h3>
-  <p>Turn off <strong>Start with Windows</strong> and quit Podbalk from the icon’s menu. Then delete the program and the folder <code>%LOCALAPPDATA%\Podbalk</code>. If you have ever changed <strong>Pause when taken out</strong>, also delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor. In <code>%TEMP%\.net</code> you can also remove the folder whose name starts with <code>podbalk</code>.</p>
+  <p>Turn off <strong>Start with Windows</strong> and quit Podbalk from the icon’s menu. Then delete the program and the folder <code>%LOCALAPPDATA%\Podbalk</code>. This also deletes the key of your AirPods. If you still have the key file from Ubuntu, delete that too. If you have ever changed <strong>Pause when taken out</strong>, also delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor. In <code>%TEMP%\.net</code> you can also remove the folder whose name starts with <code>podbalk</code>.</p>
 
   <h2 id="koppelingen">Links in the apps</h2>
   <p>From Android 0.5.0 and Ubuntu 1.3.0, and in every version for Windows, Podbalk has an About Podbalk screen. It has links to this website, this privacy policy and the issues page on GitHub. On Ubuntu and Windows there is also a link to LibrePods.</p>
@@ -208,7 +216,7 @@ permalink: /en/privacy/
   <p>Podbalk does not sell or share data. Only if you <a href="#testers">sign up as a tester</a> does the developer pass your email address on to Google. The app has no account, no ads, no analytics and no purchases. No profiles are created and there is no automated decision-making.</p>
 
   <h2 id="beveiliging">Security</h2>
-  <p>On Android, the system shields the app’s storage from other apps. On Ubuntu, the files are in your own home folder. On Windows, the file is in your own user account’s folder. Podbalk does not encrypt the files separately. Because Podbalk sends nothing to the developer, no data from the app is kept on a server of the developer.</p>
+  <p>On Android, the system shields the app’s storage from other apps. On Ubuntu, the files are in your own home folder. On Windows, the files are in your own user account’s folder. The file with the key of your AirPods is encrypted there for your account. Podbalk does not encrypt the other files separately, including the key file you save on Ubuntu. Because Podbalk sends nothing to the developer, no data from the app is kept on a server of the developer.</p>
 
   <h2 id="kinderen">Children</h2>
   <p>Podbalk is a general tool and is not aimed at children in particular. The developer receives no data from anyone through the app, and so none from children either.</p>
@@ -223,6 +231,7 @@ permalink: /en/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Change</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 12: Podbalk 1.2.0 for Windows and 1.4.0 for Ubuntu, with a key for the battery level to the nearest 1%</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 11: Podbalk 1.1.0 for Windows, with pause when taken out, activity and lid</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 10: Podbalk for Windows 11 added</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 9: signing up as a tester of the Android app</td></tr>

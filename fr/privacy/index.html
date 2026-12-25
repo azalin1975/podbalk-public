@@ -8,12 +8,12 @@ permalink: /fr/privacy/
 ---
 <article class="container reading">
   <h1>Politique de confidentialité</h1>
-  <p class="dim">Version 11, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
+  <p class="dim">Version 12, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
   <div class="summary">
   <p><strong>En bref</strong></p>
   <ul>
     <li>Podbalk n’envoie aucune donnée à son éditeur ni à d’autres.</li>
-    <li>Podbalk conserve le dernier relevé de vos AirPods et l’autonomie apprise sur votre propre appareil. Sur Ubuntu s’y ajoutent un réglage et l’adresse Bluetooth de vos AirPods. Sur Windows, Podbalk ne conserve que le dernier relevé et vos réglages.</li>
+    <li>Podbalk conserve le dernier relevé de vos AirPods et l’autonomie apprise sur votre propre appareil. Sur Ubuntu s’y ajoutent un réglage et l’adresse Bluetooth de vos AirPods. Sur Windows, Podbalk conserve le dernier relevé, vos réglages et, si vous la configurez, la clé de vos AirPods.</li>
     <li>Vous n’avez pas besoin de compte. Il n’y a pas de publicité et l’application ne contient aucun outil d’analyse.</li>
     <li>Les applications Android n’utilisent pas votre position.</li>
     <li>Ce site compte les pages vues sans cookies.</li>
@@ -125,11 +125,16 @@ permalink: /fr/privacy/
     <li>Pour la pause au retrait et l’apprentissage de l’autonomie, Podbalk demande aux lecteurs multimédias s’ils sont en lecture. Podbalk ne demande pas ce que vous écoutez.</li>
     <li>Pour la détection des conversations, Podbalk ajuste temporairement le volume de vos AirPods. Les AirPods signalent seulement que vous parlez. Podbalk n’utilise pas le micro.</li>
     <li>Le service écrit des messages techniques, comme « connecté » ou une erreur de connexion, dans le journal de votre système. C’est votre système qui détermine leur durée de conservation.</li>
-    <li>L’état est accessible au widget et à la fenêtre par le bus de session local (D-Bus). D’autres programmes de votre session utilisateur peuvent aussi le demander.</li>
+    <li>L’état est accessible au widget et à la fenêtre par le bus de session local (D-Bus). D’autres programmes de votre session utilisateur peuvent aussi le demander. À partir de la version 1.4.0, cela vaut aussi pour <a href="#sleutel">les clés</a> tant que vos AirPods sont connectés.</li>
   </ul>
 
+  <h3 id="sleutel">Enregistrer la clé pour Windows</h3>
+  <p>À partir de la version 1.4.0, vous pouvez enregistrer un fichier de clé sur Ubuntu. Podbalk sur Windows affiche alors la batterie à 1 % près. Podbalk ne demande les clés à vos AirPods connectés que si vous choisissez <strong>Enregistrer la clé pour Windows</strong> et confirmez. Podbalk ne les conserve pas. Elles se trouvent uniquement dans le fichier que vous enregistrez.</p>
+  <p>Le fichier contient deux clés. L’une reconnaît l’adresse Bluetooth changeante de vos AirPods, l’autre déchiffre la batterie dans leur signal. Le fichier n’est pas chiffré. Seul votre propre utilisateur peut le lire, mais cette restriction ne fonctionne souvent pas sur une clé USB.</p>
+  <p class="notice"><strong>Ne partagez le fichier de clé avec personne.</strong> Quiconque le possède peut reconnaître vos AirPods à proximité et lire leur batterie. Supprimez-le sur les deux ordinateurs une fois le transfert terminé.</p>
+
   <h3>Suppression</h3>
-  <p>Si vous désinstallez Podbalk, les deux fichiers restent en place. Supprimez ensuite vous-même les dossiers <code>~/.config/podbalk</code> et <code>~/.local/state/podbalk</code>.</p>
+  <p>Si vous désinstallez Podbalk, les deux fichiers restent en place. Supprimez ensuite vous-même les dossiers <code>~/.config/podbalk</code> et <code>~/.local/state/podbalk</code>. Si vous avez enregistré un fichier de clé, supprimez-le aussi vous-même.</p>
 
   <h2 id="windows">Windows</h2>
   <p>Sur Windows 11, Podbalk est un programme unique avec une icône à côté de l’horloge. Il ne se connecte pas à vos AirPods, mais écoute le court signal Bluetooth qu’ils émettent eux-mêmes. Podbalk n’établit lui-même aucune connexion Internet.</p>
@@ -138,19 +143,21 @@ permalink: /fr/privacy/
   <ul>
     <li><strong>Signaux Bluetooth.</strong> Podbalk reçoit les signaux des appareils Apple à proximité et n’utilise que ceux des AirPods. Le reste est aussitôt ignoré et n’est pas conservé. Quand la fenêtre est ouverte, Podbalk écoute en continu. En arrière-plan, il écoute environ 8 secondes par demi-minute. Si <strong>Pause au retrait</strong> est activé, Podbalk écoute aussi en continu tant que de la musique est lue sur vos AirPods ou qu’il attend de la reprendre.</li>
     <li><strong>Modèles associés.</strong> Podbalk lit dans le registre de Windows quels numéros de modèle Apple sont associés à votre PC. Il peut ainsi ignorer les AirPods d’un autre modèle. Ces numéros restent uniquement en mémoire vive.</li>
-    <li><strong>AirPods associés.</strong> Pour <strong>Pause au retrait</strong>, Podbalk lit aussi dans le registre le numéro d’appareil (ContainerID) de vos AirPods associés. Il voit ainsi si vos AirPods sont la sortie audio de Windows. Ce numéro reste uniquement en mémoire vive. Les clés de registre qui contiennent ce numéro portent l’adresse Bluetooth dans leur nom. Podbalk n’utilise pas et n’enregistre pas cette adresse.</li>
+    <li><strong>AirPods associés.</strong> Pour <strong>Pause au retrait</strong>, Podbalk lit aussi dans le registre le numéro d’appareil (ContainerID) de vos AirPods associés. Il voit ainsi si vos AirPods sont la sortie audio de Windows. Ce numéro reste uniquement en mémoire vive. Les clés de registre qui contiennent ce numéro portent l’adresse Bluetooth dans leur nom. Podbalk n’utilise pas et n’enregistre pas l’adresse contenue dans ces noms.</li>
+    <li><strong>Clé de vos AirPods.</strong> Si vous choisissez un <a href="#sleutel">fichier de clé</a>, Podbalk lit les deux clés qu’il contient. Podbalk s’en sert pour vérifier l’adresse Bluetooth dans les signaux reçus d’AirPods et pour déchiffrer la batterie de vos propres AirPods. Cette adresse reste uniquement en mémoire vive et n’est pas enregistrée.</li>
     <li><strong>Clair ou sombre.</strong> Podbalk lit si Windows utilise le mode clair ou sombre, pour les couleurs de l’icône et de la fenêtre.</li>
   </ul>
 
   <h3>Pause au retrait</h3>
-  <p>À partir de la version 1.1.0, Podbalk peut mettre votre musique en pause quand vous retirez un AirPod et la reprendre si vous le remettez dans les dix minutes. Cette fonction est activée par défaut. Vous la désactivez avec la case en bas de la fenêtre.</p>
+  <p>À partir de la version 1.1.0, Podbalk peut mettre votre musique en pause quand vous retirez un AirPod et la reprendre si vous le remettez dans les dix minutes. Cette fonction est activée par défaut. Vous la désactivez avec la case dans la fenêtre.</p>
   <p>Pour cela, Podbalk demande à Windows quels lecteurs multimédias existent et s’ils sont en lecture, puis les met en pause ou les relance. Podbalk ne demande ni titre, ni artiste, ni nom du lecteur et n’enregistre rien à ce sujet.</p>
 
   <h3>Quelles données sont enregistrées</h3>
   <table>
     <thead><tr><th scope="col">Emplacement</th><th scope="col">Contenu</th><th scope="col">Durée</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Contenu">Le dernier relevé : code du modèle, batterie gauche, droite et boîtier, s’ils sont en charge, si les AirPods sont dans les oreilles, force du signal, ce que font les AirPods (par exemple lecture audio ou appel), si le couvercle du boîtier est ouvert, ainsi que l’heure du dernier relevé et de la mesure du boîtier</td><td data-label="Durée">Un nouveau relevé remplace le précédent. Le fichier reste en place jusqu’à ce que vous le supprimiez.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Contenu">Le dernier relevé : code du modèle, batterie gauche, droite et boîtier, s’ils sont en charge, si les AirPods sont dans les oreilles, si la batterie a été mesurée à 1 % près ou par paliers de 10 %, force du signal, ce que font les AirPods (par exemple lecture audio ou appel), si le couvercle du boîtier est ouvert, ainsi que l’heure du dernier relevé et de la mesure du boîtier</td><td data-label="Durée">Un nouveau relevé remplace le précédent. Le fichier reste en place jusqu’à ce que vous le supprimiez.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\sleutel.dat</code>, seulement si vous choisissez un fichier de clé</th><td data-label="Contenu">Les deux clés de vos AirPods, chiffrées pour votre utilisateur Windows (DPAPI)</td><td data-label="Durée">Jusqu’à ce que vous cliquiez sur <strong>Supprimer</strong> à côté de <strong>Batterie par pas de 1 %</strong> dans la fenêtre, ou que vous supprimiez le dossier</td></tr>
       <tr><th scope="row">Registre de votre compte utilisateur, uniquement si <strong>Démarrer avec Windows</strong> est activé</th><td data-label="Contenu">L’emplacement du programme sur votre PC. Votre nom d’utilisateur peut y figurer.</td><td data-label="Durée">Jusqu’à ce que vous désactiviez <strong>Démarrer avec Windows</strong></td></tr>
       <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Podbalk</code> dans le registre, seulement si vous modifiez <strong>Pause au retrait</strong></th><td data-label="Contenu">Si <strong>Pause au retrait</strong> est activé (<code>EarPause</code>)</td><td data-label="Durée">Jusqu’à ce que vous supprimiez la clé</td></tr>
       <tr><th scope="row"><code>%TEMP%\.net</code></th><td data-label="Contenu">Des éléments du programme lui-même, décompressés au démarrage. Ils ne contiennent aucune donnée sur vous ou vos AirPods.</td><td data-label="Durée">Jusqu’à ce que vous ou Windows les supprimiez</td></tr>
@@ -160,12 +167,13 @@ permalink: /fr/privacy/
 
   <h3>Les AirPods d’autres personnes</h3>
   <p>Podbalk utilise le signal le plus fort et ignore les signaux faibles. Si le signal des AirPods d’une autre personne est le plus fort, ce relevé peut être conservé sur votre PC comme dernier relevé. Cela n’arrive pas si ces AirPods sont d’un autre modèle que ceux associés à votre PC. Podbalk n’enregistre pas de quel appareil venait le signal.</p>
+  <p>Avec la clé, Podbalk reconnaît vos propres AirPods. Les autres AirPods ne comptent alors pas tant que Podbalk a capté les vôtres au cours des dix dernières minutes.</p>
 
   <h3>Vérification par Windows</h3>
   <p>Windows peut faire vérifier par Microsoft un programme téléchargé. Microsoft traite alors des données selon la <a href="https://privacy.microsoft.com/fr-fr/privacystatement">déclaration de confidentialité de Microsoft</a>.</p>
 
   <h3>Suppression</h3>
-  <p>Désactivez <strong>Démarrer avec Windows</strong> et quittez Podbalk depuis le menu de l’icône. Supprimez ensuite le programme et le dossier <code>%LOCALAPPDATA%\Podbalk</code>. Si vous avez déjà modifié <strong>Pause au retrait</strong>, supprimez aussi la clé <code>HKEY_CURRENT_USER\Software\Podbalk</code> avec l’Éditeur du Registre. Dans <code>%TEMP%\.net</code>, vous pouvez aussi retirer le dossier dont le nom commence par <code>podbalk</code>.</p>
+  <p>Désactivez <strong>Démarrer avec Windows</strong> et quittez Podbalk depuis le menu de l’icône. Supprimez ensuite le programme et le dossier <code>%LOCALAPPDATA%\Podbalk</code>. La clé de vos AirPods est alors supprimée aussi. Si vous avez encore le fichier de clé venant d’Ubuntu, supprimez-le également. Si vous avez déjà modifié <strong>Pause au retrait</strong>, supprimez aussi la clé <code>HKEY_CURRENT_USER\Software\Podbalk</code> avec l’Éditeur du Registre. Dans <code>%TEMP%\.net</code>, vous pouvez aussi retirer le dossier dont le nom commence par <code>podbalk</code>.</p>
 
   <h2 id="koppelingen">Liens dans les applications</h2>
   <p>À partir d’Android 0.5.0 et d’Ubuntu 1.3.0, et dans toutes les versions pour Windows, Podbalk comporte un écran « À propos de Podbalk ». Il contient des liens vers ce site, cette politique de confidentialité et la page des tickets sur GitHub. Sur Ubuntu et Windows, il y a aussi un lien vers LibrePods.</p>
@@ -208,7 +216,7 @@ permalink: /fr/privacy/
   <p>Podbalk ne vend ni ne partage aucune donnée. Seulement si vous vous <a href="#testers">inscrivez au test</a>, l’éditeur transmet votre adresse e-mail à Google. L’application n’a ni compte, ni publicité, ni outil d’analyse, ni achats. Aucun profil n’est établi et il n’y a pas de prise de décision automatisée.</p>
 
   <h2 id="beveiliging">Sécurité</h2>
-  <p>Sur Android, le système protège l’espace de stockage de l’application contre les autres applications. Sur Ubuntu, les fichiers se trouvent dans votre dossier personnel. Sur Windows, le fichier se trouve dans le dossier de votre compte utilisateur. Podbalk ne chiffre pas les fichiers séparément. Comme Podbalk n’envoie rien à l’éditeur, aucune donnée de l’application ne se trouve sur un serveur de l’éditeur.</p>
+  <p>Sur Android, le système protège l’espace de stockage de l’application contre les autres applications. Sur Ubuntu, les fichiers se trouvent dans votre dossier personnel. Sur Windows, les fichiers se trouvent dans le dossier de votre compte utilisateur. Le fichier contenant la clé de vos AirPods y est chiffré pour votre compte. Podbalk ne chiffre pas séparément les autres fichiers, ni le fichier de clé que vous enregistrez sur Ubuntu. Comme Podbalk n’envoie rien à l’éditeur, aucune donnée de l’application ne se trouve sur un serveur de l’éditeur.</p>
 
   <h2 id="kinderen">Enfants</h2>
   <p>Podbalk est un outil général qui ne s’adresse pas spécialement aux enfants. L’éditeur ne reçoit de données de personne par l’application, donc pas non plus d’enfants.</p>
@@ -223,6 +231,7 @@ permalink: /fr/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Modification</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 12 : Podbalk 1.2.0 pour Windows et 1.4.0 pour Ubuntu, avec une clé pour la batterie à 1 % près</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 11 : Podbalk 1.1.0 pour Windows, avec pause au retrait, activité et couvercle</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 10 : ajout de Podbalk pour Windows 11</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 9 : inscription au test de l’application Android</td></tr>

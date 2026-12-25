@@ -8,13 +8,13 @@ permalink: /privacy/
 ---
 <article class="container reading">
   <h1>Privacyverklaring</h1>
-  <p class="dim">Versie 11, geldig vanaf <time datetime="2026-12-25">25 december 2026</time></p>
+  <p class="dim">Versie 12, geldig vanaf <time datetime="2026-12-25">25 december 2026</time></p>
 
   <div class="summary">
     <p><strong>In het kort</strong></p>
     <ul>
       <li>Podbalk stuurt geen gegevens naar de maker of naar anderen.</li>
-      <li>Podbalk bewaart de laatste stand van je AirPods en de geleerde batterijduur op je eigen apparaat. Op Ubuntu komen daar één instelling en het Bluetooth-adres van je AirPods bij. Op Windows bewaart Podbalk alleen de laatste stand en je instellingen.</li>
+      <li>Podbalk bewaart de laatste stand van je AirPods en de geleerde batterijduur op je eigen apparaat. Op Ubuntu komen daar één instelling en het Bluetooth-adres van je AirPods bij. Op Windows bewaart Podbalk de laatste stand, je instellingen en, als je die instelt, de sleutel van je AirPods.</li>
       <li>Je hebt geen account nodig. Er is geen reclame en de app bevat geen analytics.</li>
       <li>De Android-apps gebruiken je locatie niet.</li>
       <li>Deze website telt paginaweergaven zonder cookies.</li>
@@ -127,11 +127,16 @@ permalink: /privacy/
     <li>Voor pauzeren bij uitdoen en het leren van de batterijduur vraagt Podbalk aan mediaspelers of ze afspelen. Podbalk vraagt niet wat je luistert.</li>
     <li>Bij gespreksdetectie past Podbalk het volume van je AirPods tijdelijk aan. De AirPods geven alleen door dat je praat. Podbalk gebruikt de microfoon niet.</li>
     <li>De dienst schrijft technische meldingen, zoals ‘verbonden’ of een fout bij het verbinden, naar het logboek van je systeem. Je systeem bepaalt hoe lang die blijven staan.</li>
-    <li>De status is via de lokale sessiebus (D-Bus) beschikbaar voor de widget en het app-venster. Andere programma’s in jouw gebruikerssessie kunnen die ook opvragen.</li>
+    <li>De status is via de lokale sessiebus (D-Bus) beschikbaar voor de widget en het app-venster. Andere programma’s in jouw gebruikerssessie kunnen die ook opvragen. Zolang je AirPods verbonden zijn, geldt dat vanaf versie 1.4.0 ook voor <a href="#sleutel">de sleutels</a>.</li>
   </ul>
 
+  <h3 id="sleutel">Sleutel voor Windows opslaan</h3>
+  <p>Vanaf versie 1.4.0 kun je op Ubuntu een sleutelbestand opslaan. Daarmee toont Podbalk op Windows de batterij per 1%. Podbalk vraagt de sleutels alleen bij je verbonden AirPods op als je <strong>Sleutel voor Windows opslaan</strong> kiest en dat bevestigt. Podbalk bewaart ze zelf niet. Ze komen alleen in het bestand dat jij opslaat.</p>
+  <p>Het bestand bevat twee sleutels. De ene herkent het wisselende Bluetooth-adres van je AirPods, de andere ontsleutelt de batterij in hun signaal. Het bestand is niet versleuteld. Alleen je eigen gebruiker mag het lezen, maar op een usb-stick werkt die beperking vaak niet.</p>
+  <p class="notice"><strong>Deel het sleutelbestand met niemand.</strong> Wie het heeft, kan je AirPods in de buurt herkennen en hun batterij aflezen. Verwijder het op beide computers als je het hebt overgezet.</p>
+
   <h3>Wissen</h3>
-  <p>Als je Podbalk verwijdert, blijven de twee bestanden staan. Verwijder daarna zelf de mappen <code>~/.config/podbalk</code> en <code>~/.local/state/podbalk</code>.</p>
+  <p>Als je Podbalk verwijdert, blijven de twee bestanden staan. Verwijder daarna zelf de mappen <code>~/.config/podbalk</code> en <code>~/.local/state/podbalk</code>. Heb je een sleutelbestand opgeslagen, verwijder dat dan ook zelf.</p>
 
   <h2 id="windows">Windows</h2>
   <p>Op Windows 11 is Podbalk één programma met een pictogram bij de klok. Het maakt geen verbinding met je AirPods, maar luistert naar het korte Bluetooth-signaal dat ze zelf uitzenden. Podbalk maakt zelf geen internetverbinding.</p>
@@ -140,19 +145,21 @@ permalink: /privacy/
   <ul>
     <li><strong>Bluetooth-signalen.</strong> Podbalk ontvangt signalen van Apple-apparaten in de buurt en gebruikt alleen die van AirPods. De rest wordt meteen genegeerd en niet bewaard. Met het venster open luistert Podbalk doorlopend, op de achtergrond ongeveer 8 seconden per halve minuut. Staat <strong>Pauzeren bij uitdoen</strong> aan, dan luistert Podbalk ook doorlopend zolang er muziek op je AirPods speelt of Podbalk wacht om die te hervatten.</li>
     <li><strong>Gekoppelde modellen.</strong> Podbalk leest in het Windows-register welke modelnummers van Apple aan je pc zijn gekoppeld. Zo negeert het AirPods van een ander model. Deze modelnummers blijven alleen in het werkgeheugen.</li>
-    <li><strong>Gekoppelde AirPods.</strong> Voor <strong>Pauzeren bij uitdoen</strong> leest Podbalk in het register ook het apparaatnummer (ContainerID) van je gekoppelde AirPods. Zo ziet het of je AirPods de geluidsuitgang van Windows zijn. Het nummer blijft alleen in het werkgeheugen. De registersleutels waar dit nummer in staat, hebben het Bluetooth-adres in hun naam. Podbalk gebruikt en bewaart dat adres niet.</li>
+    <li><strong>Gekoppelde AirPods.</strong> Voor <strong>Pauzeren bij uitdoen</strong> leest Podbalk in het register ook het apparaatnummer (ContainerID) van je gekoppelde AirPods. Zo ziet het of je AirPods de geluidsuitgang van Windows zijn. Het nummer blijft alleen in het werkgeheugen. De registersleutels waar dit nummer in staat, hebben het Bluetooth-adres in hun naam. Podbalk gebruikt en bewaart het adres uit die namen niet.</li>
+    <li><strong>Sleutel van je AirPods.</strong> Kies je een <a href="#sleutel">sleutelbestand</a>, dan leest Podbalk de twee sleutels daarin. Podbalk vergelijkt daarmee het Bluetooth-adres in ontvangen signalen van AirPods en ontsleutelt de batterij van je eigen AirPods. Dat adres blijft alleen in het werkgeheugen en wordt niet bewaard.</li>
     <li><strong>Licht of donker.</strong> Podbalk leest of Windows de lichte of donkere modus gebruikt, voor de kleuren van het pictogram en het venster.</li>
   </ul>
 
   <h3>Pauzeren bij uitdoen</h3>
-  <p>Vanaf versie 1.1.0 kan Podbalk je muziek pauzeren als je een oortje uitdoet, en laten verdergaan als je het binnen tien minuten weer indoet. Dit staat standaard aan. Je zet het uit met het vakje onder in het venster.</p>
+  <p>Vanaf versie 1.1.0 kan Podbalk je muziek pauzeren als je een oortje uitdoet, en laten verdergaan als je het binnen tien minuten weer indoet. Dit staat standaard aan. Je zet het uit met het vakje in het venster.</p>
   <p>Podbalk vraagt daarvoor aan Windows welke mediaspelers er zijn en of ze afspelen, en pauzeert of hervat ze. Podbalk vraagt geen titel, artiest of naam van de speler op en bewaart hier niets over.</p>
 
   <h3>Welke gegevens worden opgeslagen</h3>
   <table>
     <thead><tr><th scope="col">Plek</th><th scope="col">Inhoud</th><th scope="col">Hoe lang</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Inhoud">De laatste stand: modelcode, batterij van links, rechts en doosje, of ze opladen, of de oortjes in zijn, signaalsterkte, wat de AirPods doen (bijvoorbeeld geluid afspelen of een gesprek), of het deksel van het doosje open is, en het tijdstip van de laatste stand en van de doosjesmeting</td><td data-label="Hoe lang">Een nieuwe stand vervangt de vorige. Het bestand blijft staan tot jij het wist.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Inhoud">De laatste stand: modelcode, batterij van links, rechts en doosje, of ze opladen, of de oortjes in zijn, of de batterij per 1% of per 10% is gemeten, signaalsterkte, wat de AirPods doen (bijvoorbeeld geluid afspelen of een gesprek), of het deksel van het doosje open is, en het tijdstip van de laatste stand en van de doosjesmeting</td><td data-label="Hoe lang">Een nieuwe stand vervangt de vorige. Het bestand blijft staan tot jij het wist.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\sleutel.dat</code>, alleen als je een sleutelbestand kiest</th><td data-label="Inhoud">De twee sleutels van je AirPods, versleuteld voor jouw Windows-gebruiker (DPAPI)</td><td data-label="Hoe lang">Tot je in het venster bij <strong>Batterij per 1%</strong> op <strong>Verwijderen</strong> klikt of de map wist</td></tr>
       <tr><th scope="row">Register van je gebruikersaccount, alleen als <strong>Starten met Windows</strong> aan staat</th><td data-label="Inhoud">De plek van het programma op je pc. Daar kan je gebruikersnaam in staan.</td><td data-label="Hoe lang">Tot je <strong>Starten met Windows</strong> uitzet</td></tr>
       <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Podbalk</code> in het register, pas als je <strong>Pauzeren bij uitdoen</strong> wijzigt</th><td data-label="Inhoud">Of <strong>Pauzeren bij uitdoen</strong> aan staat (<code>EarPause</code>)</td><td data-label="Hoe lang">Tot jij de sleutel verwijdert</td></tr>
       <tr><th scope="row"><code>%TEMP%\.net</code></th><td data-label="Inhoud">Onderdelen van het programma zelf, die bij het starten worden uitgepakt. Er staan geen gegevens over jou of je AirPods in.</td><td data-label="Hoe lang">Tot jij of Windows ze opruimt</td></tr>
@@ -162,12 +169,13 @@ permalink: /privacy/
 
   <h3>AirPods van anderen</h3>
   <p>Podbalk gebruikt het sterkste signaal en slaat zwakke signalen over. Is het signaal van AirPods van iemand anders het sterkst, dan kan die stand als laatste stand op je pc worden bewaard. Dat gebeurt niet als die AirPods een ander model zijn dan de AirPods die aan je pc zijn gekoppeld. Podbalk bewaart niet van welk apparaat het signaal kwam.</p>
+  <p>Met de sleutel herkent Podbalk je eigen AirPods. Andere AirPods tellen dan niet mee zolang Podbalk die van jou in de afgelopen tien minuten heeft opgevangen.</p>
 
   <h3>Controle door Windows</h3>
   <p>Windows kan een gedownload programma laten controleren door Microsoft. Microsoft verwerkt daarbij gegevens volgens de <a href="https://privacy.microsoft.com/nl-nl/privacystatement">privacyverklaring van Microsoft</a>.</p>
 
   <h3>Wissen</h3>
-  <p>Zet <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
+  <p>Zet <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Daarmee is ook de sleutel van je AirPods weg. Heb je het sleutelbestand uit Ubuntu nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
 
   <h2 id="koppelingen">Koppelingen in de apps</h2>
   <p>Vanaf Android 0.5.0 en Ubuntu 1.3.0, en in elke versie voor Windows, heeft Podbalk een scherm Over Podbalk. Daarin staan koppelingen naar deze website, deze privacyverklaring en de meldingenpagina op GitHub. Op Ubuntu en Windows staat er ook een koppeling naar LibrePods.</p>
@@ -206,7 +214,7 @@ permalink: /privacy/
   <p>Podbalk verkoopt of deelt geen gegevens. Alleen als je je <a href="#testers">aanmeldt als tester</a>, geeft de maker je e-mailadres door aan Google. De app heeft geen account, geen reclame, geen analytics en geen aankopen. Er worden geen profielen gemaakt en er is geen geautomatiseerde besluitvorming.</p>
 
   <h2 id="beveiliging">Beveiliging</h2>
-  <p>Op Android schermt het systeem de opslag van de app af van andere apps. Op Ubuntu staan de bestanden in je eigen thuismap. Op Windows staat het bestand in de map van je eigen gebruikersaccount. Podbalk versleutelt de bestanden niet apart. Omdat Podbalk niets naar de maker stuurt, staan er ook geen gegevens uit de app op een server van de maker.</p>
+  <p>Op Android schermt het systeem de opslag van de app af van andere apps. Op Ubuntu staan de bestanden in je eigen thuismap. Op Windows staan de bestanden in de map van je eigen gebruikersaccount. Het bestand met de sleutel van je AirPods is daar versleuteld voor jouw account. De andere bestanden versleutelt Podbalk niet apart, ook niet het sleutelbestand dat je op Ubuntu opslaat. Omdat Podbalk niets naar de maker stuurt, staan er ook geen gegevens uit de app op een server van de maker.</p>
 
   <h2 id="kinderen">Kinderen</h2>
   <p>Podbalk is een algemeen hulpmiddel en richt zich niet speciaal op kinderen. De maker ontvangt van niemand gegevens via de app, dus ook niet van kinderen.</p>
@@ -221,6 +229,7 @@ permalink: /privacy/
   <table>
     <thead><tr><th scope="col">Datum</th><th scope="col">Wijziging</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 12: Podbalk 1.2.0 voor Windows en 1.4.0 voor Ubuntu, met een sleutel voor de batterij per 1%</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 11: Podbalk 1.1.0 voor Windows, met pauzeren bij uitdoen, activiteit en deksel</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 10: Podbalk voor Windows 11 toegevoegd</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 9: aanmelden als tester van de Android-app</td></tr>
