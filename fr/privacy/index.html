@@ -8,7 +8,7 @@ permalink: /fr/privacy/
 ---
 <article class="container reading">
   <h1>Politique de confidentialité</h1>
-  <p class="dim">Version 15, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
+  <p class="dim">Version 16, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
   <div class="summary">
   <p><strong>En bref</strong></p>
   <ul>
@@ -71,7 +71,7 @@ permalink: /fr/privacy/
 
   <h3>Données pendant la connexion directe</h3>
   <ul>
-    <li><strong>Connexion directe.</strong> L’application se connecte en Bluetooth à vos AirPods pour les commander et lire la batterie à 1 % près. Elle utilise pour cela une fonction cachée d’Android.</li>
+    <li><strong>Connexion directe.</strong> L’application se connecte en Bluetooth à vos AirPods pour les commander et lire la batterie à 1 % près. Elle utilise pour cela une fonction cachée d’Android. À partir de la version 0.7.1, l’application demande d’abord à Android si vos AirPods sont connectés à votre téléphone pour le son ou les appels. Android signale aussi quand cela change et quand le Bluetooth est activé ou désactivé. Si votre téléphone n’utilise plus les AirPods, l’application ferme la connexion. Rien de cela n’est enregistré et aucune autorisation supplémentaire n’est nécessaire.</li>
     <li><strong>Données de l’appareil.</strong> Les AirPods transmettent alors aussi leur numéro de modèle, la version du firmware et leurs numéros de série. L’application les affiche et ne les garde qu’en mémoire vive, tant que la connexion existe. Ils ne sont pas enregistrés.</li>
     <li><strong>Détection des conversations.</strong> Les AirPods détectent eux-mêmes que vous parlez et ne signalent que cela. Podbalk n’utilise pas le micro et ne reçoit aucun son.</li>
     <li><strong>Apprentissage de votre utilisation.</strong> À partir de la version 0.5.0, l’application apprend combien de temps dure une charge complète avec les AirPods 5 à boîtier de charge sans fil. Pendant qu’elle établit ou maintient la connexion directe à vos AirPods, elle vérifie pour cela si un média, un jeu ou un son de type inconnu est en cours de lecture. Android indique seulement qu’un son est lu et de quel type il s’agit, pas de quelle application il vient. Podbalk n’entend pas et n’enregistre pas le son, et n’enregistre pas quand vous écoutez. Aucune autorisation supplémentaire n’est nécessaire.</li>
@@ -254,6 +254,7 @@ permalink: /fr/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Modification</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 16 : Podbalk 0.7.1 pour Android, qui libère vos AirPods quand votre téléphone ne les utilise plus</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 15 : Podbalk 1.3.0 pour Windows, avec un pilote expérimental</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 14 : Podbalk 0.7.0 pour Android, avec pause au retrait</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 13 : Podbalk 0.6.0 pour Android peut enregistrer la clé pour Windows</td></tr>
