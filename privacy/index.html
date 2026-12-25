@@ -8,7 +8,7 @@ permalink: /privacy/
 ---
 <article class="container reading">
   <h1>Privacyverklaring</h1>
-  <p class="dim">Versie 14, geldig vanaf <time datetime="2026-12-25">25 december 2026</time></p>
+  <p class="dim">Versie 15, geldig vanaf <time datetime="2026-12-25">25 december 2026</time></p>
 
   <div class="summary">
     <p><strong>In het kort</strong></p>
@@ -148,7 +148,7 @@ permalink: /privacy/
   <p>Als je Podbalk verwijdert, blijven de twee bestanden staan. Verwijder daarna zelf de mappen <code>~/.config/podbalk</code> en <code>~/.local/state/podbalk</code>. Heb je een sleutelbestand opgeslagen, verwijder dat dan ook zelf.</p>
 
   <h2 id="windows">Windows</h2>
-  <p>Op Windows 11 is Podbalk één programma met een pictogram bij de klok. Het maakt geen verbinding met je AirPods, maar luistert naar het korte Bluetooth-signaal dat ze zelf uitzenden. Podbalk maakt zelf geen internetverbinding.</p>
+  <p>Op Windows 11 is Podbalk één programma met een pictogram bij de klok. Zonder de <a href="#driver">experimentele driver</a> maakt het geen verbinding met je AirPods, maar luistert het naar het korte Bluetooth-signaal dat ze zelf uitzenden. Podbalk maakt zelf geen internetverbinding.</p>
 
   <h3>Wat Podbalk ontvangt en leest</h3>
   <ul>
@@ -163,12 +163,26 @@ permalink: /privacy/
   <p>Vanaf versie 1.1.0 kan Podbalk je muziek pauzeren als je een oortje uitdoet, en laten verdergaan als je het binnen tien minuten weer indoet. Dit staat standaard aan. Je zet het uit met het vakje in het venster.</p>
   <p>Podbalk vraagt daarvoor aan Windows welke mediaspelers er zijn en of ze afspelen, en pauzeert of hervat ze. Podbalk vraagt geen titel, artiest of naam van de speler op en bewaart hier niets over.</p>
 
+  <h3 id="driver">Experimentele driver</h3>
+  <p>Vanaf versie 1.3.0 zit in Podbalk een experimentele driver. Die staat pas op je pc als je hem zelf installeert. Zonder driver geldt dit deel niet voor jou.</p>
+  <ul>
+    <li><strong>Wat de driver doet.</strong> Hij geeft berichten door tussen de app en je AirPods. Hij bewaart niets en gebruikt geen internet. De verbinding komt er alleen als je AirPods al met je pc verbonden zijn.</li>
+    <li><strong>Wat de app dan leest.</strong> Batterij, geluidsmodus, instellingen, of de oortjes in zijn, het modelnummer, de firmware en de serienummers. De app toont de serienummers, houdt ze alleen in het werkgeheugen zolang de verbinding bestaat en slaat ze niet op.</li>
+    <li><strong>Bluetooth-adres.</strong> De app leest het adres van je gekoppelde AirPods uit de naam die Windows aan de verbinding geeft. Zo ziet hij of ze met je pc verbonden zijn. Het adres blijft in het werkgeheugen en wordt niet bewaard.</li>
+    <li><strong>Gespreksdetectie.</strong> De AirPods melden alleen of je praat of niet. Podbalk gebruikt de microfoon niet en ontvangt geen geluid. Gaat het geluid naar je AirPods, dan zet de app het volume van die geluidsuitgang lager zolang je praat.</li>
+    <li><strong>Leren van je verbruik.</strong> De app leert per geluidsmodus hoelang een volle lading meegaat. Daarvoor vraagt hij aan Windows of er iets speelt en of het geluid naar je AirPods gaat, ook als <strong>Pauzeren bij uitdoen</strong> uit staat. Podbalk bewaart niet wanneer je luistert.</li>
+    <li><strong>Sleutel ophalen.</strong> De app vraagt de sleutels pas bij je AirPods op als je bij <strong>Batterij per 1%</strong> op <strong>Ophalen</strong> klikt. Hij bewaart ze versleuteld, net als sleutels uit een bestand.</li>
+    <li><strong>Andere programma's.</strong> Elk programma dat op je pc draait terwijl je bent aangemeld, kan de driver gebruiken als Podbalk dat niet doet. Zo'n programma kan dan dezelfde gegevens bij je AirPods opvragen, ook de serienummers en de sleutels.</li>
+  </ul>
+  <p>De installatie zet de driver in Windows. Ze zet ook het testcertificaat van Podbalk (<code>Podbalk TEST</code>) in twee certificaatwinkels van de computer: die voor vertrouwde basiscertificaten en die voor vertrouwde uitgevers. Windows vertrouwt daardoor alles wat met dat certificaat is ondertekend. Dit geldt voor alle gebruikers van de pc.</p>
+  <p>Je verwijdert de driver en het certificaat in de app, met <strong>Geluidsmodi op Windows (experimenteel)</strong> en daarna <strong>Driver verwijderen</strong>. Verwijder je alleen het programma, dan blijven ze staan. Hoe je de beveiliging van Windows weer aanzet, lees je op de <a href="{{ '/downloads/' | relative_url }}#driver">downloadpagina</a>.</p>
+
   <h3>Welke gegevens worden opgeslagen</h3>
   <table>
     <thead><tr><th scope="col">Plek</th><th scope="col">Inhoud</th><th scope="col">Hoe lang</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Inhoud">De laatste stand: modelcode, batterij van links, rechts en doosje, of ze opladen, of de oortjes in zijn, of de batterij per 1% of per 10% is gemeten, signaalsterkte, wat de AirPods doen (bijvoorbeeld geluid afspelen of een gesprek), of het deksel van het doosje open is, en het tijdstip van de laatste stand en van de doosjesmeting</td><td data-label="Hoe lang">Een nieuwe stand vervangt de vorige. Het bestand blijft staan tot jij het wist.</td></tr>
-      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\sleutel.dat</code>, alleen als je een sleutelbestand kiest</th><td data-label="Inhoud">De twee sleutels van je AirPods, versleuteld voor jouw Windows-gebruiker (DPAPI)</td><td data-label="Hoe lang">Tot je in het venster bij <strong>Batterij per 1%</strong> op <strong>Verwijderen</strong> klikt of de map wist</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Inhoud">De laatste stand: modelcode, batterij van links, rechts en doosje, of ze opladen, of de oortjes in zijn, of de batterij per 1% of per 10% is gemeten, signaalsterkte, wat de AirPods doen (bijvoorbeeld geluid afspelen of een gesprek), of het deksel van het doosje open is, het tijdstip van de laatste stand en van de doosjesmeting, en alleen met de experimentele driver de geleerde batterijduur per geluidsmodus</td><td data-label="Hoe lang">Een nieuwe stand vervangt de vorige. Het bestand blijft staan tot jij het wist.</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\sleutel.dat</code>, alleen als je een sleutelbestand kiest of de sleutel ophaalt</th><td data-label="Inhoud">De twee sleutels van je AirPods, versleuteld voor jouw Windows-gebruiker (DPAPI)</td><td data-label="Hoe lang">Tot je in het venster bij <strong>Batterij per 1%</strong> op <strong>Verwijderen</strong> klikt of de map wist</td></tr>
       <tr><th scope="row">Register van je gebruikersaccount, alleen als <strong>Starten met Windows</strong> aan staat</th><td data-label="Inhoud">De plek van het programma op je pc. Daar kan je gebruikersnaam in staan.</td><td data-label="Hoe lang">Tot je <strong>Starten met Windows</strong> uitzet</td></tr>
       <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Podbalk</code> in het register, pas als je <strong>Pauzeren bij uitdoen</strong> wijzigt</th><td data-label="Inhoud">Of <strong>Pauzeren bij uitdoen</strong> aan staat (<code>EarPause</code>)</td><td data-label="Hoe lang">Tot jij de sleutel verwijdert</td></tr>
       <tr><th scope="row"><code>%TEMP%\.net</code></th><td data-label="Inhoud">Onderdelen van het programma zelf, die bij het starten worden uitgepakt. Er staan geen gegevens over jou of je AirPods in.</td><td data-label="Hoe lang">Tot jij of Windows ze opruimt</td></tr>
@@ -184,7 +198,7 @@ permalink: /privacy/
   <p>Windows kan een gedownload programma laten controleren door Microsoft. Microsoft verwerkt daarbij gegevens volgens de <a href="https://privacy.microsoft.com/nl-nl/privacystatement">privacyverklaring van Microsoft</a>.</p>
 
   <h3>Wissen</h3>
-  <p>Zet <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Daarmee is ook de sleutel van je AirPods weg. Heb je het opgeslagen sleutelbestand nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
+  <p>Heb je de <a href="#driver">experimentele driver</a> geïnstalleerd, verwijder die dan eerst in de app. Zet daarna <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Daarmee is ook de sleutel van je AirPods weg. Heb je het opgeslagen sleutelbestand nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
 
   <h2 id="koppelingen">Koppelingen in de apps</h2>
   <p>Vanaf Android 0.5.0 en Ubuntu 1.3.0, en in elke versie voor Windows, heeft Podbalk een scherm Over Podbalk. Daarin staan koppelingen naar deze website, deze privacyverklaring en de meldingenpagina op GitHub. Op Ubuntu en Windows staat er ook een koppeling naar LibrePods.</p>
@@ -223,7 +237,7 @@ permalink: /privacy/
   <p>Podbalk verkoopt of deelt geen gegevens. Alleen als je je <a href="#testers">aanmeldt als tester</a>, geeft de maker je e-mailadres door aan Google. De app heeft geen account, geen reclame, geen analytics en geen aankopen. Er worden geen profielen gemaakt en er is geen geautomatiseerde besluitvorming.</p>
 
   <h2 id="beveiliging">Beveiliging</h2>
-  <p>Op Android schermt het systeem de opslag van de app af van andere apps. Op Ubuntu staan de bestanden in je eigen thuismap. Op Windows staan de bestanden in de map van je eigen gebruikersaccount. Het bestand met de sleutel van je AirPods is daar versleuteld voor jouw account. De andere bestanden versleutelt Podbalk niet apart, ook niet het sleutelbestand dat je op Ubuntu of Android opslaat. Omdat Podbalk niets naar de maker stuurt, staan er ook geen gegevens uit de app op een server van de maker.</p>
+  <p>Op Android schermt het systeem de opslag van de app af van andere apps. Op Ubuntu staan de bestanden in je eigen thuismap. Op Windows staan de bestanden in de map van je eigen gebruikersaccount. Het bestand met de sleutel van je AirPods is daar versleuteld voor jouw account. De andere bestanden versleutelt Podbalk niet apart, ook niet het sleutelbestand dat je op Ubuntu of Android opslaat. Omdat Podbalk niets naar de maker stuurt, staan er ook geen gegevens uit de app op een server van de maker. De <a href="#driver">experimentele driver</a> voor Windows werkt alleen met Secure Boot uit en de testmodus aan. Je pc is dan minder goed beschermd tegen schadelijke software.</p>
 
   <h2 id="kinderen">Kinderen</h2>
   <p>Podbalk is een algemeen hulpmiddel en richt zich niet speciaal op kinderen. De maker ontvangt van niemand gegevens via de app, dus ook niet van kinderen.</p>
@@ -238,6 +252,7 @@ permalink: /privacy/
   <table>
     <thead><tr><th scope="col">Datum</th><th scope="col">Wijziging</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 15: Podbalk 1.3.0 voor Windows, met een experimentele driver</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 14: Podbalk 0.7.0 voor Android, met pauzeren bij uitdoen</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 13: Podbalk 0.6.0 voor Android kan de sleutel voor Windows opslaan</td></tr>
       <tr><th scope="row">25 december 2026</th><td data-label="Wijziging">Versie 12: Podbalk 1.2.0 voor Windows en 1.4.0 voor Ubuntu, met een sleutel voor de batterij per 1%</td></tr>
