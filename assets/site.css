@@ -74,6 +74,9 @@ code { color: inherit; overflow-wrap: anywhere; }
 .footer-row { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; }
 .footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: 0; margin: 0 auto 0 0; list-style: none; }
 .footer-links .nav-link { color: var(--bs-link-color); }
+.analytics-badge { display: inline-block; margin-top: 1.25rem; }
+.analytics-badge img { max-width: 100%; height: auto; }
+html:not([data-bs-theme=dark]) .dark-only, [data-bs-theme=dark] .light-only { display: none; }
 .kofi { display: inline-block; }
 .kofi img { display: block; width: 9.5rem; }
 
