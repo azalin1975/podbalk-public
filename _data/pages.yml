@@ -5,6 +5,8 @@
   url: { nl: "/functies/", en: "/en/features/", de: "/de/features/", fr: "/fr/features/", es: "/es/features/" }
 - key: downloads
   url: { nl: "/downloads/", en: "/en/downloads/", de: "/de/downloads/", fr: "/fr/downloads/", es: "/es/downloads/" }
+- key: changes
+  url: { nl: "/wijzigingen/", en: "/en/changes/", de: "/de/changes/", fr: "/fr/changes/", es: "/es/changes/" }
 - key: sources
   url: { nl: "/bronnen/", en: "/en/sources/", de: "/de/sources/", fr: "/fr/sources/", es: "/es/sources/" }
 - key: privacy

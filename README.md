@@ -7,6 +7,7 @@ De site is gemaakt met Jekyll en Bootstrap 5.3.8 en wordt door GitHub Pages gebo
 | Onderdeel | Plek |
 | --- | --- |
 | Functies | `functies/index.html` |
+| Wijzigingen per versie | `wijzigingen/index.html`, in de andere talen `changes/` |
 | Bronnen | `bronnen/index.html` |
 | Privacyverklaring | `privacy/index.html` |
 | Downloads | `downloads/index.html` |
@@ -26,10 +27,19 @@ Installatiebestanden horen in een GitHub-release en niet in git.
 Wijzig je iets aan de gegevensverwerking van de app of de site, pas dan ook de privacyverklaring en de datum
 daarin aan. Het adres `/privacy/` moet hetzelfde blijven, omdat Google Play ernaar verwijst.
 
+## Wijzigingen
+
+- Elke nieuwe versie van een app krijgt een stukje op de pagina Wijzigingen, in alle vijf de talen, tegelijk met de download.
+- Schrijf in gewone taal wat er nieuw of hersteld is voor de gebruiker, met de datum van de release in Nederlandse tijd.
+  Laat techniek, commits en wijzigingen aan de website weg. De nieuwste versie staat bovenaan.
+- Noem alleen versies die echt zijn uitgebracht. Google Play loopt niet gelijk met deze website.
+- De privacypagina bevat geen versienieuws. Bovenaan staat één zin over de laatste verandering voor de gegevens van de
+  lezer. Werk die bij als er andere gegevens worden gebruikt, samen met het versienummer en de datum.
+
 ## Laatst gewijzigd
 
-Elke pagina toont wanneer haar inhoud voor het laatst is gewijzigd, in Nederlandse tijd. Op de privacypagina's staat dat
-bovenaan bij het versienummer, op de andere pagina's in de footer. Het is de tijd per pagina, niet de bouwtijd van de site.
+Elke pagina toont wanneer haar inhoud voor het laatst is gewijzigd, in Nederlandse tijd. Op de privacypagina's en bij Wijzigingen
+staat dat bovenaan, op de andere pagina's in de footer. Het is de tijd per pagina, niet de bouwtijd van de site.
 
 - Inhoud is wat de bezoeker ziet: tekst, links, afbeeldingen, titel en omschrijving. Teksten en downloadgegevens uit `_data`
   tellen dus mee. Menu, footer, opmaak en deze regel zelf tellen niet mee.
