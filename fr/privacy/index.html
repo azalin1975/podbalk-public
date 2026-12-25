@@ -8,12 +8,12 @@ permalink: /fr/privacy/
 ---
 <article class="container reading">
   <h1>Politique de confidentialité</h1>
-  <p class="dim">Version 7, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
+  <p class="dim">Version 8, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
   <div class="summary">
   <p><strong>En bref</strong></p>
   <ul>
     <li>Podbalk n’envoie aucune donnée à son éditeur ni à d’autres.</li>
-    <li>Podbalk conserve le dernier relevé de vos AirPods sur votre propre appareil. Sur Ubuntu s’y ajoutent un réglage, l’autonomie apprise et l’adresse Bluetooth de vos AirPods.</li>
+    <li>Podbalk conserve le dernier relevé de vos AirPods et l’autonomie apprise sur votre propre appareil. Sur Ubuntu s’y ajoutent un réglage et l’adresse Bluetooth de vos AirPods.</li>
     <li>Vous n’avez pas besoin de compte. Il n’y a pas de publicité et l’application ne contient aucun outil d’analyse.</li>
     <li>Les applications Android n’utilisent pas votre position.</li>
     <li>Ce site compte les pages vues sans cookies.</li>
@@ -24,6 +24,7 @@ permalink: /fr/privacy/
       <li><a href="#wie">Qui est responsable</a></li>
       <li><a href="#android">Android</a></li>
       <li><a href="#ubuntu">Ubuntu</a></li>
+      <li><a href="#koppelingen">Liens dans les applications</a></li>
       <li><a href="#website">Ce site</a></li>
       <li><a href="#contact">Si vous prenez contact</a></li>
       <li><a href="#delen">Partage, publicité et profils</a></li>
@@ -60,16 +61,18 @@ permalink: /fr/privacy/
       <tr><th scope="row">Puissance du signal</th><td data-label="Utilité">Choisir le signal le plus proche et l’afficher dans l’application</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
       <tr><th scope="row">Heure du dernier relevé et de la dernière mesure du boîtier</th><td data-label="Utilité">Indiquer l’ancienneté d’un relevé</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
       <tr><th scope="row">Si la batterie a été mesurée à 1 % près ou par paliers de 10 %</th><td data-label="Utilité">Affichage dans l’application</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à un nouveau relevé ou jusqu’à ce que vous supprimiez les données</td></tr>
+      <tr><th scope="row">Autonomie apprise : le nombre d’heures par charge complète, pour chaque mode sonore (à partir de la version 0.5.0)</th><td data-label="Utilité">Mieux estimer le temps d’écoute</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à ce qu’une nouvelle mesure ajuste ce nombre ou que vous supprimiez les données</td></tr>
       <tr><th scope="row">Si l’autorisation des notifications vous a déjà été demandée</th><td data-label="Utilité">Ne pas la redemander sans cesse</td><td data-label="Où et combien de temps">Sur votre appareil, jusqu’à ce que vous supprimiez les données</td></tr>
     </tbody>
   </table>
-  <p>Podbalk ne conserve que le dernier relevé et ne constitue aucun historique. L’application n’enregistre ni l’adresse Bluetooth, ni le numéro de série, ni le nom de vos AirPods.</p>
+  <p>Podbalk ne conserve que le dernier relevé et l’autonomie apprise et ne constitue aucun historique. L’application n’enregistre ni l’adresse Bluetooth, ni le numéro de série, ni le nom de vos AirPods.</p>
 
   <h3>Données pendant la connexion directe</h3>
   <ul>
     <li><strong>Connexion directe.</strong> L’application se connecte en Bluetooth à vos AirPods pour les commander et lire la batterie à 1 % près. Elle utilise pour cela une fonction cachée d’Android.</li>
     <li><strong>Données de l’appareil.</strong> Les AirPods transmettent alors aussi leur numéro de modèle, la version du firmware et leurs numéros de série. L’application les affiche et ne les garde qu’en mémoire vive, tant que la connexion existe. Ils ne sont pas enregistrés.</li>
     <li><strong>Détection des conversations.</strong> Les AirPods détectent eux-mêmes que vous parlez et ne signalent que cela. Podbalk n’utilise pas le micro et ne reçoit aucun son.</li>
+    <li><strong>Apprentissage de votre utilisation.</strong> À partir de la version 0.5.0, l’application apprend combien de temps dure une charge complète avec les AirPods 5 à boîtier de charge sans fil. Pendant qu’elle établit ou maintient la connexion directe à vos AirPods, elle vérifie pour cela si un média, un jeu ou un son de type inconnu est en cours de lecture. Android indique seulement qu’un son est lu et de quel type il s’agit, pas de quelle application il vient. Podbalk n’entend pas et n’enregistre pas le son, et n’enregistre pas quand vous écoutez. Aucune autorisation supplémentaire n’est nécessaire.</li>
   </ul>
 
   <h3>Les AirPods d’autres personnes</h3>
@@ -127,6 +130,10 @@ permalink: /fr/privacy/
   <h3>Suppression</h3>
   <p>Si vous désinstallez Podbalk, les deux fichiers restent en place. Supprimez ensuite vous-même les dossiers <code>~/.config/podbalk</code> et <code>~/.local/state/podbalk</code>.</p>
 
+  <h2 id="koppelingen">Liens dans les applications</h2>
+  <p>À partir d’Android 0.5.0 et d’Ubuntu 1.3.0, Podbalk comporte un écran « À propos de Podbalk ». Il contient des liens vers ce site, cette politique de confidentialité et la page des tickets sur GitHub. Sur Ubuntu, il y a aussi un lien vers LibrePods.</p>
+  <p>Ils s’ouvrent dans votre navigateur, et seulement quand vous appuyez ou cliquez dessus. Podbalk ne transmet alors aucune donnée sur vous ou vos AirPods. La suite est décrite sous <a href="#website">Ce site</a> et <a href="#contact">Si vous prenez contact</a>.</p>
+
   <h2 id="website">Ce site</h2>
 
   <h3>Hébergement par GitHub Pages</h3>
@@ -175,6 +182,7 @@ permalink: /fr/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Modification</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 8 : Android apprend combien de temps dure une charge complète, et liens dans « À propos de Podbalk »</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 7 : une seule partie pour les deux applications Android, car celle de Google Play aura les mêmes fonctions</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 6 : badge Simple Analytics en bas de chaque page</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 5 : ajout d’une partie sur Podbalk volledig, l’application Android de ce site</td></tr>

@@ -8,12 +8,12 @@ permalink: /en/privacy/
 ---
 <article class="container reading">
   <h1>Privacy policy</h1>
-  <p class="dim">Version 7, effective from <time datetime="2026-12-25">25 December 2026</time></p>
+  <p class="dim">Version 8, effective from <time datetime="2026-12-25">25 December 2026</time></p>
   <div class="summary">
   <p><strong>In short</strong></p>
   <ul>
     <li>Podbalk does not send any data to the developer or to anyone else.</li>
-    <li>Podbalk keeps the latest reading from your AirPods on your own device. On Ubuntu it also keeps one setting, the learned battery life and the Bluetooth address of your AirPods.</li>
+    <li>Podbalk keeps the latest reading from your AirPods and the learned battery life on your own device. On Ubuntu it also keeps one setting and the Bluetooth address of your AirPods.</li>
     <li>You do not need an account. There are no ads and the app contains no analytics.</li>
     <li>The Android apps do not use your location.</li>
     <li>This website counts page views without cookies.</li>
@@ -24,6 +24,7 @@ permalink: /en/privacy/
       <li><a href="#wie">Who is responsible</a></li>
       <li><a href="#android">Android</a></li>
       <li><a href="#ubuntu">Ubuntu</a></li>
+      <li><a href="#koppelingen">Links in the apps</a></li>
       <li><a href="#website">This website</a></li>
       <li><a href="#contact">When you get in touch</a></li>
       <li><a href="#delen">Sharing, ads and profiling</a></li>
@@ -60,16 +61,18 @@ permalink: /en/privacy/
       <tr><th scope="row">Signal strength</th><td data-label="Purpose">Choosing the nearest signal and showing it in the app</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
       <tr><th scope="row">Time of the latest reading and of the last case measurement</th><td data-label="Purpose">Showing how old a reading is</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
       <tr><th scope="row">Whether the battery level was measured to the nearest 1% or in steps of 10%</th><td data-label="Purpose">Showing it in the app</td><td data-label="Where and how long">On your device, until a new reading or until you delete the data</td></tr>
+      <tr><th scope="row">Learned battery life: the number of hours per full charge, for each sound mode (from version 0.5.0)</th><td data-label="Purpose">Estimating the listening time better</td><td data-label="Where and how long">On your device, until a new measurement adjusts the number or you delete the data</td></tr>
       <tr><th scope="row">Whether you have already been asked for the notification permission</th><td data-label="Purpose">Not asking again and again</td><td data-label="Where and how long">On your device, until you delete the data</td></tr>
     </tbody>
   </table>
-  <p>Podbalk only keeps the latest reading and does not build up a history. The app does not store the Bluetooth address, serial number or name of your AirPods.</p>
+  <p>Podbalk only keeps the latest reading and the learned battery life and does not build up a history. The app does not store the Bluetooth address, serial number or name of your AirPods.</p>
 
   <h3>Data during the direct connection</h3>
   <ul>
     <li><strong>Direct connection.</strong> The app connects to your AirPods over Bluetooth to control them and read the battery level to the nearest 1%. It uses a hidden Android function for this.</li>
     <li><strong>Device details.</strong> The AirPods then also report their model number, firmware version and serial numbers. The app shows these and only keeps them in working memory for as long as the connection exists. They are not stored.</li>
     <li><strong>Conversation detection.</strong> The AirPods notice by themselves that you are talking and only report that. Podbalk does not use the microphone and receives no audio.</li>
+    <li><strong>Learning from your use.</strong> From version 0.5.0, the app learns how long a full charge lasts with AirPods 5 with a wireless charging case. While the app is setting up or has a direct connection to your AirPods, it checks whether media, a game or sound of an unknown type is playing. Android only reports that sound is playing and what type it is, not which app it comes from. Podbalk does not hear or store the sound and does not store when you listen. No extra permission is needed for this.</li>
   </ul>
 
   <h3>Other people’s AirPods</h3>
@@ -127,6 +130,10 @@ permalink: /en/privacy/
   <h3>Deletion</h3>
   <p>If you remove Podbalk, the two files stay in place. After removing it, delete the folders <code>~/.config/podbalk</code> and <code>~/.local/state/podbalk</code> yourself.</p>
 
+  <h2 id="koppelingen">Links in the apps</h2>
+  <p>From Android 0.5.0 and Ubuntu 1.3.0, Podbalk has an About Podbalk screen. It has links to this website, this privacy policy and the issues page on GitHub. On Ubuntu there is also a link to LibrePods.</p>
+  <p>They open in your browser, and only when you tap or click them. Podbalk does not send any data about you or your AirPods along. What happens next is described under <a href="#website">This website</a> and <a href="#contact">When you get in touch</a>.</p>
+
   <h2 id="website">This website</h2>
 
   <h3>Hosting on GitHub Pages</h3>
@@ -175,6 +182,7 @@ permalink: /en/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Change</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 8: Android learns how long a full charge lasts, and links in About Podbalk</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 7: one section for both Android apps, because the Google Play app is getting the same features</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 6: Simple Analytics badge at the bottom of every page</td></tr>
       <tr><th scope="row">25 December 2026</th><td data-label="Change">Version 5: section added about Podbalk volledig, the Android app on this website</td></tr>
