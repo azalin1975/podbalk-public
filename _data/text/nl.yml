@@ -28,8 +28,8 @@ home:
   battery_text: Je ziet links, rechts en het doosje apart. Groen betekent dat het onderdeel laadt, rood dat er 20% of minder over is.
   time: Geschatte luistertijd
   time_text: Weet of je de treinreis nog haalt. Op Ubuntu leert Podbalk van je eigen verbruik. Op Android zie je een schatting op basis van de opgave van Apple.
-  sound: Geluid bedienen op Ubuntu
-  sound_text: Kies ruisonderdrukking, transparantie, adaptief of uit. Laat je muziek pauzeren als je een oortje uitdoet.
+  sound: Geluid bedienen
+  sound_text: Kies ruisonderdrukking, transparantie, adaptief of uit. Dat kan op Ubuntu en met Podbalk volledig op Android. Op Ubuntu pauzeert je muziek ook als je een oortje uitdoet.
   look: Een kijkje in de app
   look_text: De schermafbeeldingen gebruiken voorbeeldgegevens.
   choose: Kies een voorbeeld
@@ -42,7 +42,7 @@ home:
   ex1_b: Dezelfde bediening zit in de widget in de bovenbalk. Die verschijnt zodra je AirPods verbonden zijn.
   alt2: De Android-app met batterijstanden, luistertijd, model en signaalsterkte
   ex2: De app op Android
-  ex2_a: Podbalk leest het Bluetooth-signaal dat AirPods zelf uitzenden. Dat signaal geeft de batterij door in stappen van 10%.
+  ex2_a: Je ziet hier de versie voor Google Play. Die leest het Bluetooth-signaal dat AirPods zelf uitzenden. Dat signaal geeft de batterij door in stappen van 10%.
   ex2_b: Je ziet ook of een oortje in je oor zit of laadt, en hoe lang geleden het doosje is gemeten.
   alt3: Widget van 4 bij 2 met drie ringen en het tijdstip van bijwerken
   alt4: Smalle widget van 3 bij 1 met drie percentages
@@ -50,7 +50,7 @@ home:
   ex3_a: Kies de grote widget van 4x2, met het tijdstip van de laatste stand, of de smalle van 3x1. Tik erop om de app te openen.
   ex3_b: Zolang je AirPods met je telefoon verbonden zijn, werkt Podbalk de widgets op de achtergrond bij.
   available: Beschikbaarheid
-  android_status: Binnenkort in Google Play.
+  android_status: Podbalk volledig is beschikbaar als APK. De versie voor Google Play volgt binnenkort.
   android_needs: Voor Android 12 of nieuwer, op een toestel met Bluetooth Low Energy.
   ubuntu_needs: Podbalk is gemaakt voor Ubuntu 25.04 of later, met GNOME 48, 49 of 50.
   faq: Goed om te weten
@@ -59,7 +59,7 @@ home:
   q2: Waarom zie ik geen stand van het doosje?
   a2: Het doosje geeft zijn stand alleen door als er een oortje in ligt. Leg er even een oortje in om te meten. Podbalk onthoudt daarna de laatste stand en laat zien hoe oud die is.
   q3: Waarom gaat de batterij op Android per 10%?
-  a3: Nauwkeuriger is het Bluetooth-signaal niet. Op Ubuntu maakt Podbalk zelf verbinding met de AirPods en krijgt het de stand per 1%.
+  a3: Nauwkeuriger is het Bluetooth-signaal niet. Op Ubuntu en in Podbalk volledig voor Android maakt Podbalk zelf verbinding met de AirPods en krijgt het de stand per 1%.
   q4: Verstuurt Podbalk gegevens?
   support: Podbalk steunen
   support_text: Podbalk begon als hulpmiddel voor eigen gebruik. Heb je er iets aan, dan kun je een bijdrage geven via Ko-fi. Dat is vrijwillig en je krijgt er geen extra functies voor.
@@ -67,5 +67,6 @@ home:
   features: Bekijk de functies
   ubuntu_status: Versie 1.1.0 is beschikbaar.
   ubuntu_link: Naar de download
-  a4: Nee. De Android-app voor Google Play vraagt geen internetrecht en de Ubuntu-versie maakt geen internetverbinding.
+  a4: Nee. De Android-apps vragen geen internetrecht en de Ubuntu-versie maakt geen internetverbinding.
   a4_link: Lees de privacyverklaring.
+  android_link: Naar de APK

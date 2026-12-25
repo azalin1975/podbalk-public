@@ -30,8 +30,8 @@ home:
   battery_text: Du siehst links, rechts und das Case einzeln. Grün heißt, dass ein Teil lädt. Rot heißt, dass noch höchstens 20 % übrig sind.
   time: Geschätzte Hörzeit
   time_text: So weißt du, ob der Akku für die Zugfahrt reicht. Unter Ubuntu lernt Podbalk aus deinem eigenen Verbrauch. Unter Android beruht die Schätzung auf den Angaben von Apple.
-  sound: Klang steuern unter Ubuntu
-  sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus. Auf Wunsch pausiert deine Musik, wenn du einen AirPod herausnimmst.
+  sound: Klang steuern
+  sound_text: Wähle Geräuschunterdrückung, Transparenz, Adaptiv oder Aus. Das geht unter Ubuntu und mit Podbalk volledig unter Android. Unter Ubuntu pausiert deine Musik auf Wunsch auch, wenn du einen AirPod herausnimmst.
   look: Ein Blick in die App
   look_text: Podbalk selbst gibt es derzeit nur auf Niederländisch, deshalb sind auch die Screenshots niederländisch. Sie zeigen Beispieldaten.
   choose: Beispiel auswählen
@@ -44,7 +44,7 @@ home:
   ex1_b: Das Widget in der oberen Leiste bietet dieselbe Bedienung. Es erscheint, sobald deine AirPods verbunden sind.
   alt2: Die Android-App mit Akkuständen, Hörzeit, Modell und Signalstärke
   ex2: Die App unter Android
-  ex2_a: Podbalk liest das Bluetooth-Signal, das AirPods selbst aussenden. Dieses Signal meldet den Akkustand in Schritten von 10 %.
+  ex2_a: Hier siehst du die Version für Google Play. Sie liest das Bluetooth-Signal, das AirPods selbst aussenden. Dieses Signal meldet den Akkustand in Schritten von 10 %.
   ex2_b: Du siehst auch, ob ein AirPod im Ohr ist oder lädt und wie lange die Messung des Case her ist.
   alt3: Widget im Format 4 mal 2 mit drei Ringen und dem Zeitpunkt der letzten Aktualisierung
   alt4: Schmales Widget im Format 3 mal 1 mit drei Prozentwerten
@@ -52,7 +52,7 @@ home:
   ex3_a: Wähle das große Widget (4x2) mit der Uhrzeit des letzten Stands oder das schmale (3x1). Tippe darauf, um die App zu öffnen.
   ex3_b: Solange deine AirPods mit dem Telefon verbunden sind, aktualisiert Podbalk die Widgets im Hintergrund.
   available: Verfügbarkeit
-  android_status: Demnächst bei Google Play.
+  android_status: Podbalk volledig, die vollständige Version, ist als APK verfügbar. Die Version für Google Play folgt demnächst.
   android_needs: Für Android 12 oder neuer, auf einem Gerät mit Bluetooth Low Energy.
   ubuntu_status: Version 1.1.0 ist verfügbar.
   ubuntu_needs: Podbalk ist für Ubuntu 25.04 oder neuer mit GNOME 48, 49 oder 50 gemacht.
@@ -63,9 +63,10 @@ home:
   q2: Warum sehe ich keinen Akkustand für das Case?
   a2: Das Case meldet seinen Stand nur, wenn ein AirPod darin liegt. Lege kurz einen hinein, um zu messen. Podbalk merkt sich danach den letzten Stand und zeigt, wie alt er ist.
   q3: Warum zeigt Android den Akkustand in 10-%-Schritten?
-  a3: Genauer ist das Bluetooth-Signal nicht. Unter Ubuntu verbindet sich Podbalk selbst mit den AirPods und erhält den Stand auf 1 % genau.
+  a3: Genauer ist das Bluetooth-Signal nicht. Unter Ubuntu und in Podbalk volledig für Android verbindet sich Podbalk selbst mit den AirPods und erhält den Stand auf 1 % genau.
   q4: Versendet Podbalk Daten?
-  a4: Nein. Die Android-App für Google Play fordert keine Internetberechtigung an und die Ubuntu-Version stellt keine Internetverbindung her.
+  a4: Nein. Die Android-Apps fordern keine Internetberechtigung an und die Ubuntu-Version stellt keine Internetverbindung her.
   a4_link: Lies die Datenschutzerklärung.
   support: Podbalk unterstützen
   support_text: Podbalk entstand als Werkzeug für den eigenen Gebrauch. Wenn es dir nützt, kannst du über Ko-fi etwas beitragen. Das ist freiwillig und schaltet keine zusätzlichen Funktionen frei.
+  android_link: Zur APK

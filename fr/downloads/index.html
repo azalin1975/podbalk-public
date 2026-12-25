@@ -3,12 +3,12 @@ layout: default
 key: downloads
 lang: fr
 title: "Téléchargements | Podbalk"
-description: "Téléchargez Podbalk pour Ubuntu sous forme de paquet .deb, avec la configuration requise, la somme de contrôle et les étapes d’installation."
+description: "Téléchargez Podbalk pour Ubuntu (.deb) et Podbalk volledig pour Android (APK), avec la configuration requise, les sommes de contrôle et les étapes."
 permalink: /fr/downloads/
 ---
 <article class="container reading">
   <h1>Téléchargements</h1>
-  <p class="lead">Vous trouverez ici Podbalk pour Ubuntu. L’application Android suivra bientôt.</p>
+  <p class="lead">Vous trouverez ici Podbalk pour Ubuntu et Podbalk volledig pour Android. La version pour Google Play suivra bientôt.</p>
   <p class="notice">Podbalk n’existe pour l’instant qu’en néerlandais.</p>
 
   <h2 id="ubuntu">Podbalk pour Ubuntu</h2>
@@ -41,8 +41,48 @@ permalink: /fr/downloads/
   <pre><code>sudo apt remove podbalk</code></pre>
   <p>Vos réglages et le dernier niveau du boîtier sont conservés. La <a href="{{ '/fr/privacy/' | relative_url }}#ubuntu">politique de confidentialité</a> explique comment les supprimer aussi.</p>
 
-  <h2 id="android">Podbalk pour Android</h2>
-  <p><strong>Le fichier APK sera bientôt disponible ici.</strong> Il n’y a encore rien à télécharger. Podbalk arrivera aussi bientôt sur Google Play. Il vous faudra Android 12 ou une version ultérieure.</p>
+  <h2 id="android">Podbalk volledig pour Android</h2>
+  <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">Télécharger l’APK</a></p>
+  <table>
+    <tbody>
+      <tr><th scope="row">Version</th><td>{{ site.data.apk.version }}</td></tr>
+      <tr><th scope="row">Fichier</th><td><code>{{ site.data.apk.file }}</code></td></tr>
+      <tr><th scope="row">Taille</th><td>1,8 Mo (1 773 750 octets)</td></tr>
+      <tr><th scope="row">SHA-256</th><td><code>{{ site.data.apk.sha256 }}</code></td></tr>
+      <tr><th scope="row">Identifiant</th><td><code>nl.podbalk.volledig</code></td></tr>
+      <tr><th scope="row">Configuration requise</th><td>Android 12 ou version ultérieure, avec Bluetooth Low Energy</td></tr>
+      <tr><th scope="row">Testé sur</th><td>Uniquement un Samsung Galaxy S23+ sous Android 17, avec des AirPods 5 à boîtier de charge sans fil</td></tr>
+    </tbody>
+  </table>
+  <p>Sur votre téléphone, cette application s’appelle <strong>Podbalk volledig</strong>. « Volledig » signifie « complet » en néerlandais. Elle affiche la batterie à 1 % près et commande les modes sonores et la détection des conversations. Consultez <a href="{{ '/fr/features/' | relative_url }}#volledig">toutes les fonctions et les différences avec la version Google Play</a>. Les deux applications pourront être installées côte à côte.</p>
+
+  <h3 id="vooraf">Ce qu’il faut savoir avant l’installation</h3>
+  <ul>
+    <li><strong>Absente de Google Play.</strong> La connexion directe à vos AirPods utilise une fonction cachée d’Android. C’est pourquoi cette version n’est pas sur Google Play.</li>
+    <li><strong>Tests limités.</strong> La connexion peut échouer sur d’autres téléphones, avec d’autres versions d’Android ou d’autres AirPods.</li>
+    <li><strong>Une mise à jour d’Android peut interrompre la connexion.</strong> Google peut modifier ou supprimer la fonction cachée.</li>
+    <li><strong>Si la connexion échoue,</strong> l’application affiche la batterie par paliers de 10 %. Les modes sonores et les autres fonctions supplémentaires ne sont alors pas disponibles.</li>
+    <li><strong>Pas de mises à jour automatiques.</strong> Les nouvelles versions sont à télécharger sur cette page.</li>
+  </ul>
+
+  <h3>Installer</h3>
+  <ol>
+    <li>Téléchargez l’APK sur votre téléphone et ouvrez le fichier.</li>
+    <li>Android vous demande si vous voulez autoriser les applications de cette source, par exemple votre navigateur. Autorisez-le et confirmez l’installation. Vous pouvez ensuite retirer cette autorisation.</li>
+    <li>Ouvrez <strong>Podbalk volledig</strong> et autorisez l’accès aux appareils à proximité. Autorisez aussi les notifications si Android le demande. L’application fonctionne également sans elles, mais vous ne verrez pas les boutons dans vos notifications.</li>
+    <li>Connectez vos AirPods à votre téléphone si ce n’est pas déjà fait.</li>
+  </ol>
+  <p>Laissez Google Play Protect et les autres protections activés. Si votre téléphone bloque l’installation, n’utilisez pas cette version.</p>
+
+  <h3>Vérifier le fichier</h3>
+  <p>Si l’APK se trouve sur un ordinateur Linux, comparez le résultat de cette commande avec la somme SHA-256 ci-dessus :</p>
+  <pre><code>sha256sum {{ site.data.apk.file }}</code></pre>
+
+  <h3>Mettre à jour et désinstaller</h3>
+  <p>Une nouvelle version s’installe par-dessus l’ancienne. Vous désinstallez l’application comme n’importe quelle autre, et Android supprime alors aussi ses données. La <a href="{{ '/fr/privacy/' | relative_url }}#volledig">politique de confidentialité</a> vous en dit plus.</p>
+
+  <h2 id="google-play">Podbalk via Google Play</h2>
+  <p><strong>Bientôt sur Google Play.</strong> Cette version n’utilise que des fonctions officielles d’Android et affiche la batterie par paliers de 10 %. Elle ne propose ni modes sonores ni détection des conversations.</p>
 
   <h2 id="github">Téléchargements via GitHub</h2>
   <p>Les fichiers sont hébergés par <a href="https://github.com/azalin1975/podbalk-public/releases">GitHub</a>. La <a href="{{ '/fr/privacy/' | relative_url }}#downloads">politique de confidentialité</a> indique quelles données GitHub reçoit lors d’un téléchargement.</p>

@@ -15,6 +15,7 @@ De site is gemaakt met Jekyll en Bootstrap 5.3.8 en wordt door GitHub Pages gebo
 | Teksten van Home, menu en footer | `_data/text/` |
 | Opbouw van Home | `_includes/home.html` |
 | Gegevens van het .deb-pakket | `_data/deb.yml` |
+| Gegevens van de APK | `_data/apk.yml` |
 | Vormgeving | `assets/site.css` |
 
 Houd de feiten in alle talen gelijk. De bestandsgrootte van een download staat in de downloadpagina zelf.

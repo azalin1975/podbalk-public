@@ -8,21 +8,23 @@ permalink: /en/features/
 ---
 <article class="container reading">
   <h1>Features</h1>
-  <p class="lead">The Ubuntu version and the Android app work differently, so they cannot do the same things. Here is what you get in each version.</p>
+  <p class="lead">Podbalk comes in three versions: one for Ubuntu and two for Android. They work differently, so they cannot do the same things. Here is what you get in each version.</p>
   <p class="notice">Podbalk itself is currently only available in Dutch, so the screenshots are in Dutch.</p>
 
   <h2 id="overview">The differences at a glance</h2>
   <table>
-    <thead><tr><th scope="col">Feature</th><th scope="col">Ubuntu</th><th scope="col">Android</th></tr></thead>
+    <thead><tr><th scope="col">Feature</th><th scope="col">Ubuntu</th><th scope="col">Android (Google Play)</th><th scope="col">Android (volledig)</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Battery left, right and case</th><td data-label="Ubuntu">To the nearest 1%</td><td data-label="Android">In steps of 10%</td></tr>
-      <tr><th scope="row">Estimated listening time</th><td data-label="Ubuntu">Yes, learns from your use</td><td data-label="Android">Yes, as a range, only with AirPods 5 with a wireless charging case</td></tr>
-      <tr><th scope="row">Always in view</th><td data-label="Ubuntu">Widget in the top bar</td><td data-label="Android">4x2 and 3x1 widgets</td></tr>
-      <tr><th scope="row">See whether your AirPods are in</th><td data-label="Ubuntu">Yes</td><td data-label="Android">Yes</td></tr>
-      <tr><th scope="row">Choose the sound mode</th><td data-label="Ubuntu">Yes</td><td data-label="Android">No</td></tr>
-      <tr><th scope="row">Conversation detection</th><td data-label="Ubuntu">Yes</td><td data-label="Android">No</td></tr>
-      <tr><th scope="row">Pause when taken out</th><td data-label="Ubuntu">Yes</td><td data-label="Android">No</td></tr>
-      <tr><th scope="row">Low battery notification</th><td data-label="Ubuntu">At 20% and 10%</td><td data-label="Android">No</td></tr>
+      <tr><th scope="row">Availability</th><td data-label="Ubuntu">Download as .deb</td><td data-label="Android (Google Play)">Coming soon</td><td data-label="Android (volledig)">Download as APK</td></tr>
+      <tr><th scope="row">Battery left, right and case</th><td data-label="Ubuntu">To the nearest 1%</td><td data-label="Android (Google Play)">In steps of 10%</td><td data-label="Android (volledig)">To the nearest 1%</td></tr>
+      <tr><th scope="row">Estimated listening time</th><td data-label="Ubuntu">Yes, learns from your use</td><td data-label="Android (Google Play)">Yes, as a range, only with AirPods 5 with a wireless charging case</td><td data-label="Android (volledig)">Yes, based on the current sound mode, only with AirPods 5 with a wireless charging case</td></tr>
+      <tr><th scope="row">Always in view</th><td data-label="Ubuntu">Widget in the top bar</td><td data-label="Android (Google Play)">4x2 and 3x1 widgets</td><td data-label="Android (volledig)">4x2 and 3x1 widgets, and a notification</td></tr>
+      <tr><th scope="row">See whether your AirPods are in</th><td data-label="Ubuntu">Yes</td><td data-label="Android (Google Play)">Yes</td><td data-label="Android (volledig)">Yes</td></tr>
+      <tr><th scope="row">Choose the sound mode</th><td data-label="Ubuntu">Yes</td><td data-label="Android (Google Play)">No</td><td data-label="Android (volledig)">Yes</td></tr>
+      <tr><th scope="row">Conversation detection</th><td data-label="Ubuntu">Yes</td><td data-label="Android (Google Play)">No</td><td data-label="Android (volledig)">Yes</td></tr>
+      <tr><th scope="row">Serial numbers and firmware</th><td data-label="Ubuntu">Yes</td><td data-label="Android (Google Play)">No</td><td data-label="Android (volledig)">Yes</td></tr>
+      <tr><th scope="row">Pause when taken out</th><td data-label="Ubuntu">Yes</td><td data-label="Android (Google Play)">No</td><td data-label="Android (volledig)">No</td></tr>
+      <tr><th scope="row">Low battery notification</th><td data-label="Ubuntu">At 20% and 10%</td><td data-label="Android (Google Play)">No</td><td data-label="Android (volledig)">No</td></tr>
     </tbody>
   </table>
 
@@ -46,7 +48,7 @@ permalink: /en/features/
   <h3>Information about your AirPods</h3>
   <p>See the model, serial numbers, firmware, audio codec and when the case was last measured. You can copy each value in the app window.</p>
 
-  <h2 id="android">Podbalk on Android</h2>
+  <h2 id="android">Podbalk for Android through Google Play</h2>
   <p><strong>Coming soon to Google Play.</strong></p>
   <img class="my-3" src="{{ '/assets/img/android-widget.webp' | relative_url }}" width="396" height="216" loading="lazy" alt="The 4 by 2 widget with left 80%, right 20% and case 50%">
   <ul>
@@ -58,11 +60,23 @@ permalink: /en/features/
     <li><strong>Your phone’s colours.</strong> The app and widgets follow your colours and light or dark mode.</li>
   </ul>
 
+  <h2 id="volledig">Podbalk volledig for Android</h2>
+  <p><strong>Available now as an APK.</strong> Go to the <a href="{{ '/en/downloads/' | relative_url }}#android">downloads page</a>.</p>
+  <p>Podbalk volledig (‘volledig’ is Dutch for ‘full’) is a separate app with the same widgets. It connects to your AirPods itself and can therefore do more than the Google Play version:</p>
+  <ul>
+    <li><strong>Sound mode.</strong> Switch between off, noise cancellation, transparency and adaptive. In adaptive mode you can choose from three levels of ambient sound.</li>
+    <li><strong>Conversation detection.</strong> The sound gets quieter when you start talking and comes back afterwards.</li>
+    <li><strong>Battery to the nearest 1%.</strong> Left, right and case, more precise than the 10% steps in the other version.</li>
+    <li><strong>Serial numbers and firmware.</strong> See the model number, firmware and serial numbers of your AirPods.</li>
+    <li><strong>Notification with buttons.</strong> While your AirPods are connected, a notification shows the battery level and buttons for noise cancellation, transparency and adaptive.</li>
+  </ul>
+  <p>The connection uses a hidden Android function and therefore does not work on every device. If connecting fails, the app shows the battery level in steps of 10%, without these extra features. First read <a href="{{ '/en/downloads/' | relative_url }}#vooraf">what you should know beforehand</a>.</p>
+
   <h2 id="limitations">Limitations</h2>
   <ul>
     <li>The case level only comes in while there is an AirPod in it. In between, you see the last known level.</li>
     <li>The listening time is an estimate. Volume, sound mode and the age of the battery all affect it.</li>
-    <li>The Android app picks the strongest signal. If someone else’s AirPods are closer, you may see their level instead.</li>
+    <li>Without a direct connection, Podbalk on Android picks the strongest signal. If someone else’s AirPods are closer, you may see their level instead.</li>
     <li>Podbalk has been tested with AirPods 5 with a wireless charging case. Other models have not been tested.</li>
   </ul>
 
@@ -71,8 +85,9 @@ permalink: /en/features/
     <thead><tr><th scope="col">Version</th><th scope="col">Made for</th><th scope="col">Tested on</th></tr></thead>
     <tbody>
       <tr><th scope="row">Ubuntu</th><td data-label="Made for">Ubuntu 25.04 or later, with GNOME 48, 49 or 50</td><td data-label="Tested on">Ubuntu 26.04 with GNOME 50</td></tr>
-      <tr><th scope="row">Android</th><td data-label="Made for">Android 12 or later, with Bluetooth Low Energy</td><td data-label="Tested on">Samsung Galaxy S23+ with Android 17</td></tr>
+      <tr><th scope="row">Android (Google Play)</th><td data-label="Made for">Android 12 or later, with Bluetooth Low Energy</td><td data-label="Tested on">Samsung Galaxy S23+ with Android 17</td></tr>
+      <tr><th scope="row">Android (volledig)</th><td data-label="Made for">Android 12 or later, with Bluetooth Low Energy. The direct connection does not work on every device.</td><td data-label="Tested on">Samsung Galaxy S23+ with Android 17</td></tr>
     </tbody>
   </table>
-  <p>Podbalk for Ubuntu is on the <a href="{{ '/en/downloads/' | relative_url }}">downloads page</a>.</p>
+  <p>Podbalk for Ubuntu and Podbalk volledig are on the <a href="{{ '/en/downloads/' | relative_url }}">downloads page</a>.</p>
 </article>

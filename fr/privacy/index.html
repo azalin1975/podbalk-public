@@ -8,14 +8,14 @@ permalink: /fr/privacy/
 ---
 <article class="container reading">
   <h1>Politique de confidentialité</h1>
-  <p class="dim">Version 4, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
+  <p class="dim">Version 5, en vigueur depuis le <time datetime="2026-12-25">25 décembre 2026</time></p>
   <div class="summary">
   <p><strong>En bref</strong></p>
   <ul>
     <li>Podbalk n’envoie aucune donnée à son éditeur ni à d’autres.</li>
     <li>Podbalk conserve le dernier relevé de vos AirPods sur votre propre appareil. Sur Ubuntu s’y ajoutent un réglage, l’autonomie apprise et l’adresse Bluetooth de vos AirPods.</li>
     <li>Vous n’avez pas besoin de compte. Il n’y a pas de publicité et l’application ne contient aucun outil d’analyse.</li>
-    <li>L’application Android n’utilise pas votre position.</li>
+    <li>Les applications Android n’utilisent pas votre position.</li>
     <li>Ce site compte les pages vues sans cookies.</li>
   </ul>
   </div>
@@ -23,6 +23,7 @@ permalink: /fr/privacy/
     <ol class="toc">
       <li><a href="#wie">Qui est responsable</a></li>
       <li><a href="#android">Android via Google Play</a></li>
+      <li><a href="#volledig">Podbalk volledig : Android via ce site</a></li>
       <li><a href="#ubuntu">Ubuntu</a></li>
       <li><a href="#website">Ce site</a></li>
       <li><a href="#contact">Si vous prenez contact</a></li>
@@ -35,7 +36,7 @@ permalink: /fr/privacy/
   </nav>
 
   <h2 id="wie">Qui est responsable</h2>
-  <p>Alex van Niel développe et publie Podbalk, en est donc l’éditeur et répond aux questions de confidentialité. Cette politique s’applique à l’application Android <strong>Podbalk</strong> (<code>nl.podbalk</code>), à Podbalk pour Ubuntu et à ce site.</p>
+  <p>Alex van Niel développe et publie Podbalk, en est donc l’éditeur et répond aux questions de confidentialité. Cette politique s’applique à l’application Android <strong>Podbalk</strong> (<code>nl.podbalk</code>) sur Google Play, à l’application Android <strong>Podbalk volledig</strong> (<code>nl.podbalk.volledig</code>) sur ce site, à Podbalk pour Ubuntu et à ce site.</p>
   <p>Envoyez votre question ou demande relative à la confidentialité à <a href="mailto:alexvanniel@gmail.com">alexvanniel@gmail.com</a>.</p>
   <p>Vous pouvez aussi signaler les questions générales et les erreurs sur <a href="https://github.com/azalin1975/podbalk-public/issues">la page des tickets GitHub</a>. Il vous faut pour cela un compte GitHub. Les tickets sont publics, n’y mettez donc pas de données privées.</p>
 
@@ -77,6 +78,36 @@ permalink: /fr/privacy/
 
   <h3>Google Play</h3>
   <p>Si vous installez Podbalk depuis Google Play, Google traite des données pour fournir l’application et la mettre à jour. Google peut aussi présenter à l’éditeur des statistiques et des rapports d’erreurs techniques sur l’application, selon ce que vous partagez avec Google sur votre appareil. Ces informations viennent de Google et non du code de Podbalk. Consultez les <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>.</p>
+
+  <h2 id="volledig">Podbalk volledig : Android via ce site</h2>
+  <p>Cette partie concerne uniquement <strong>Podbalk volledig</strong> (<code>nl.podbalk.volledig</code>), l’application que vous téléchargez en APK sur ce site. Elle ne s’applique pas à l’application sur Google Play (<code>nl.podbalk</code>).</p>
+  <p>Podbalk volledig ne demande pas non plus à Android l’accès à Internet et ne peut pas s’y connecter elle-même. Ce qui figure plus haut sous « Quelles données », « Les AirPods d’autres personnes » et « Sauvegarde et suppression » vaut aussi pour cette application. Dans les réglages d’Android, elle s’appelle <strong>Podbalk volledig</strong>. Voici les différences.</p>
+
+  <h3>Données supplémentaires</h3>
+  <ul>
+    <li><strong>Connexion directe.</strong> L’application se connecte en Bluetooth à vos AirPods pour les commander et lire la batterie à 1 % près. Elle utilise pour cela une fonction cachée d’Android.</li>
+    <li><strong>Données de l’appareil.</strong> Les AirPods transmettent alors aussi leur numéro de modèle, la version du firmware et leurs numéros de série. L’application les affiche et ne les garde qu’en mémoire vive, tant que la connexion existe. Ils ne sont pas enregistrés.</li>
+    <li><strong>Détection des conversations.</strong> Les AirPods détectent eux-mêmes que vous parlez et ne signalent que cela. Podbalk n’utilise pas le micro et ne reçoit aucun son.</li>
+    <li><strong>Stockage supplémentaire.</strong> L’application retient si la batterie a été mesurée à 1 % près et si l’autorisation des notifications vous a déjà été demandée.</li>
+  </ul>
+
+  <h3>Autorisations de Podbalk volledig</h3>
+  <table>
+    <thead><tr><th scope="col">Autorisation Android</th><th scope="col">Pourquoi</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Pourquoi">Capter le signal des AirPods en l’absence de connexion directe. Cette application a elle aussi déclaré ne pas utiliser cette autorisation pour déterminer votre position (<code>neverForLocation</code>).</td></tr>
+      <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Pourquoi">Voir si des AirPods sont connectés à votre téléphone, s’y connecter directement et vous proposer d’activer le Bluetooth s’il est désactivé.</td></tr>
+      <tr><th scope="row"><code>FOREGROUND_SERVICE</code> et <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code></th><td data-label="Pourquoi">Maintenir la connexion à vos AirPods en arrière-plan.</td></tr>
+      <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Pourquoi">Afficher une notification avec la batterie et les modes sonores. L’application fonctionne aussi si vous refusez.</td></tr>
+    </tbody>
+  </table>
+  <p>Podbalk volledig ne demande pas l’accès à votre position, à votre micro, à vos contacts, à vos fichiers ni à votre appareil photo.</p>
+
+  <h3>Podbalk volledig en arrière-plan</h3>
+  <p>Tant que vos AirPods sont connectés à votre téléphone, l’application maintient la connexion directe. Si elle n’y parvient pas, elle écoute le signal pendant ce temps, comme l’application sur Google Play.</p>
+
+  <h3>Téléchargement et installation</h3>
+  <p>Vous téléchargez l’APK chez GitHub. La partie <a href="#downloads">Téléchargements</a> indique quelles données GitHub reçoit alors. L’application ne cherche pas elle-même de mises à jour. Android peut faire vérifier par Google Play Protect les applications que vous installez vous-même. Google traite alors des données selon les <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>.</p>
 
   <h2 id="ubuntu">Ubuntu</h2>
   <p>Sur Ubuntu, Podbalk se compose d’un service en arrière-plan, d’un widget dans la barre supérieure et d’une fenêtre d’application. Le service se connecte en Bluetooth à vos AirPods associés. Podbalk n’établit aucune connexion Internet.</p>
@@ -152,6 +183,7 @@ permalink: /fr/privacy/
   <table>
     <thead><tr><th scope="col">Date</th><th scope="col">Modification</th></tr></thead>
     <tbody>
+      <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 5 : ajout d’une partie sur Podbalk volledig, l’application Android de ce site</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 4 : téléchargements via GitHub, site en cinq langues</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 3 : texte limité à l’application sur Google Play, à Ubuntu et à ce site</td></tr>
       <tr><th scope="row">25 décembre 2026</th><td data-label="Modification">Version 2 : contact par e-mail ajouté</td></tr>

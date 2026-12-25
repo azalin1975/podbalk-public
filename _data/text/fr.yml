@@ -30,8 +30,8 @@ home:
   battery_text: Vous voyez séparément la gauche, la droite et le boîtier. Le vert indique qu’un élément est en charge, le rouge qu’il reste 20 % ou moins.
   time: Temps d’écoute estimé
   time_text: Sachez si vos AirPods tiendront pendant tout le trajet en train. Sur Ubuntu, Podbalk apprend de votre propre utilisation. Sur Android, l’estimation repose sur les chiffres d’Apple.
-  sound: Réglage du son sur Ubuntu
-  sound_text: Choisissez réduction du bruit, transparence, adaptatif ou désactivé. La musique peut se mettre en pause quand vous retirez un AirPod.
+  sound: Réglage du son
+  sound_text: Choisissez réduction du bruit, transparence, adaptatif ou désactivé, sur Ubuntu et avec Podbalk volledig sur Android. Sur Ubuntu, la musique peut aussi se mettre en pause quand vous retirez un AirPod.
   look: Aperçu de l’application
   look_text: Podbalk n’existe pour l’instant qu’en néerlandais, les captures d’écran sont donc en néerlandais. Elles montrent des données d’exemple.
   choose: Choisir un exemple
@@ -44,7 +44,7 @@ home:
   ex1_b: Le widget de la barre supérieure propose les mêmes commandes. Il apparaît dès que vos AirPods sont connectés.
   alt2: L’application Android avec les niveaux de batterie, le temps d’écoute, le modèle et la puissance du signal
   ex2: L’application sur Android
-  ex2_a: Podbalk lit le signal Bluetooth que les AirPods émettent eux-mêmes. Ce signal indique la batterie par paliers de 10 %.
+  ex2_a: Voici la version pour Google Play. Elle lit le signal Bluetooth que les AirPods émettent eux-mêmes. Ce signal indique la batterie par paliers de 10 %.
   ex2_b: Vous voyez aussi si un AirPod est dans votre oreille ou en charge, et depuis quand date la mesure du boîtier.
   alt3: Widget 4 par 2 avec trois anneaux et l’heure de la dernière mise à jour
   alt4: Widget étroit 3 par 1 avec trois pourcentages
@@ -52,7 +52,7 @@ home:
   ex3_a: Choisissez le grand widget 4x2, avec l’heure du dernier relevé, ou le widget étroit 3x1. Touchez-le pour ouvrir l’application.
   ex3_b: Tant que vos AirPods sont connectés à votre téléphone, Podbalk met les widgets à jour en arrière-plan.
   available: Disponibilité
-  android_status: Bientôt sur Google Play.
+  android_status: Podbalk volledig, la version complète, est disponible en APK. La version pour Google Play suivra bientôt.
   android_needs: Pour Android 12 ou version ultérieure, sur un appareil doté du Bluetooth Low Energy.
   ubuntu_status: La version 1.1.0 est disponible.
   ubuntu_needs: Podbalk est conçu pour Ubuntu 25.04 ou version ultérieure, avec GNOME 48, 49 ou 50.
@@ -63,9 +63,10 @@ home:
   q2: Pourquoi la batterie du boîtier ne s’affiche-t-elle pas ?
   a2: Le boîtier ne transmet son niveau que si un AirPod s’y trouve. Placez-en un un instant pour effectuer une mesure. Podbalk retient ensuite le dernier niveau et indique son ancienneté.
   q3: Pourquoi la batterie s’affiche-t-elle par paliers de 10 % sur Android ?
-  a3: Le signal Bluetooth n’est pas plus précis. Sur Ubuntu, Podbalk se connecte lui-même aux AirPods et reçoit le niveau à 1 % près.
+  a3: Le signal Bluetooth n’est pas plus précis. Sur Ubuntu et dans Podbalk volledig pour Android, Podbalk se connecte lui-même aux AirPods et reçoit le niveau à 1 % près.
   q4: Podbalk envoie-t-il des données ?
-  a4: Non. L’application Android pour Google Play ne demande pas l’accès à Internet et la version Ubuntu n’établit aucune connexion Internet.
+  a4: Non. Les applications Android ne demandent pas l’accès à Internet et la version Ubuntu n’établit aucune connexion Internet.
   a4_link: Lire la politique de confidentialité.
   support: Soutenir Podbalk
   support_text: Podbalk est né comme outil à usage personnel. S’il vous est utile, vous pouvez apporter une contribution sur Ko-fi. Elle est facultative et ne débloque aucune fonction supplémentaire.
+  android_link: Aller à l’APK
