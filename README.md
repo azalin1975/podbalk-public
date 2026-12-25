@@ -24,8 +24,8 @@ De site is gemaakt met Jekyll en Bootstrap 5.3.8 en wordt door GitHub Pages gebo
 Houd de feiten in alle talen gelijk. De bestandsgrootte van een download staat in de downloadpagina zelf.
 Installatiebestanden horen in een GitHub-release en niet in git.
 
-Wijzig je iets aan de gegevensverwerking van de app of de site, pas dan ook de privacyverklaring en de datum
-daarin aan. Het adres `/privacy/` moet hetzelfde blijven, omdat Google Play ernaar verwijst.
+Wijzig je iets aan de gegevensverwerking van de app of de site, pas dan ook de privacyverklaring aan.
+Die heeft geen versienummer en geen ingangsdatum: de tijd bij "Laatst gewijzigd" gaat vanzelf mee. Het adres `/privacy/` moet hetzelfde blijven, omdat Google Play ernaar verwijst.
 
 ## Wijzigingen
 
@@ -34,7 +34,7 @@ daarin aan. Het adres `/privacy/` moet hetzelfde blijven, omdat Google Play erna
   Laat techniek, commits en wijzigingen aan de website weg. De nieuwste versie staat bovenaan.
 - Noem alleen versies die echt zijn uitgebracht. Google Play loopt niet gelijk met deze website.
 - De privacypagina bevat geen versienieuws. Bovenaan staat één zin over de laatste verandering voor de gegevens van de
-  lezer. Werk die bij als er andere gegevens worden gebruikt, samen met het versienummer en de datum.
+  lezer. Werk die bij als er andere gegevens worden gebruikt.
 
 ## Laatst gewijzigd
 
