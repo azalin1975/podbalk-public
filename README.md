@@ -36,6 +36,13 @@ Die heeft geen versienummer en geen ingangsdatum: de tijd bij "Laatst gewijzigd"
 - De privacypagina bevat geen versienieuws. Bovenaan staat één zin over de laatste verandering voor de gegevens van de
   lezer. Werk die bij als er andere gegevens worden gebruikt.
 
+## Broncode en licentie
+
+- De broncode van de apps is sinds 26 december 2026 openbaar op <https://github.com/azalin1975/podbalk>, onder GPL-3.0-or-later.
+  De uitleg staat op de bronnenpagina, bij "Broncode en licentie". De naam Podbalk en het logo vallen niet onder de licentie.
+- Deze website heeft zelf geen licentie. Schrijf dus niet dat de site onder de GPL valt.
+- Problemen melden gaat via de meldingen van deze repo. Beveiligingsproblemen gaan privé, via de repo van de apps.
+
 ## Laatst gewijzigd
 
 Elke pagina toont wanneer haar inhoud voor het laatst is gewijzigd, in Nederlandse tijd. Dat staat bovenaan,
