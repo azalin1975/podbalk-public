@@ -24,7 +24,7 @@ permalink: /functies/
       <tr><th scope="row">Gespreksdetectie</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Alleen met de experimentele driver</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Serienummers en firmware</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Alleen met de experimentele driver</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Pauzeren bij uitdoen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Ja, met spelers die op de mediatoetsen reageren</td><td data-label="Android">Ja, met een rechtstreekse verbinding en spelers die op koptelefoonknoppen reageren</td></tr>
-      <tr><th scope="row">Melding bij lage batterij</th><td data-label="Ubuntu">Ja, met een eigen grens</td><td data-label="Windows">Ja, met een eigen grens</td><td data-label="Android">Nee</td></tr>
+      <tr><th scope="row">Melding bij lage batterij</th><td data-label="Ubuntu">Ja, met een eigen grens</td><td data-label="Windows">Ja, met een eigen grens</td><td data-label="Android">Ja, met een eigen grens (vanaf versie 0.8.0)</td></tr>
     </tbody>
   </table>
 
@@ -92,7 +92,7 @@ permalink: /functies/
   <h2 id="android">Podbalk voor Android</h2>
   <p><strong>Nu te downloaden als APK. De versie voor Google Play wordt getest.</strong> Ga naar de <a href="{{ '/downloads/' | relative_url }}#android">downloadpagina</a> of <a href="{{ '/downloads/' | relative_url }}#testers">word tester</a>.</p>
   <img class="my-3" src="{{ '/assets/img/android-widget-nl.webp' | relative_url }}" width="396" height="198" loading="lazy" alt="De widget van 4 bij 2 met links 85%, rechts 82% en doosje 64%">
-  <p>De APK heet Podbalk volledig. Een nieuwe versie kan in Google Play later verschijnen dan op deze website. De app die via Google Play wordt getest, heet Podbalk en heeft dezelfde functies:</p>
+  <p>De APK heet Podbalk volledig. Een nieuwe versie kan in Google Play later verschijnen dan op deze website. De app die via Google Play wordt getest, heet Podbalk en heeft bij hetzelfde versienummer dezelfde functies:</p>
   <ul>
     <li><strong>Batterij.</strong> Links, rechts en doosje per 1% als de app rechtstreeks met je AirPods verbonden is. Anders in stappen van 10%. Je ziet ook wat er laadt.</li>
     <li><strong>Geluidsmodus.</strong> Wissel tussen uit, ruisonderdrukking, transparantie en adaptief. Bij adaptief kies je uit drie niveaus voor omgevingsgeluid.</li>
@@ -101,6 +101,7 @@ permalink: /functies/
     <li><strong>Wisselen van apparaat.</strong> Vanaf versie 0.7.1 houdt Podbalk je AirPods niet meer vast. Verbind je ze met een ander apparaat, dan haalt de app ze niet terug naar je telefoon. Podbalk verbindt alleen zolang je telefoon ze zelf voor geluid of gesprekken gebruikt.</li>
     <li><strong>Sleutel voor Windows.</strong> Vanaf versie 0.6.0 kun je met een rechtstreekse verbinding een sleutelbestand opslaan waarmee <a href="{{ '/downloads/' | relative_url }}#sleutel">Podbalk op Windows</a> de batterij per 1% toont.</li>
     <li><strong>Melding met knoppen.</strong> Zolang je AirPods verbonden zijn, staat er een melding met de batterij en knoppen voor ruisonderdrukking, transparantie en adaptief.</li>
+    <li><strong>Melding bij bijna lege batterij.</strong> Vanaf versie 0.8.0 krijg je een melding zonder geluid als een oortje of het doosje bijna leeg is. Voor links, rechts en het doosje kies je een eigen grens van 5 tot 50%, of <strong>Uit</strong>. Standaard is dat 10% of lager. Je krijgt één melding per keer dat een batterij leegloopt, en geen melding tijdens het laden. Je moet meldingen voor Podbalk toestaan. Staan die uit, dan zegt de app dat en opent een tik de instellingen van Android. De melding komt alleen als je AirPods met je telefoon verbonden zijn. Zonder rechtstreekse verbinding werkt een grens van 5% als 10% en kan de melding over andermans AirPods in de buurt gaan.</li>
     <li><strong>Luistertijd.</strong> Bij AirPods 5 met draadloos oplaaddoosje begint Podbalk met de opgave van Apple. Met een rechtstreekse verbinding past de app die aan het gemeten verbruik aan, apart voor elke geluidsmodus. Zonder die verbinding zie je een bereik.</li>
     <li><strong>In je oor.</strong> Je ziet of je oortjes in je oren zitten.</li>
     <li><strong>Serienummers en firmware.</strong> Je ziet het modelnummer, de firmware en de serienummers van je AirPods.</li>
@@ -109,7 +110,7 @@ permalink: /functies/
     <li><strong>Kleuren van je telefoon.</strong> De app en de widgets volgen je kleuren en de lichte of donkere modus.</li>
     <li><strong>Vijf talen.</strong> De app is er in het Nederlands, Engels, Duits, Frans en Spaans en volgt de taal van je telefoon.</li>
   </ul>
-  <p>De rechtstreekse verbinding gebruikt een verborgen Android-functie en werkt daarom niet op elk toestel. Zonder die verbinding zie je de batterij per 10% en werken de geluidsmodi, gespreksdetectie, pauzeren bij uitdoen, melding, serienummers en firmware niet. Lees eerst <a href="{{ '/downloads/' | relative_url }}#vooraf">wat je vooraf moet weten</a>.</p>
+  <p>De rechtstreekse verbinding gebruikt een verborgen Android-functie en werkt daarom niet op elk toestel. Zonder die verbinding zie je de batterij per 10% en werken de geluidsmodi, gespreksdetectie, pauzeren bij uitdoen, melding met knoppen, serienummers en firmware niet. Lees eerst <a href="{{ '/downloads/' | relative_url }}#vooraf">wat je vooraf moet weten</a>.</p>
 
   <h2>Beperkingen</h2>
   <ul>

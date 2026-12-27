@@ -25,7 +25,7 @@ permalink: /de/features/
       <tr><th scope="row">Gesprächserkennung</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nur mit dem experimentellen Treiber</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Seriennummern und Firmware</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nur mit dem experimentellen Treiber</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Pause beim Herausnehmen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Ja, mit Playern, die auf die Medientasten reagieren</td><td data-label="Android">Ja, mit direkter Verbindung und Playern, die auf Kopfhörertasten reagieren</td></tr>
-      <tr><th scope="row">Hinweis bei niedrigem Akkustand</th><td data-label="Ubuntu">Ja, mit eigener Grenze</td><td data-label="Windows">Ja, mit eigener Grenze</td><td data-label="Android">Nein</td></tr>
+      <tr><th scope="row">Hinweis bei niedrigem Akkustand</th><td data-label="Ubuntu">Ja, mit eigener Grenze</td><td data-label="Windows">Ja, mit eigener Grenze</td><td data-label="Android">Ja, mit eigener Grenze (ab Version 0.8.0)</td></tr>
     </tbody>
   </table>
 
@@ -96,7 +96,7 @@ permalink: /de/features/
   <h2 id="android">Podbalk für Android</h2>
   <p><strong>Jetzt als APK verfügbar. Die Version für Google Play wird getestet.</strong> Zur <a href="{{ '/de/downloads/' | relative_url }}#android">Downloadseite</a> oder <a href="{{ '/de/downloads/' | relative_url }}#testers">jetzt mittesten</a>.</p>
   <img class="my-3" src="{{ '/assets/img/android-widget-' | append: page.lang | append: '.webp' | relative_url }}" width="396" height="198" loading="lazy" alt="Das Widget im Format 4 mal 2 mit links 85 %, rechts 82 % und Case 64 %">
-  <p>Die APK heißt Podbalk volledig („volledig“ ist Niederländisch für „vollständig“). Eine neue Version kann bei Google Play später erscheinen als auf dieser Website. Die App, die über Google Play getestet wird, heißt Podbalk und hat dieselben Funktionen:</p>
+  <p>Die APK heißt Podbalk volledig („volledig“ ist Niederländisch für „vollständig“). Eine neue Version kann bei Google Play später erscheinen als auf dieser Website. Die App, die über Google Play getestet wird, heißt Podbalk und hat bei gleicher Versionsnummer dieselben Funktionen:</p>
   <ul>
     <li><strong>Akku.</strong> Links, rechts und Case auf 1 % genau, wenn die App direkt mit deinen AirPods verbunden ist. Sonst in Schritten von 10 %. Du siehst auch, was gerade lädt.</li>
     <li><strong>Klangmodus.</strong> Wechsle zwischen Aus, Geräuschunterdrückung, Transparenz und Adaptiv. Bei Adaptiv wählst du aus drei Stufen für Umgebungsgeräusche.</li>
@@ -105,6 +105,7 @@ permalink: /de/features/
     <li><strong>Gerät wechseln.</strong> Ab Version 0.7.1 hält Podbalk deine AirPods nicht mehr fest. Verbindest du sie mit einem anderen Gerät, holt die App sie nicht auf dein Telefon zurück. Podbalk verbindet sich nur, solange dein Telefon sie selbst für Ton oder Anrufe nutzt.</li>
     <li><strong>Schlüssel für Windows.</strong> Ab Version 0.6.0 kannst du bei direkter Verbindung eine Schlüsseldatei speichern, mit der <a href="{{ '/de/downloads/' | relative_url }}#sleutel">Podbalk unter Windows</a> den Akkustand auf 1 % genau zeigt.</li>
     <li><strong>Benachrichtigung mit Tasten.</strong> Solange deine AirPods verbunden sind, zeigt eine Benachrichtigung den Akkustand und Tasten für Geräuschunterdrückung, Transparenz und Adaptiv.</li>
+    <li><strong>Hinweis bei niedrigem Akkustand.</strong> Ab Version 0.8.0 bekommst du einen stillen Hinweis, wenn ein AirPod oder das Case fast leer ist. Für links, rechts und das Case wählst du eine eigene Grenze von 5 bis 50 % oder <strong>Aus</strong>. Standard ist 10 % oder weniger. Du bekommst einen Hinweis pro Entladung und keinen während des Ladens. Du musst Benachrichtigungen für Podbalk erlauben. Sind sie ausgeschaltet, sagt die App das, und ein Tipp öffnet die Android-Einstellungen. Der Hinweis kommt nur, solange deine AirPods mit deinem Telefon verbunden sind. Ohne direkte Verbindung wirkt eine Grenze von 5 % wie 10 %, und der Hinweis kann fremde AirPods in der Nähe betreffen.</li>
     <li><strong>Hörzeit.</strong> Bei AirPods 5 mit kabellosem Ladecase beginnt Podbalk mit den Angaben von Apple. Bei direkter Verbindung passt die App sie an den gemessenen Verbrauch an, für jeden Klangmodus einzeln. Ohne diese Verbindung siehst du eine Spanne.</li>
     <li><strong>Im Ohr.</strong> Du siehst, ob deine AirPods in den Ohren sind.</li>
     <li><strong>Seriennummern und Firmware.</strong> Du siehst Modellnummer, Firmware und Seriennummern deiner AirPods.</li>
@@ -113,7 +114,7 @@ permalink: /de/features/
     <li><strong>Farben deines Telefons.</strong> App und Widgets richten sich nach deinen Farben und dem hellen oder dunklen Modus.</li>
     <li><strong>Fünf Sprachen.</strong> Die App gibt es auf Niederländisch, Englisch, Deutsch, Französisch und Spanisch. Sie richtet sich nach der Sprache deines Telefons.</li>
   </ul>
-  <p>Die direkte Verbindung nutzt eine versteckte Android-Funktion und klappt deshalb nicht auf jedem Gerät. Ohne sie siehst du den Akkustand in Schritten von 10 %. Klangmodi, Gesprächserkennung, Pause beim Herausnehmen, Benachrichtigung, Seriennummern und Firmware gibt es dann nicht. Lies zuerst, <a href="{{ '/de/downloads/' | relative_url }}#vooraf">was du vorab wissen solltest</a>.</p>
+  <p>Die direkte Verbindung nutzt eine versteckte Android-Funktion und klappt deshalb nicht auf jedem Gerät. Ohne sie siehst du den Akkustand in Schritten von 10 %. Klangmodi, Gesprächserkennung, Pause beim Herausnehmen, Benachrichtigung mit Tasten, Seriennummern und Firmware gibt es dann nicht. Lies zuerst, <a href="{{ '/de/downloads/' | relative_url }}#vooraf">was du vorab wissen solltest</a>.</p>
 
   <h2 id="limitations">Einschränkungen</h2>
   <ul>
