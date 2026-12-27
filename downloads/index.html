@@ -28,12 +28,12 @@ permalink: /downloads/
 
   <h2 id="ubuntu">Podbalk voor Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download het .deb-pakket</a></p>
-  <p class="notice"><strong>Nieuw in 1.5.1: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong></p>
+  <p class="notice"><strong>Nieuw in 1.5.2: pas je de grens voor de batterijmelding aan, dan vergelijkt Podbalk die meteen met de stand op het scherm.</strong></p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>30,5 kB (30.452 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>30,5 kB (30.538 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Ubuntu 25.04 of nieuwer, met GNOME 48, 49 of 50. Voor nieuwere versies van GNOME is de widget nog niet geschikt.</td></tr>
@@ -64,12 +64,12 @@ permalink: /downloads/
   <p>Podbalk toont de batterij van je AirPods per 10%, of <a href="#sleutel">per 1% met een sleutel</a> uit Podbalk op Ubuntu of Android. Er is een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
   <p class="notice"><strong>Zonder driver kan deze versie minder dan die voor Ubuntu en Android.</strong> Geluidsmodi kiezen en gespreksdetectie werken alleen met een <a href="#driver">experimentele driver</a>. Daarvoor moet je beveiliging van Windows uitzetten. Voor de meeste mensen raden we Podbalk zonder driver aan.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download voor Windows 11</a></p>
-  <p class="notice"><strong>Nieuw in 1.4.1: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> Zonder sleutel of driver komt de melding alleen als het geluid van Windows naar je AirPods gaat.</p>
+  <p class="notice"><strong>Nieuw in 1.4.2: pas je de grens voor de batterijmelding aan, dan vergelijkt Podbalk die meteen met de stand op het scherm.</strong> Verder komt de melding zonder sleutel of driver alleen als het geluid van Windows naar je AirPods gaat.</p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>76,2 MB (76.212.236 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>76,2 MB (76.212.342 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Windows 11 (64-bits, x64), op een pc met Bluetooth Low Energy</td></tr>
@@ -108,7 +108,7 @@ permalink: /downloads/
   <p class="notice"><strong>Deel het sleutelbestand met niemand.</strong> Wie het heeft, kan je AirPods in de buurt herkennen en hun batterij aflezen. Het bestand is niet versleuteld.</p>
 
   <h3 id="driver">Geluidsmodi op Windows (experimenteel)</h3>
-  <p>Podbalk 1.4.1 bevat ook een experimentele driver voor geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#windows-driver">wat er met de driver kan</a>. Je kiest zelf of je hem installeert. Zonder driver blijft Podbalk gewoon werken, en voor de meeste mensen is dat de beste keuze.</p>
+  <p>Podbalk 1.4.2 bevat ook een experimentele driver voor geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#windows-driver">wat er met de driver kan</a>. Je kiest zelf of je hem installeert. Zonder driver blijft Podbalk gewoon werken, en voor de meeste mensen is dat de beste keuze.</p>
   <p class="notice"><strong>Met deze driver is je pc minder goed beschermd tegen schadelijke software.</strong> Doe dit niet op een pc van je werk of met gevoelige gegevens. Een fout in een driver kan Windows laten vastlopen.</p>
   <h4>Wat je vooraf moet weten</h4>
   <ul>
@@ -128,7 +128,7 @@ permalink: /downloads/
     <li>Open Podbalk en klik onder in het venster op <strong>Geluidsmodi op Windows (experimenteel)</strong>. Klik daarna op <strong>Driver installeren</strong>.</li>
     <li>Verbind je AirPods met je pc.</li>
   </ol>
-  <p id="driver-opnieuw"><strong>Had je de driver van 1.3.0, 1.3.1 of 1.4.0 al?</strong> Installeer hem dan in Podbalk 1.4.1 één keer opnieuw, via <strong>Geluidsmodi op Windows (experimenteel)</strong>. Bij een latere versie van Podbalk moet dat ook.</p>
+  <p id="driver-opnieuw"><strong>Had je de driver van 1.3.0, 1.3.1, 1.4.0 of 1.4.1 al?</strong> Installeer hem dan in Podbalk 1.4.2 één keer opnieuw, via <strong>Geluidsmodi op Windows (experimenteel)</strong>. Bij een latere versie van Podbalk moet dat ook.</p>
   <h4>Verwijderen en beveiliging weer aanzetten</h4>
   <ol>
     <li>Klik in Podbalk op <strong>Geluidsmodi op Windows (experimenteel)</strong> en daarna op <strong>Driver verwijderen</strong>. Dat haalt de driver en het testcertificaat weg. Podbalk zelf blijft in Program Files staan en werkt verder zonder driver.</li>
@@ -183,7 +183,7 @@ permalink: /downloads/
 
   <h2 id="android">Podbalk volledig voor Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">Download de APK</a></p>
-  <p class="notice"><strong>Nieuw in 0.8.2: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> De knop voor de Windows-sleutel staat nu helemaal onderaan.</p>
+  <p class="notice"><strong>Nieuw in 0.8.3: pas je de grens voor de batterijmelding aan, dan vergelijkt Podbalk die meteen met de stand op het scherm.</strong> De melding springt nu ook kort in beeld.</p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.apk.version }}</td></tr>
@@ -196,7 +196,7 @@ permalink: /downloads/
       <tr><th scope="row">Getest op</th><td>Samsung Galaxy S23+ met Android 17, met AirPods 5 met draadloos oplaaddoosje</td></tr>
     </tbody>
   </table>
-  <p><strong>Heb je versie 0.7.0?</strong> Installeer dan 0.8.2. Daarin is ook een fout hersteld waardoor Podbalk je AirPods kon terughalen naar je telefoon als je ze met een ander apparaat verbond.</p>
+  <p><strong>Heb je versie 0.7.0?</strong> Installeer dan 0.8.3. Daarin is ook een fout hersteld waardoor Podbalk je AirPods kon terughalen naar je telefoon als je ze met een ander apparaat verbond.</p>
   <p>Deze app heet op je telefoon <strong>Podbalk volledig</strong>. Hij toont de batterij per 1% en bedient de geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#android">alle functies</a>. De app die nu via Google Play wordt <a href="#testers">getest</a>, heeft bij hetzelfde versienummer dezelfde functies. Een nieuwe versie kan in Google Play later verschijnen dan hier. Gebruik ze niet naast elkaar: twee apps die tegelijk met dezelfde AirPods verbinden, geven problemen.</p>
   <p>De app volgt de taal van je telefoon. Ondersteunt de app die taal niet, dan is hij in het Engels. Vanaf Android 13 kun je in de instellingen van Android ook een eigen taal voor de app kiezen.</p>
 

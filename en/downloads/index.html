@@ -28,12 +28,12 @@ permalink: /en/downloads/
 
   <h2 id="ubuntu">Podbalk for Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download the .deb package</a></p>
-  <p class="notice"><strong>New in 1.5.1: one limit for both AirPods and one for the case, for the low battery notification.</strong></p>
+  <p class="notice"><strong>New in 1.5.2: when you change the limit for the battery notification, Podbalk compares it with the level on the screen right away.</strong></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>30.5 kB (30,452 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>30.5 kB (30,538 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Ubuntu 25.04 or later, with GNOME 48, 49 or 50. The widget does not support newer versions of GNOME yet.</td></tr>
@@ -64,12 +64,12 @@ permalink: /en/downloads/
   <p>Podbalk shows the battery level of your AirPods in steps of 10%, or <a href="#sleutel">to the nearest 1% with a key</a> from Podbalk on Ubuntu or Android. There is an icon next to the clock and a window. Your music can pause when you take an AirPod out. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
   <p class="notice"><strong>Without a driver, this version does less than the ones for Ubuntu and Android.</strong> Choosing sound modes and conversation detection only work with an <a href="#driver">experimental driver</a>. You have to turn off Windows security features for it. For most people, we recommend Podbalk without the driver.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download for Windows 11</a></p>
-  <p class="notice"><strong>New in 1.4.1: one limit for both AirPods and one for the case, for the low battery notification.</strong> Without a key or the driver, the notification only appears when the sound of Windows goes to your AirPods.</p>
+  <p class="notice"><strong>New in 1.4.2: when you change the limit for the battery notification, Podbalk compares it with the level on the screen right away.</strong> Otherwise, without a key or the driver, the notification only appears when the sound of Windows goes to your AirPods.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>76.2 MB (76,212,236 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>76.2 MB (76,212,342 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Windows 11 (64-bit, x64), on a PC with Bluetooth Low Energy</td></tr>
@@ -108,7 +108,7 @@ permalink: /en/downloads/
   <p class="notice"><strong>Do not share the key file with anyone.</strong> Whoever has it can recognise your AirPods nearby and read their battery level. The file is not encrypted.</p>
 
   <h3 id="driver">Sound modes on Windows (experimental)</h3>
-  <p>Podbalk 1.4.1 also contains an experimental driver for sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#windows-driver">what the driver makes possible</a>. You decide whether to install it. Without the driver, Podbalk keeps working as usual, and for most people that is the best choice.</p>
+  <p>Podbalk 1.4.2 also contains an experimental driver for sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#windows-driver">what the driver makes possible</a>. You decide whether to install it. Without the driver, Podbalk keeps working as usual, and for most people that is the best choice.</p>
   <p class="notice"><strong>With this driver, your PC is less protected against malicious software.</strong> Do not do this on a work PC or one with sensitive data. A fault in a driver can crash Windows.</p>
   <h4>What you should know first</h4>
   <ul>
@@ -128,7 +128,7 @@ permalink: /en/downloads/
     <li>Open Podbalk and click <strong>Sound modes on Windows (experimental)</strong> at the bottom of the window. Then click <strong>Install driver</strong>.</li>
     <li>Connect your AirPods to your PC.</li>
   </ol>
-  <p id="driver-opnieuw"><strong>Already have the driver from 1.3.0, 1.3.1 or 1.4.0?</strong> Install it once more in Podbalk 1.4.1, using <strong>Sound modes on Windows (experimental)</strong>. You also need to do this with a later version of Podbalk.</p>
+  <p id="driver-opnieuw"><strong>Already have the driver from 1.3.0, 1.3.1, 1.4.0 or 1.4.1?</strong> Install it once more in Podbalk 1.4.2, using <strong>Sound modes on Windows (experimental)</strong>. You also need to do this with a later version of Podbalk.</p>
   <h4>Removing it and turning security back on</h4>
   <ol>
     <li>In Podbalk, click <strong>Sound modes on Windows (experimental)</strong> and then <strong>Remove driver</strong>. This removes the driver and the test certificate. Podbalk itself stays in Program Files and keeps working without the driver.</li>
@@ -183,7 +183,7 @@ permalink: /en/downloads/
 
   <h2 id="android">Podbalk volledig for Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">Download the APK</a></p>
-  <p class="notice"><strong>New in 0.8.2: one limit for both AirPods and one for the case, for the low battery notification.</strong> The button for the Windows key is now at the very bottom.</p>
+  <p class="notice"><strong>New in 0.8.3: when you change the limit for the battery notification, Podbalk compares it with the level on the screen right away.</strong> The notification now also pops up briefly.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.apk.version }}</td></tr>
@@ -196,7 +196,7 @@ permalink: /en/downloads/
       <tr><th scope="row">Tested on</th><td>Samsung Galaxy S23+ with Android 17, using AirPods 5 with a wireless charging case</td></tr>
     </tbody>
   </table>
-  <p><strong>Do you have version 0.7.0?</strong> Then install 0.8.2. It also fixes an error that could make Podbalk pull your AirPods back to your phone when you connected them to another device.</p>
+  <p><strong>Do you have version 0.7.0?</strong> Then install 0.8.3. It also fixes an error that could make Podbalk pull your AirPods back to your phone when you connected them to another device.</p>
   <p>On your phone this app is called <strong>Podbalk volledig</strong>. ‘Volledig’ is Dutch for ‘full’. It shows the battery level to the nearest 1% and controls the sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#android">all features</a>. The app now being <a href="#testers">tested</a> through Google Play has the same features at the same version number. A new version may appear on Google Play later than here. Do not use them side by side: two apps connecting to the same AirPods at once cause problems.</p>
   <p>The app follows your phone’s language. If the app does not support that language, it is in English. From Android 13, you can also choose a separate language for the app in Android’s settings.</p>
 

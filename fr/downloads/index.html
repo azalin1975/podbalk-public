@@ -28,12 +28,12 @@ permalink: /fr/downloads/
 
   <h2 id="ubuntu">Podbalk pour Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Télécharger le paquet .deb</a></p>
-  <p class="notice"><strong>Nouveau dans la 1.5.1 : un seuil pour les deux AirPods et un pour le boîtier, pour la notification de batterie faible.</strong></p>
+  <p class="notice"><strong>Nouveau dans la 1.5.2 : quand vous modifiez le seuil de la notification de batterie, Podbalk le compare aussitôt au niveau affiché à l’écran.</strong></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">Fichier</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Taille</th><td>30,5 ko (30 452 octets)</td></tr>
+      <tr><th scope="row">Taille</th><td>30,5 ko (30 538 octets)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
       <tr><th scope="row">Langues</th><td>Néerlandais, anglais, allemand, français et espagnol</td></tr>
       <tr><th scope="row">Configuration requise</th><td>Ubuntu 25.04 ou version ultérieure, avec GNOME 48, 49 ou 50. Le widget n’est pas encore compatible avec les versions plus récentes de GNOME.</td></tr>
@@ -64,12 +64,12 @@ permalink: /fr/downloads/
   <p>Podbalk affiche la batterie de vos AirPods par paliers de 10 %, ou <a href="#sleutel">à 1 % près avec une clé</a> de Podbalk sur Ubuntu ou Android. Il y a une icône à côté de l’horloge et une fenêtre. Votre musique peut se mettre en pause quand vous retirez un AirPod. Consultez <a href="{{ '/fr/features/' | relative_url }}#windows">toutes les fonctions</a>.</p>
   <p class="notice"><strong>Sans pilote, cette version en fait moins que celles pour Ubuntu et Android.</strong> Choisir le mode d’écoute et la détection des conversations ne marchent qu’avec un <a href="#driver">pilote expérimental</a>. Il faut pour cela désactiver des protections de Windows. À la plupart des gens, nous recommandons Podbalk sans pilote.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Télécharger pour Windows 11</a></p>
-  <p class="notice"><strong>Nouveau dans la 1.4.1 : un seuil pour les deux AirPods et un pour le boîtier, pour la notification de batterie faible.</strong> Sans clé ni pilote, la notification n’apparaît que si le son de Windows va vers vos AirPods.</p>
+  <p class="notice"><strong>Nouveau dans la 1.4.2 : quand vous modifiez le seuil de la notification de batterie, Podbalk le compare aussitôt au niveau affiché à l’écran.</strong> Sinon, sans clé ni pilote, la notification n’apparaît que si le son de Windows va vers vos AirPods.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Fichier</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Taille</th><td>76,2 Mo (76 212 236 octets)</td></tr>
+      <tr><th scope="row">Taille</th><td>76,2 Mo (76 212 342 octets)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Langues</th><td>Néerlandais, anglais, allemand, français et espagnol</td></tr>
       <tr><th scope="row">Configuration requise</th><td>Windows 11 (64 bits, x64), sur un PC doté du Bluetooth Low Energy</td></tr>
@@ -108,7 +108,7 @@ permalink: /fr/downloads/
   <p class="notice"><strong>Ne partagez le fichier de clé avec personne.</strong> Quiconque le possède peut reconnaître vos AirPods à proximité et lire leur batterie. Le fichier n’est pas chiffré.</p>
 
   <h3 id="driver">Modes d’écoute sous Windows (expérimental)</h3>
-  <p>Podbalk 1.4.1 contient aussi un pilote expérimental pour les modes d’écoute et la détection des conversations. Consultez <a href="{{ '/fr/features/' | relative_url }}#windows-driver">ce que permet le pilote</a>. C’est à vous de choisir de l’installer ou non. Sans pilote, Podbalk fonctionne comme d’habitude, et pour la plupart des gens c’est le meilleur choix.</p>
+  <p>Podbalk 1.4.2 contient aussi un pilote expérimental pour les modes d’écoute et la détection des conversations. Consultez <a href="{{ '/fr/features/' | relative_url }}#windows-driver">ce que permet le pilote</a>. C’est à vous de choisir de l’installer ou non. Sans pilote, Podbalk fonctionne comme d’habitude, et pour la plupart des gens c’est le meilleur choix.</p>
   <p class="notice"><strong>Avec ce pilote, votre PC est moins bien protégé contre les logiciels malveillants.</strong> Ne le faites pas sur un PC professionnel ou contenant des données sensibles. Une erreur dans un pilote peut faire planter Windows.</p>
   <h4>Ce qu’il faut savoir avant</h4>
   <ul>
@@ -128,7 +128,7 @@ permalink: /fr/downloads/
     <li>Ouvrez Podbalk et cliquez en bas de la fenêtre sur <strong>Modes d’écoute sous Windows (expérimental)</strong>. Cliquez ensuite sur <strong>Installer le pilote</strong>.</li>
     <li>Connectez vos AirPods à votre PC.</li>
   </ol>
-  <p id="driver-opnieuw"><strong>Vous aviez déjà le pilote de la 1.3.0, de la 1.3.1 ou de la 1.4.0 ?</strong> Réinstallez-le une fois dans Podbalk 1.4.1, avec <strong>Modes d’écoute sous Windows (expérimental)</strong>. Il faudra aussi le faire avec une version ultérieure de Podbalk.</p>
+  <p id="driver-opnieuw"><strong>Vous aviez déjà le pilote de la 1.3.0, de la 1.3.1, de la 1.4.0 ou de la 1.4.1 ?</strong> Réinstallez-le une fois dans Podbalk 1.4.2, avec <strong>Modes d’écoute sous Windows (expérimental)</strong>. Il faudra aussi le faire avec une version ultérieure de Podbalk.</p>
   <h4>Supprimer le pilote et réactiver les protections</h4>
   <ol>
     <li>Dans Podbalk, cliquez sur <strong>Modes d’écoute sous Windows (expérimental)</strong>, puis sur <strong>Supprimer le pilote</strong>. Cela supprime le pilote et le certificat de test. Podbalk lui-même reste dans Program Files et continue de fonctionner sans pilote.</li>
@@ -183,7 +183,7 @@ permalink: /fr/downloads/
 
   <h2 id="android">Podbalk volledig pour Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">Télécharger l’APK</a></p>
-  <p class="notice"><strong>Nouveau dans la 0.8.2 : un seuil pour les deux AirPods et un pour le boîtier, pour la notification de batterie faible.</strong> Le bouton pour la clé Windows se trouve maintenant tout en bas.</p>
+  <p class="notice"><strong>Nouveau dans la 0.8.3 : quand vous modifiez le seuil de la notification de batterie, Podbalk le compare aussitôt au niveau affiché à l’écran.</strong> La notification s’affiche maintenant aussi brièvement à l’écran.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.apk.version }}</td></tr>
@@ -196,7 +196,7 @@ permalink: /fr/downloads/
       <tr><th scope="row">Testé sur</th><td>Samsung Galaxy S23+ sous Android 17, avec des AirPods 5 à boîtier de charge sans fil</td></tr>
     </tbody>
   </table>
-  <p><strong>Vous avez la version 0.7.0 ?</strong> Installez la 0.8.2. Elle corrige aussi une erreur à cause de laquelle Podbalk pouvait ramener vos AirPods vers votre téléphone quand vous les connectiez à un autre appareil.</p>
+  <p><strong>Vous avez la version 0.7.0 ?</strong> Installez la 0.8.3. Elle corrige aussi une erreur à cause de laquelle Podbalk pouvait ramener vos AirPods vers votre téléphone quand vous les connectiez à un autre appareil.</p>
   <p>Sur votre téléphone, cette application s’appelle <strong>Podbalk volledig</strong>. « Volledig » signifie « complet » en néerlandais. Elle affiche la batterie à 1 % près et commande les modes sonores et la détection des conversations. Consultez <a href="{{ '/fr/features/' | relative_url }}#android">toutes les fonctions</a>. L’application actuellement <a href="#testers">testée</a> via Google Play a les mêmes fonctions à numéro de version égal. Une nouvelle version peut paraître plus tard sur Google Play qu’ici. N’utilisez pas les deux côte à côte : deux applications connectées en même temps aux mêmes AirPods posent problème.</p>
   <p>L’application suit la langue de votre téléphone. Si elle ne prend pas cette langue en charge, elle s’affiche en anglais. À partir d’Android 13, vous pouvez aussi choisir une langue propre à l’application dans les réglages d’Android.</p>
 
