@@ -27,8 +27,8 @@
       </div>
       <div class="col-lg-7">
         <div class="hero-art">
-          <img class="shot" src="{{ '/assets/img/ubuntu-bovenbalk.webp' | relative_url }}" width="444" height="372" alt="{{ h.alt_bar }}">
-          <img class="phone" src="{{ '/assets/img/android-app-' | append: page.lang | append: '.webp' | relative_url }}" width="822" height="1233" alt="{{ h.alt_phone }}">
+          <img class="shot" src="{{ '/assets/img/ubuntu-bovenbalk-' | append: page.lang | append: '.webp' | relative_url }}" width="450" height="466" alt="{{ h.alt_bar }}">
+          <img class="phone" src="{{ '/assets/img/android-app-' | append: page.lang | append: '.webp' | relative_url }}" width="822" height="1736" alt="{{ h.alt_phone }}">
         </div>
       </div>
     </div>
@@ -69,7 +69,7 @@
       <button type="button" aria-pressed="false">{{ h.tab3 }}</button>
     </div>
     <div class="example">
-      <figure><img class="window" src="{{ '/assets/img/ubuntu-app.webp' | relative_url }}" width="440" height="790" loading="lazy" alt="{{ h.alt1 }}"></figure>
+      <figure><img class="window" src="{{ '/assets/img/ubuntu-app-' | append: page.lang | append: '.webp' | relative_url }}" width="440" height="930" loading="lazy" alt="{{ h.alt1 }}"></figure>
       <div>
         <h3>{{ h.ex1 }}</h3>
         <p class="dim">{{ h.ex1_a }}</p>
@@ -78,8 +78,8 @@
     </div>
     <div class="example">
       <figure>
-        <img class="light-only window shot" src="{{ '/assets/img/windows-app-' | append: page.lang | append: '-licht.webp' | relative_url }}" width="414" height="{% if page.lang == 'de' or page.lang == 'fr' %}758{% else %}742{% endif %}" loading="lazy" alt="{{ h.alt5 }}">
-        <img class="dark-only window shot" src="{{ '/assets/img/windows-app-' | append: page.lang | append: '-donker.webp' | relative_url }}" width="414" height="{% if page.lang == 'de' or page.lang == 'fr' %}758{% else %}742{% endif %}" loading="lazy" alt="{{ h.alt5 }}">
+        <img class="light-only window shot" src="{{ '/assets/img/windows-app-' | append: page.lang | append: '-licht.webp' | relative_url }}" width="414" height="{% if page.lang == 'fr' %}932{% else %}{% if page.lang == 'nl' or page.lang == 'de' %}916{% else %}900{% endif %}{% endif %}" loading="lazy" alt="{{ h.alt5 }}">
+        <img class="dark-only window shot" src="{{ '/assets/img/windows-app-' | append: page.lang | append: '-donker.webp' | relative_url }}" width="414" height="{% if page.lang == 'fr' %}932{% else %}{% if page.lang == 'nl' or page.lang == 'de' %}916{% else %}900{% endif %}{% endif %}" loading="lazy" alt="{{ h.alt5 }}">
       </figure>
       <div>
         <h3>{{ h.ex4 }}</h3>
@@ -88,7 +88,7 @@
       </div>
     </div>
     <div class="example">
-      <figure><img class="phone" src="{{ '/assets/img/android-app-' | append: page.lang | append: '.webp' | relative_url }}" width="822" height="1233" loading="lazy" alt="{{ h.alt2 }}"></figure>
+      <figure><img class="phone" src="{{ '/assets/img/android-app-' | append: page.lang | append: '.webp' | relative_url }}" width="822" height="1736" loading="lazy" alt="{{ h.alt2 }}"></figure>
       <div>
         <h3>{{ h.ex2 }}</h3>
         <p class="dim">{{ h.ex2_a }}</p>

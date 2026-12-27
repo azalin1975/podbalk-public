@@ -24,8 +24,8 @@ home:
   fact1: Geen account
   fact2: Geen reclame
   fact3: Gegevens blijven op je apparaat
-  alt_bar: 'Podbalk in de bovenbalk van Ubuntu: links 85%, rechts 82%, doosje 64% en nog ongeveer 4 uur en 5 minuten luisteren'
-  alt_phone: 'Podbalk op Android: links 85%, rechts 82%, doosje 64%, met de geluidsmodus op adaptief'
+  alt_bar: 'Podbalk in de bovenbalk van Ubuntu: links 85%, rechts 82%, doosje 64% en nog ongeveer 4 uur en 5 minuten luisteren, met daaronder geavanceerde instellingen en alle informatie'
+  alt_phone: 'Podbalk op Android: links 85%, rechts 82%, doosje 64%, met de geluidsmodus op adaptief, en de melding bij een bijna lege batterij met een grens voor de oortjes en het doosje'
   topics: Wat je met Podbalk doet
   battery: Batterij per onderdeel
   battery_text: Je ziet links, rechts en het doosje apart. Groen betekent dat het onderdeel laadt, rood dat er 20% of minder over is.
@@ -39,11 +39,11 @@ home:
   tab1: Ubuntu, app-venster
   tab2: Android, app
   tab3: Android, widgets
-  alt1: Het venster van Podbalk op Ubuntu met de batterijstanden, vier geluidsmodi en instellingen
+  alt1: 'Het venster van Podbalk op Ubuntu met de batterijstanden, vier geluidsmodi en instellingen, en de melding bij een bijna lege batterij met een grens voor de oortjes en het doosje'
   ex1: Het venster op Ubuntu
   ex1_a: 'Hier staat alles bij elkaar: de batterij per 1%, de geluidsmodus, gespreksdetectie en pauzeren bij uitdoen. Onder <strong>Alle informatie</strong> vind je onder meer het model en de firmware.'
   ex1_b: Dezelfde bediening zit in de widget in de bovenbalk. Die verschijnt zodra je AirPods verbonden zijn.
-  alt2: De Android-app met batterijstanden, luistertijd, geluidsmodi en gespreksdetectie
+  alt2: 'De Android-app met batterijstanden, luistertijd, geluidsmodi en gespreksdetectie, en de melding bij een bijna lege batterij met een grens voor de oortjes en het doosje'
   ex2: De app op Android
   ex2_a: Is de app rechtstreeks met je AirPods verbonden, dan zie je de batterij per 1% en kies je de geluidsmodus. Zonder die verbinding leest Podbalk het signaal dat AirPods zelf uitzenden. Dat gaat in stappen van 10%.
   ex2_b: Je ziet ook of een oortje in je oor zit of laadt, en hoe lang geleden het doosje is gemeten.
@@ -77,7 +77,7 @@ home:
   tester_text: Help mee om Podbalk voor iedereen in Google Play te krijgen. We zoeken minstens 12 mensen die de app 14 dagen gebruiken.
   tester_button: Word tester
   tab4: Windows, venster
-  alt5: 'Podbalk op Windows 11: links 80%, rechts 70%, doosje 60% en nog ongeveer 3,5 tot 5 uur luisteren'
+  alt5: 'Podbalk op Windows 11: links 80%, rechts 70%, doosje 60% en nog ongeveer 3,5 tot 5 uur luisteren, en de melding bij een bijna lege batterij met een grens voor de oortjes en het doosje'
   ex4: Het venster op Windows 11
   ex4_a: Je ziet de batterij per 10%, of per 1% met een sleutel uit Podbalk op Ubuntu of Android. Ook zie je of een oortje in je oor zit, wat je AirPods doen en wanneer het doosje is gemeten. Bij de klok staat een pictogram met twee staafjes, voor links en rechts.
   ex4_b: Je muziek pauzeert als je een oortje uitdoet. Dat kun je uitzetten. Geluidsmodi en gespreksdetectie werken alleen met een experimentele driver. Daarvoor moet je beveiliging van Windows uitzetten. Lees daarom eerst de risico's op de downloadpagina.

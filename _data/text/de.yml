@@ -26,8 +26,8 @@ home:
   fact1: Kein Konto
   fact2: Keine Werbung
   fact3: Daten bleiben auf deinem Gerät
-  alt_bar: 'Podbalk in der oberen Leiste von Ubuntu: links 85 %, rechts 82 %, Case 64 % und noch etwa 4 Stunden und 5 Minuten Hörzeit'
-  alt_phone: 'Podbalk unter Android: links 85 %, rechts 82 %, Case 64 %, Klangmodus auf Adaptiv'
+  alt_bar: 'Podbalk in der oberen Leiste von Ubuntu: links 85 %, rechts 82 %, Case 64 % und noch etwa 4 Stunden und 5 Minuten Hörzeit, darunter erweiterte Einstellungen und alle Informationen'
+  alt_phone: 'Podbalk unter Android: links 85 %, rechts 82 %, Case 64 %, Klangmodus auf Adaptiv, dazu der Hinweis bei niedrigem Akkustand mit einer Grenze für die Ohrhörer und das Case'
   topics: Was Podbalk kann
   battery: Akkustand für jedes Teil
   battery_text: Du siehst links, rechts und das Case einzeln. Grün heißt, dass ein Teil lädt. Rot heißt, dass noch höchstens 20 % übrig sind.
@@ -41,11 +41,11 @@ home:
   tab1: Ubuntu, App-Fenster
   tab2: Android, App
   tab3: Android, Widgets
-  alt1: Das Podbalk-Fenster unter Ubuntu mit Akkuständen, vier Klangmodi und Einstellungen
+  alt1: 'Das Podbalk-Fenster unter Ubuntu mit Akkuständen, vier Klangmodi und Einstellungen, dazu der Hinweis bei niedrigem Akkustand mit einer Grenze für die Ohrhörer und das Case'
   ex1: Das Fenster unter Ubuntu
   ex1_a: 'Hier findest du alles an einem Ort: den Akkustand auf 1 % genau, den Klangmodus, die Gesprächserkennung und das Pausieren beim Herausnehmen. Unter <strong>Alle Informationen</strong> stehen zum Beispiel Modell und Firmware.'
   ex1_b: Das Widget in der oberen Leiste bietet dieselbe Bedienung. Es erscheint, sobald deine AirPods verbunden sind.
-  alt2: Die Android-App mit Akkuständen, Hörzeit, Klangmodi und Gesprächserkennung
+  alt2: 'Die Android-App mit Akkuständen, Hörzeit, Klangmodi und Gesprächserkennung, dazu der Hinweis bei niedrigem Akkustand mit einer Grenze für die Ohrhörer und das Case'
   ex2: Die App unter Android
   ex2_a: Ist die App direkt mit deinen AirPods verbunden, siehst du den Akkustand auf 1 % genau und wählst den Klangmodus. Ohne diese Verbindung liest Podbalk das Signal, das AirPods selbst aussenden. Es meldet den Akkustand in Schritten von 10 %.
   ex2_b: Du siehst auch, ob ein AirPod im Ohr ist oder lädt und wie lange die Messung des Case her ist.
@@ -77,7 +77,7 @@ home:
   tester_text: Hilf mit, Podbalk für alle zu Google Play zu bringen. Wir suchen mindestens 12 Personen, die die App 14 Tage lang nutzen.
   tester_button: Jetzt mittesten
   tab4: Windows, Fenster
-  alt5: 'Podbalk unter Windows 11: links 80 %, rechts 70 %, Case 60 % und noch etwa 3,5 bis 5 Stunden Wiedergabe'
+  alt5: 'Podbalk unter Windows 11: links 80 %, rechts 70 %, Case 60 % und noch etwa 3,5 bis 5 Stunden Wiedergabe, dazu der Hinweis bei niedrigem Akkustand mit einer Grenze für die Ohrhörer und das Case'
   ex4: Das Fenster unter Windows 11
   ex4_a: Du siehst den Akkustand in Schritten von 10 %, oder auf 1 % genau mit einem Schlüssel aus Podbalk unter Ubuntu oder Android. Du siehst auch, ob ein AirPod im Ohr ist, was deine AirPods gerade tun und wann das Case gemessen wurde. Neben der Uhr steht ein Symbol mit zwei Balken, für links und rechts.
   ex4_b: Deine Musik pausiert, wenn du einen AirPod herausnimmst. Das kannst du ausschalten. Klangmodi und Gesprächserkennung funktionieren nur mit einem experimentellen Treiber. Dafür musst du Schutzfunktionen von Windows ausschalten. Lies deshalb zuerst die Risiken auf der Downloadseite.

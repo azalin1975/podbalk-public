@@ -26,8 +26,8 @@ home:
   fact1: Sin cuenta
   fact2: Sin publicidad
   fact3: Tus datos se quedan en tu dispositivo
-  alt_bar: 'Podbalk en la barra superior de Ubuntu: izquierdo 85 %, derecho 82 %, estuche 64 % y unas 4 horas y 5 minutos de escucha restantes'
-  alt_phone: 'Podbalk en Android: izquierdo 85 %, derecho 82 %, estuche 64 %, con el modo de sonido adaptativo'
+  alt_bar: 'Podbalk en la barra superior de Ubuntu: izquierdo 85 %, derecho 82 %, estuche 64 % y unas 4 horas y 5 minutos de escucha restantes, con los ajustes avanzados y toda la información debajo'
+  alt_phone: 'Podbalk en Android: izquierdo 85 %, derecho 82 %, estuche 64 %, con el modo de sonido adaptativo, y el aviso de batería baja con un límite para los auriculares y el estuche'
   topics: Qué hace Podbalk
   battery: La batería de cada parte
   battery_text: Ves por separado el izquierdo, el derecho y el estuche. El verde indica que se está cargando y el rojo, que queda un 20 % o menos.
@@ -41,11 +41,11 @@ home:
   tab1: Ubuntu, ventana
   tab2: Android, aplicación
   tab3: Android, widgets
-  alt1: La ventana de Podbalk en Ubuntu con los niveles de batería, cuatro modos de sonido y ajustes
+  alt1: 'La ventana de Podbalk en Ubuntu con los niveles de batería, cuatro modos de sonido y ajustes, y el aviso de batería baja con un límite para los auriculares y el estuche'
   ex1: La ventana en Ubuntu
   ex1_a: 'Todo está en un mismo sitio: la batería con una precisión del 1 %, el modo de sonido, la detección de conversaciones y la pausa al quitarte un AirPod. En <strong>Toda la información</strong> encuentras, entre otros datos, el modelo y el firmware.'
   ex1_b: El widget de la barra superior ofrece los mismos controles. Aparece en cuanto se conectan tus AirPods.
-  alt2: La aplicación para Android con los niveles de batería, el tiempo de escucha, los modos de sonido y la detección de conversaciones
+  alt2: 'La aplicación para Android con los niveles de batería, el tiempo de escucha, los modos de sonido y la detección de conversaciones, y el aviso de batería baja con un límite para los auriculares y el estuche'
   ex2: La aplicación en Android
   ex2_a: Cuando la aplicación está conectada directamente a tus AirPods, ves la batería con una precisión del 1 % y eliges el modo de sonido. Sin esa conexión, Podbalk lee la señal que emiten los propios AirPods. Esa señal indica la batería en pasos del 10 %.
   ex2_b: También ves si un AirPod está en tu oído o cargándose, y cuánto hace que se midió el estuche.
@@ -77,7 +77,7 @@ home:
   tester_text: Ayúdanos a llevar Podbalk a todo el mundo en Google Play. Buscamos al menos 12 personas que usen la aplicación durante 14 días.
   tester_button: Participar en la prueba
   tab4: Windows, ventana
-  alt5: 'Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes'
+  alt5: 'Podbalk en Windows 11: izquierdo 80 %, derecho 70 %, estuche 60 % y unas 3,5 a 5 horas de escucha restantes, y el aviso de batería baja con un límite para los auriculares y el estuche'
   ex4: La ventana en Windows 11
   ex4_a: Ves la batería en pasos del 10 %, o con una precisión del 1 % con una clave de Podbalk en Ubuntu o Android. También ves si llevas puesto un AirPod, qué hacen tus AirPods y cuándo se midió el estuche. Junto al reloj hay un icono con dos barras, para izquierda y derecha.
   ex4_b: Tu música se pausa cuando te quitas un AirPod. Puedes desactivarlo. Los modos de sonido y la detección de conversaciones solo funcionan con un controlador experimental. Para ello hay que desactivar protecciones de Windows, así que lee primero los riesgos en la página de descargas.
