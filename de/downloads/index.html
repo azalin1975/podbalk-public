@@ -11,6 +11,8 @@ permalink: /de/downloads/
   <p class="lead">Hier findest du Podbalk für Ubuntu, Podbalk für Windows 11 und Podbalk volledig für Android. Für die Version bei Google Play suchen wir <a href="#testers">Testpersonen</a>.</p>
   {% include gewijzigd.html %}
 
+  <p class="notice" id="problemen"><strong>Podbalk wurde bisher nur begrenzt getestet.</strong> Hast du ein Problem? Melde es über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
+
   <nav class="summary" aria-labelledby="versies">
     <p id="versies"><strong>Wähle deine Version</strong></p>
     <ul class="toc">
@@ -26,7 +28,7 @@ permalink: /de/downloads/
 
   <h2 id="ubuntu">Podbalk für Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">.deb-Paket herunterladen</a></p>
-  <p class="notice"><strong>Neu in 1.5.1: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Diese Version ist auf dem Laptop des Anbieters installiert, aber der Hinweis wurde noch nicht mit echten AirPods getestet. Sag dem Anbieter, ob der Hinweis bei dir funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
+  <p class="notice"><strong>Neu in 1.5.1: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong></p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
@@ -62,7 +64,7 @@ permalink: /de/downloads/
   <p>Podbalk zeigt den Akkustand deiner AirPods in Schritten von 10 %, oder <a href="#sleutel">auf 1 % genau mit einem Schlüssel</a> aus Podbalk unter Ubuntu oder Android. Es gibt ein Symbol neben der Uhr und ein Fenster. Deine Musik kann pausieren, wenn du einen AirPod herausnimmst. Hier siehst du <a href="{{ '/de/features/' | relative_url }}#windows">alle Funktionen</a>.</p>
   <p class="notice"><strong>Ohne Treiber kann diese Version weniger als die für Ubuntu und Android.</strong> Geräuschmodi wählen und Gesprächserkennung funktionieren nur mit einem <a href="#driver">experimentellen Treiber</a>. Dafür musst du Schutzfunktionen von Windows ausschalten. Den meisten empfehlen wir Podbalk ohne Treiber.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Für Windows 11 herunterladen</a></p>
-  <p class="notice"><strong>Neu in 1.4.1: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Diese Version wurde auf einem Windows-Rechner von GitHub getestet, nicht mit echten AirPods. Sag dem Anbieter, ob der Hinweis bei dir funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>. Ohne Schlüssel oder Treiber kommt der Hinweis nur, wenn der Ton von Windows an deine AirPods geht.</p>
+  <p class="notice"><strong>Neu in 1.4.1: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Ohne Schlüssel oder Treiber kommt der Hinweis nur, wenn der Ton von Windows an deine AirPods geht.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
@@ -71,7 +73,7 @@ permalink: /de/downloads/
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Windows 11 (64 Bit, x64), auf einem PC mit Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getestet auf</th><td>Windows 11 in einer virtuellen Maschine, mit AirPods 5 mit kabellosem Ladecase (eine frühere Version). Version 1.4.1 wurde auf einem Windows-Rechner von GitHub getestet, nicht mit echten AirPods.</td></tr>
+      <tr><th scope="row">Getestet auf</th><td>Windows 11 in einer virtuellen Maschine, mit AirPods 5 mit kabellosem Ladecase</td></tr>
     </tbody>
   </table>
   <p>Podbalk richtet sich nach der Sprache von Windows. Unterstützt Podbalk diese Sprache nicht, erscheint es auf Englisch.</p>
@@ -104,7 +106,6 @@ permalink: /de/downloads/
     <li>Lösche die Schlüsseldatei auf deinem Telefon oder Ubuntu-Computer und auf deinem Windows-PC. Hast du einen USB-Stick benutzt, lösche sie auch dort.</li>
   </ol>
   <p class="notice"><strong>Gib die Schlüsseldatei an niemanden weiter.</strong> Wer sie hat, kann deine AirPods in der Nähe erkennen und ihren Akkustand ablesen. Die Datei ist nicht verschlüsselt.</p>
-  <p>Beide Wege, mit Ubuntu und mit Android 0.6.0, wurden mit AirPods 5 mit kabellosem Ladecase getestet. Der Schlüssel blieb dabei nach erneutem Koppeln gleich. Andere Modelle und das Zurücksetzen auf Werkseinstellungen wurden nicht getestet.</p>
 
   <h3 id="driver">Geräuschmodi unter Windows (experimentell)</h3>
   <p>Podbalk 1.4.1 enthält auch einen experimentellen Treiber für Geräuschmodi und Gesprächserkennung. Hier siehst du, <a href="{{ '/de/features/' | relative_url }}#windows-driver">was mit dem Treiber möglich ist</a>. Du entscheidest selbst, ob du ihn installierst. Ohne Treiber funktioniert Podbalk wie gewohnt, und für die meisten ist das die beste Wahl.</p>
@@ -116,7 +117,6 @@ permalink: /de/downloads/
     <li><strong>Administratorrechte.</strong> Windows fragt beim Installieren und Entfernen danach. Nach der Installation vertraut Windows dem Testzertifikat von Podbalk.</li>
     <li><strong>Podbalk kommt nach Program Files.</strong> Beim Installieren des Treibers wird Podbalk in <code>C:\Program Files\Podbalk</code> abgelegt. Der Treiber lässt nur diese Kopie zu und keine anderen Programme. Schadsoftware, die Podbalk selbst missbraucht, hält das nicht auf. Startest du dieselbe Version von einem anderen Ort, öffnet sich die Kopie in Program Files.</li>
     <li><strong>Nur für einen x64-Prozessor.</strong> Auf einem PC mit ARM-Prozessor bietet die App den Treiber nicht an.</li>
-    <li><strong>Nur begrenzt getestet.</strong> Der Anbieter hat den Treiber mit AirPods 5 in einer virtuellen Maschine mit Windows 11 getestet, nicht auf einem normalen PC. Dabei wurde auch getestet, dass der neue Treiber Podbalk 1.3.0 abweist.</li>
   </ul>
   <h4>Installieren auf eigenes Risiko</h4>
   <p>Möchtest du den Treiber trotzdem nutzen, geht das so:</p>
@@ -156,7 +156,7 @@ permalink: /de/downloads/
   <h2 id="testers">Podbalk für Android mittesten</h2>
   <p><strong>Podbalk 0.8.2 wird gerade über Google Play getestet.</strong> Wer mittestet, bekommt dort diese Version. Andere können die App dort noch nicht finden. Zuerst müssen mindestens 12 Personen 14 Tage am Stück mittesten. Erst danach kann der Anbieter bei Google beantragen, die App für alle verfügbar zu machen.</p>
   <p class="my-4"><a class="btn btn-primary" href="mailto:alexvanniel@gmail.com?subject=Podbalk%20f%C3%BCr%20Android%20mittesten">Per E-Mail anmelden</a></p>
-  <p class="notice"><strong>Neu in 0.8.2: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Die Schaltfläche für den Windows-Schlüssel steht jetzt ganz unten. Diese Version wurde noch nicht auf einem Telefon getestet. Sag dem Anbieter, ob bei dir alles funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
+  <p class="notice"><strong>Neu in 0.8.2: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Die Schaltfläche für den Windows-Schlüssel steht jetzt ganz unten.</p>
 
   <h3>Was du brauchst</h3>
   <ul>
@@ -176,7 +176,6 @@ permalink: /de/downloads/
 
   <h3>Gut zu wissen</h3>
   <ul>
-    <li><strong>Nur begrenzt getestet.</strong> Podbalk wurde nur mit AirPods 5 mit kabellosem Ladecase auf einem Samsung Galaxy S23+ mit Android 17 getestet (Version 0.8.1). Auf anderen Telefonen oder mit anderen AirPods funktioniert vielleicht nicht alles. Gerade deshalb ist deine Hilfe willkommen.</li>
     <li><strong>Keine offizielle Funktion.</strong> Auch diese App nutzt für die direkte Verbindung eine versteckte Android-Funktion.</li>
     <li><strong>Hast du Podbalk volledig schon?</strong> Entferne diese App zuerst. Zwei Apps, die sich gleichzeitig mit denselben AirPods verbinden, machen Probleme.</li>
   </ul>
@@ -184,7 +183,7 @@ permalink: /de/downloads/
 
   <h2 id="android">Podbalk volledig für Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">APK herunterladen</a></p>
-  <p class="notice"><strong>Neu in 0.8.2: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Die Schaltfläche für den Windows-Schlüssel steht jetzt ganz unten. Diese Version wurde noch nicht auf einem Telefon getestet. Sag dem Anbieter, ob bei dir alles funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
+  <p class="notice"><strong>Neu in 0.8.2: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Die Schaltfläche für den Windows-Schlüssel steht jetzt ganz unten.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.apk.version }}</td></tr>
@@ -194,7 +193,7 @@ permalink: /de/downloads/
       <tr><th scope="row">App-ID</th><td><code>nl.podbalk.volledig</code></td></tr>
       <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Android 12 oder neuer, mit Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getestet auf</th><td>Nur auf einem Samsung Galaxy S23+ mit Android 17, mit AirPods 5 mit kabellosem Ladecase (Version 0.8.1). Version 0.8.2 wurde noch nicht auf einem Telefon getestet.</td></tr>
+      <tr><th scope="row">Getestet auf</th><td>Samsung Galaxy S23+ mit Android 17, mit AirPods 5 mit kabellosem Ladecase</td></tr>
     </tbody>
   </table>
   <p><strong>Hast du Version 0.7.0?</strong> Dann installiere 0.8.2. Sie behebt auch einen Fehler, durch den Podbalk deine AirPods auf dein Telefon zurückholen konnte, wenn du sie mit einem anderen Gerät verbunden hast.</p>
@@ -204,7 +203,7 @@ permalink: /de/downloads/
   <h3 id="vooraf">Was du vorab wissen solltest</h3>
   <ul>
     <li><strong>Keine offizielle Funktion.</strong> Die direkte Verbindung zu deinen AirPods nutzt eine versteckte Android-Funktion. Google stellt sie Apps nicht offiziell zur Verfügung.</li>
-    <li><strong>Nur begrenzt getestet.</strong> Auf anderen Telefonen, mit anderen Android-Versionen und anderen AirPods kann die Verbindung scheitern.</li>
+    <li><strong>Das Verbinden klappt nicht immer.</strong> Auf manchen Telefonen, mit manchen Android-Versionen und manchen AirPods kann es scheitern.</li>
     <li><strong>Ein Android-Update kann die Verbindung unbrauchbar machen.</strong> Google kann die versteckte Funktion ändern oder entfernen.</li>
     <li><strong>Wenn die Verbindung nicht gelingt,</strong> zeigt die App den Akkustand in Schritten von 10 %. Die Klangmodi und anderen zusätzlichen Funktionen gehen dann nicht.</li>
     <li><strong>Keine automatischen Updates.</strong> Neue Versionen bekommst du auf dieser Seite.</li>

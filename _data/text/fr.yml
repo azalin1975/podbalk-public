@@ -62,7 +62,7 @@ home:
   ubuntu_link: Aller au téléchargement
   faq: Bon à savoir
   q1: Podbalk fonctionne-t-il avec mes AirPods ?
-  a1: 'Podbalk a été testé avec des AirPods 5 à boîtier de charge sans fil : sur Ubuntu 26.04 avec GNOME 50, sous Windows 11 dans une machine virtuelle et sur un Samsung Galaxy S23+ sous Android 17. Les autres modèles n’ont pas été testés.'
+  a1: 'Podbalk a été testé avec des AirPods 5 à boîtier de charge sans fil : sur Ubuntu 26.04 avec GNOME 50, sous Windows 11 dans une machine virtuelle et sur un Samsung Galaxy S23+ sous Android 17.'
   q2: Pourquoi la batterie du boîtier ne s’affiche-t-elle pas ?
   a2: Le boîtier ne transmet son niveau que si un AirPod s’y trouve. Placez-en un un instant pour effectuer une mesure. Podbalk retient ensuite le dernier niveau et indique son ancienneté.
   q3: Pourquoi la batterie s’affiche-t-elle parfois par paliers de 10 % sur Android ?

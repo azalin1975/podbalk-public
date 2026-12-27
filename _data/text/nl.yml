@@ -58,7 +58,7 @@ home:
   ubuntu_needs: Podbalk is gemaakt voor Ubuntu 25.04 of later, met GNOME 48, 49 of 50.
   faq: Goed om te weten
   q1: Werkt Podbalk met mijn AirPods?
-  a1: 'Podbalk is getest met AirPods 5 met draadloos oplaaddoosje: op Ubuntu 26.04 met GNOME 50, in Windows 11 op een virtuele machine en op een Samsung Galaxy S23+ met Android 17. Andere modellen zijn niet getest.'
+  a1: 'Podbalk is getest met AirPods 5 met draadloos oplaaddoosje: op Ubuntu 26.04 met GNOME 50, in Windows 11 op een virtuele machine en op een Samsung Galaxy S23+ met Android 17.'
   q2: Waarom zie ik geen stand van het doosje?
   a2: Het doosje geeft zijn stand alleen door als er een oortje in ligt. Leg er even een oortje in om te meten. Podbalk onthoudt daarna de laatste stand en laat zien hoe oud die is.
   q3: Waarom zie ik de batterij op Android soms per 10%?

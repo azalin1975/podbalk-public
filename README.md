@@ -33,6 +33,8 @@ Die heeft geen versienummer en geen ingangsdatum: de tijd bij "Laatst gewijzigd"
 - Schrijf in gewone taal wat er nieuw of hersteld is voor de gebruiker, met de datum van de release in Nederlandse tijd.
   Laat techniek, commits en wijzigingen aan de website weg. De nieuwste versie staat bovenaan.
 - Noem alleen versies die echt zijn uitgebracht. Google Play loopt niet gelijk met deze website.
+- Zet bij een versie of onderdeel niet of het getest is, en ook geen verzoek om te laten weten of het werkt. Daarvoor staat
+  één melding bovenaan Downloads. "Getest op" in de tabellen mag, als gewoon gegeven zonder versienummer.
 - De privacypagina bevat geen versienieuws. Bovenaan staat één zin over de laatste verandering voor de gegevens van de
   lezer. Werk die bij als er andere gegevens worden gebruikt.
 

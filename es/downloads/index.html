@@ -11,6 +11,8 @@ permalink: /es/downloads/
   <p class="lead">Aquí encuentras Podbalk para Ubuntu, Podbalk para Windows 11 y Podbalk volledig para Android. Para la versión de Google Play buscamos <a href="#testers">personas que la prueben</a>.</p>
   {% include gewijzigd.html %}
 
+  <p class="notice" id="problemen"><strong>Por ahora, Podbalk solo se ha probado de forma limitada.</strong> ¿Tienes algún problema? Comunícalo a través de <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> o por <a href="mailto:alexvanniel@gmail.com">correo electrónico</a>.</p>
+
   <nav class="summary" aria-labelledby="versies">
     <p id="versies"><strong>Elige tu versión</strong></p>
     <ul class="toc">
@@ -26,7 +28,7 @@ permalink: /es/downloads/
 
   <h2 id="ubuntu">Podbalk para Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Descargar el paquete .deb</a></p>
-  <p class="notice"><strong>Nuevo en la 1.5.1: un límite para los dos AirPods y otro para el estuche, en el aviso de batería baja.</strong> Esta versión está instalada en el portátil del responsable, pero el aviso todavía no se ha probado con AirPods reales. Dile al responsable si el aviso te funciona, a través de <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> o por <a href="mailto:alexvanniel@gmail.com">correo electrónico</a>.</p>
+  <p class="notice"><strong>Nuevo en la 1.5.1: un límite para los dos AirPods y otro para el estuche, en el aviso de batería baja.</strong></p>
   <table>
     <tbody>
       <tr><th scope="row">Versión</th><td>{{ site.data.deb.version }}</td></tr>
@@ -62,7 +64,7 @@ permalink: /es/downloads/
   <p>Podbalk muestra la batería de tus AirPods en pasos del 10 %, o <a href="#sleutel">con una precisión del 1 % con una clave</a> de Podbalk en Ubuntu o Android. Hay un icono junto al reloj y una ventana. Tu música puede pausarse cuando te quitas un AirPod. Consulta <a href="{{ '/es/features/' | relative_url }}#windows">todas las funciones</a>.</p>
   <p class="notice"><strong>Sin controlador, esta versión hace menos que las de Ubuntu y Android.</strong> Elegir el modo de sonido y la detección de conversaciones solo funcionan con un <a href="#driver">controlador experimental</a>. Para ello hay que desactivar protecciones de Windows. A la mayoría le recomendamos Podbalk sin el controlador.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Descargar para Windows 11</a></p>
-  <p class="notice"><strong>Nuevo en la 1.4.1: un límite para los dos AirPods y otro para el estuche, en el aviso de batería baja.</strong> Esta versión se ha probado en un equipo Windows de GitHub, no con AirPods reales. Dile al responsable si el aviso te funciona, a través de <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> o por <a href="mailto:alexvanniel@gmail.com">correo electrónico</a>. Sin clave ni controlador, el aviso solo aparece si el sonido de Windows va a tus AirPods.</p>
+  <p class="notice"><strong>Nuevo en la 1.4.1: un límite para los dos AirPods y otro para el estuche, en el aviso de batería baja.</strong> Sin clave ni controlador, el aviso solo aparece si el sonido de Windows va a tus AirPods.</p>
   <table>
     <tbody>
       <tr><th scope="row">Versión</th><td>{{ site.data.windows.version }}</td></tr>
@@ -71,7 +73,7 @@ permalink: /es/downloads/
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Idiomas</th><td>Neerlandés, inglés, alemán, francés y español</td></tr>
       <tr><th scope="row">Requisitos</th><td>Windows 11 (64 bits, x64), en un PC con Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Probado en</th><td>Windows 11 en una máquina virtual, con unos AirPods 5 con estuche de carga inalámbrica (una versión anterior). La versión 1.4.1 se ha probado en un equipo Windows de GitHub, no con AirPods reales.</td></tr>
+      <tr><th scope="row">Probado en</th><td>Windows 11 en una máquina virtual, con unos AirPods 5 con estuche de carga inalámbrica</td></tr>
     </tbody>
   </table>
   <p>Podbalk sigue el idioma de Windows. Si Podbalk no admite ese idioma, aparece en inglés.</p>
@@ -104,7 +106,6 @@ permalink: /es/downloads/
     <li>Borra el archivo de clave en tu teléfono u ordenador con Ubuntu y también en tu PC con Windows. Si has usado una memoria USB, bórralo también allí.</li>
   </ol>
   <p class="notice"><strong>No compartas el archivo de clave con nadie.</strong> Quien lo tenga puede reconocer tus AirPods cerca y leer su batería. El archivo no está cifrado.</p>
-  <p>Las dos formas, con Ubuntu y con Android 0.6.0, se han probado con unos AirPods 5 con estuche de carga inalámbrica. En ellos, la clave siguió igual después de volver a vincularlos. No se han probado otros modelos ni el restablecimiento de fábrica.</p>
 
   <h3 id="driver">Modos de sonido en Windows (experimental)</h3>
   <p>Podbalk 1.4.1 también contiene un controlador experimental para los modos de sonido y la detección de conversaciones. Consulta <a href="{{ '/es/features/' | relative_url }}#windows-driver">qué permite el controlador</a>. Tú decides si lo instalas. Sin el controlador, Podbalk sigue funcionando como siempre, y para la mayoría es la mejor opción.</p>
@@ -116,7 +117,6 @@ permalink: /es/downloads/
     <li><strong>Permisos de administrador.</strong> Windows los pide al instalar y al eliminar el controlador. Después de la instalación, Windows confía en el certificado de prueba de Podbalk.</li>
     <li><strong>Podbalk se coloca en Program Files.</strong> Al instalar el controlador, Podbalk se coloca en <code>C:\Program Files\Podbalk</code>. El controlador solo admite esa copia y ningún otro programa. Esto no detiene al software malicioso que se aprovecha del propio Podbalk. Si inicias la misma versión desde otro lugar, se abre la copia que está en Program Files.</li>
     <li><strong>Solo para un procesador x64.</strong> En un PC con procesador ARM, la aplicación no ofrece el controlador.</li>
-    <li><strong>Pruebas limitadas.</strong> El responsable ha probado el controlador con unos AirPods 5 en una máquina virtual con Windows 11, no en un PC normal. También se ha probado que el nuevo controlador rechaza Podbalk 1.3.0.</li>
   </ul>
   <h4>Instalar por tu cuenta y riesgo</h4>
   <p>Si aun así quieres usar el controlador, se hace así:</p>
@@ -156,7 +156,7 @@ permalink: /es/downloads/
   <h2 id="testers">Participa en la prueba para Android</h2>
   <p><strong>Podbalk 0.8.2 se está probando a través de Google Play.</strong> Si participas en la prueba, allí recibes esta versión. Las demás personas todavía no pueden encontrar la aplicación allí. Primero tienen que participar al menos 12 personas durante 14 días seguidos. Solo después podrá el responsable pedir a Google que la ponga a disposición de todo el mundo.</p>
   <p class="my-4"><a class="btn btn-primary" href="mailto:alexvanniel@gmail.com?subject=Participar%20en%20la%20prueba%20de%20Podbalk%20para%20Android">Inscribirme por correo</a></p>
-  <p class="notice"><strong>Nuevo en la 0.8.2: un límite para los dos AirPods y otro para el estuche, en el aviso de batería baja.</strong> El botón de la clave para Windows está ahora al final del todo. Esta versión todavía no se ha probado en un teléfono. Dile al responsable si todo te funciona, a través de <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> o por <a href="mailto:alexvanniel@gmail.com">correo electrónico</a>.</p>
+  <p class="notice"><strong>Nuevo en la 0.8.2: un límite para los dos AirPods y otro para el estuche, en el aviso de batería baja.</strong> El botón de la clave para Windows está ahora al final del todo.</p>
 
   <h3>Qué necesitas</h3>
   <ul>
@@ -176,7 +176,6 @@ permalink: /es/downloads/
 
   <h3>Conviene saber</h3>
   <ul>
-    <li><strong>Pruebas limitadas.</strong> Podbalk solo se ha probado con unos AirPods 5 con estuche de carga inalámbrica en un Samsung Galaxy S23+ con Android 17 (versión 0.8.1). En otros teléfonos o con otros AirPods quizá no funcione todo. Precisamente por eso tu ayuda es bienvenida.</li>
     <li><strong>No es una función oficial.</strong> Esta aplicación también utiliza una función oculta de Android para la conexión directa.</li>
     <li><strong>¿Ya tienes Podbalk volledig?</strong> Desinstala primero esa aplicación. Dos aplicaciones conectadas al mismo tiempo a los mismos AirPods dan problemas.</li>
   </ul>
@@ -184,7 +183,7 @@ permalink: /es/downloads/
 
   <h2 id="android">Podbalk volledig para Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">Descargar el APK</a></p>
-  <p class="notice"><strong>Nuevo en la 0.8.2: un límite para los dos AirPods y otro para el estuche, en el aviso de batería baja.</strong> El botón de la clave para Windows está ahora al final del todo. Esta versión todavía no se ha probado en un teléfono. Dile al responsable si todo te funciona, a través de <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> o por <a href="mailto:alexvanniel@gmail.com">correo electrónico</a>.</p>
+  <p class="notice"><strong>Nuevo en la 0.8.2: un límite para los dos AirPods y otro para el estuche, en el aviso de batería baja.</strong> El botón de la clave para Windows está ahora al final del todo.</p>
   <table>
     <tbody>
       <tr><th scope="row">Versión</th><td>{{ site.data.apk.version }}</td></tr>
@@ -194,7 +193,7 @@ permalink: /es/downloads/
       <tr><th scope="row">ID de la aplicación</th><td><code>nl.podbalk.volledig</code></td></tr>
       <tr><th scope="row">Idiomas</th><td>Neerlandés, inglés, alemán, francés y español</td></tr>
       <tr><th scope="row">Requisitos</th><td>Android 12 o posterior, con Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Probado en</th><td>Solo en un Samsung Galaxy S23+ con Android 17, con unos AirPods 5 con estuche de carga inalámbrica (versión 0.8.1). La versión 0.8.2 todavía no se ha probado en un teléfono.</td></tr>
+      <tr><th scope="row">Probado en</th><td>Samsung Galaxy S23+ con Android 17, con unos AirPods 5 con estuche de carga inalámbrica</td></tr>
     </tbody>
   </table>
   <p><strong>¿Tienes la versión 0.7.0?</strong> Instala la 0.8.2. También corrige un error por el que Podbalk podía traer tus AirPods de vuelta a tu teléfono cuando los conectabas a otro dispositivo.</p>
@@ -204,7 +203,7 @@ permalink: /es/downloads/
   <h3 id="vooraf">Lo que debes saber antes de instalarla</h3>
   <ul>
     <li><strong>No es una función oficial.</strong> La conexión directa con tus AirPods utiliza una función oculta de Android. Google no la ofrece oficialmente a las aplicaciones.</li>
-    <li><strong>Pruebas limitadas.</strong> La conexión puede fallar en otros teléfonos, con otras versiones de Android o con otros AirPods.</li>
+    <li><strong>La conexión no siempre funciona.</strong> Puede fallar en algunos teléfonos, con algunas versiones de Android o con algunos AirPods.</li>
     <li><strong>Una actualización de Android puede hacer que la conexión deje de funcionar.</strong> Google puede cambiar o eliminar la función oculta.</li>
     <li><strong>Si no se puede conectar,</strong> la aplicación muestra la batería en pasos del 10 %. En ese caso no funcionan los modos de sonido ni las demás funciones adicionales.</li>
     <li><strong>Sin actualizaciones automáticas.</strong> Las nuevas versiones se descargan en esta página.</li>

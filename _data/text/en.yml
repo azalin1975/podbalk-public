@@ -62,7 +62,7 @@ home:
   ubuntu_link: Go to the download
   faq: Good to know
   q1: Does Podbalk work with my AirPods?
-  a1: 'Podbalk has been tested with AirPods 5 with a wireless charging case: on Ubuntu 26.04 with GNOME 50, in Windows 11 on a virtual machine and on a Samsung Galaxy S23+ with Android 17. Other models have not been tested.'
+  a1: 'Podbalk has been tested with AirPods 5 with a wireless charging case: on Ubuntu 26.04 with GNOME 50, in Windows 11 on a virtual machine and on a Samsung Galaxy S23+ with Android 17.'
   q2: Why is there no battery level for the case?
   a2: The case only reports its level while there is an AirPod in it. Put one in for a moment to take a reading. Podbalk then remembers the latest level and shows how old it is.
   q3: Why does the battery level on Android sometimes go in steps of 10%?

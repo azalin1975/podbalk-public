@@ -11,6 +11,8 @@ permalink: /downloads/
   <p class="lead">Hier vind je Podbalk voor Ubuntu, Podbalk voor Windows 11 en Podbalk volledig voor Android. Voor de versie in Google Play zoeken we <a href="#testers">testers</a>.</p>
   {% include gewijzigd.html %}
 
+  <p class="notice" id="problemen"><strong>Podbalk is nog maar beperkt getest.</strong> Loop je tegen een probleem aan? Meld het via <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> of per <a href="mailto:alexvanniel@gmail.com">e-mail</a>.</p>
+
   <nav class="summary" aria-labelledby="versies">
     <p id="versies"><strong>Kies je versie</strong></p>
     <ul class="toc">
@@ -26,7 +28,7 @@ permalink: /downloads/
 
   <h2 id="ubuntu">Podbalk voor Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download het .deb-pakket</a></p>
-  <p class="notice"><strong>Nieuw in 1.5.1: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> Deze versie is op de laptop van de maker geïnstalleerd, maar de melding is nog niet met echte AirPods getest. Laat de maker weten of de melding bij jou werkt, via <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> of per <a href="mailto:alexvanniel@gmail.com">e-mail</a>.</p>
+  <p class="notice"><strong>Nieuw in 1.5.1: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong></p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.deb.version }}</td></tr>
@@ -62,7 +64,7 @@ permalink: /downloads/
   <p>Podbalk toont de batterij van je AirPods per 10%, of <a href="#sleutel">per 1% met een sleutel</a> uit Podbalk op Ubuntu of Android. Er is een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
   <p class="notice"><strong>Zonder driver kan deze versie minder dan die voor Ubuntu en Android.</strong> Geluidsmodi kiezen en gespreksdetectie werken alleen met een <a href="#driver">experimentele driver</a>. Daarvoor moet je beveiliging van Windows uitzetten. Voor de meeste mensen raden we Podbalk zonder driver aan.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download voor Windows 11</a></p>
-  <p class="notice"><strong>Nieuw in 1.4.1: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> Deze versie is getest op een Windows-computer van GitHub, niet met echte AirPods. Laat de maker weten of de melding bij jou werkt, via <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> of per <a href="mailto:alexvanniel@gmail.com">e-mail</a>. Zonder sleutel of driver komt de melding alleen als het geluid van Windows naar je AirPods gaat.</p>
+  <p class="notice"><strong>Nieuw in 1.4.1: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> Zonder sleutel of driver komt de melding alleen als het geluid van Windows naar je AirPods gaat.</p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.windows.version }}</td></tr>
@@ -71,7 +73,7 @@ permalink: /downloads/
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Windows 11 (64-bits, x64), op een pc met Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getest op</th><td>Windows 11 op een virtuele machine, met AirPods 5 met draadloos oplaaddoosje (een eerdere versie). Versie 1.4.1 is getest op een Windows-computer van GitHub, niet met echte AirPods.</td></tr>
+      <tr><th scope="row">Getest op</th><td>Windows 11 op een virtuele machine, met AirPods 5 met draadloos oplaaddoosje</td></tr>
     </tbody>
   </table>
   <p>Podbalk volgt de taal van Windows. Ondersteunt Podbalk die taal niet, dan is het in het Engels.</p>
@@ -104,7 +106,6 @@ permalink: /downloads/
     <li>Verwijder het sleutelbestand op je telefoon of Ubuntu-computer én op je Windows-pc. Gebruikte je een usb-stick, verwijder het daar dan ook.</li>
   </ol>
   <p class="notice"><strong>Deel het sleutelbestand met niemand.</strong> Wie het heeft, kan je AirPods in de buurt herkennen en hun batterij aflezen. Het bestand is niet versleuteld.</p>
-  <p>Beide manieren, met Ubuntu en met Android 0.6.0, zijn getest met AirPods 5 met draadloos oplaaddoosje. De sleutel bleef daarop gelijk na opnieuw koppelen. Andere modellen en terugzetten naar fabrieksinstellingen zijn niet getest.</p>
 
   <h3 id="driver">Geluidsmodi op Windows (experimenteel)</h3>
   <p>Podbalk 1.4.1 bevat ook een experimentele driver voor geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#windows-driver">wat er met de driver kan</a>. Je kiest zelf of je hem installeert. Zonder driver blijft Podbalk gewoon werken, en voor de meeste mensen is dat de beste keuze.</p>
@@ -116,7 +117,6 @@ permalink: /downloads/
     <li><strong>Beheerdersrechten.</strong> Windows vraagt daarom bij het installeren en verwijderen. Na het installeren vertrouwt Windows het testcertificaat van Podbalk.</li>
     <li><strong>Podbalk komt in Program Files.</strong> Bij het installeren van de driver komt Podbalk in <code>C:\Program Files\Podbalk</code>. De driver laat alleen dat exemplaar toe en geen andere programma's. Schadelijke software die Podbalk zelf misbruikt, houdt dat niet tegen. Start je dezelfde versie vanaf een andere plek, dan opent het exemplaar in Program Files.</li>
     <li><strong>Alleen voor een x64-processor.</strong> Op een pc met een ARM-processor biedt de app de driver niet aan.</li>
-    <li><strong>Beperkt getest.</strong> De maker heeft de driver getest met AirPods 5 in een virtuele machine met Windows 11, niet op een gewone pc. Daarbij is ook getest dat de nieuwe driver Podbalk 1.3.0 weigert.</li>
   </ul>
   <h4>Installeren op eigen risico</h4>
   <p>Wil je de driver toch gebruiken, dan gaat het zo:</p>
@@ -156,7 +156,7 @@ permalink: /downloads/
   <h2 id="testers">Word tester voor Android</h2>
   <p><strong>Podbalk 0.8.2 wordt nu getest via Google Play.</strong> Als tester krijg je daar deze versie. Voor anderen is de app er nog niet te vinden. Eerst moeten minstens 12 testers 14 dagen achter elkaar meedoen. Pas daarna kan de maker Google vragen om de app voor iedereen beschikbaar te maken.</p>
   <p class="my-4"><a class="btn btn-primary" href="mailto:alexvanniel@gmail.com?subject=Tester%20voor%20Podbalk%20op%20Android">Meld je aan per e-mail</a></p>
-  <p class="notice"><strong>Nieuw in 0.8.2: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> De knop voor de Windows-sleutel staat nu helemaal onderaan. Deze versie is nog niet op een telefoon getest. Laat de maker weten of alles bij jou werkt, via <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> of per <a href="mailto:alexvanniel@gmail.com">e-mail</a>.</p>
+  <p class="notice"><strong>Nieuw in 0.8.2: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> De knop voor de Windows-sleutel staat nu helemaal onderaan.</p>
 
   <h3>Wat je nodig hebt</h3>
   <ul>
@@ -176,7 +176,6 @@ permalink: /downloads/
 
   <h3>Goed om te weten</h3>
   <ul>
-    <li><strong>Beperkt getest.</strong> Podbalk is alleen getest met AirPods 5 met draadloos oplaaddoosje op een Samsung Galaxy S23+ met Android 17 (versie 0.8.1). Op andere telefoons of met andere AirPods werkt misschien niet alles. Juist daarom zijn testers welkom.</li>
     <li><strong>Geen officiële functie.</strong> Ook deze app gebruikt voor de rechtstreekse verbinding een verborgen Android-functie.</li>
     <li><strong>Heb je Podbalk volledig al?</strong> Verwijder die app dan eerst. Twee apps die tegelijk met dezelfde AirPods verbinden, geven problemen.</li>
   </ul>
@@ -184,7 +183,7 @@ permalink: /downloads/
 
   <h2 id="android">Podbalk volledig voor Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">Download de APK</a></p>
-  <p class="notice"><strong>Nieuw in 0.8.2: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> De knop voor de Windows-sleutel staat nu helemaal onderaan. Deze versie is nog niet op een telefoon getest. Laat de maker weten of alles bij jou werkt, via <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> of per <a href="mailto:alexvanniel@gmail.com">e-mail</a>.</p>
+  <p class="notice"><strong>Nieuw in 0.8.2: één grens voor beide oortjes en één voor het doosje, bij de melding voor een bijna lege batterij.</strong> De knop voor de Windows-sleutel staat nu helemaal onderaan.</p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.apk.version }}</td></tr>
@@ -194,7 +193,7 @@ permalink: /downloads/
       <tr><th scope="row">App-ID</th><td><code>nl.podbalk.volledig</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Android 12 of nieuwer, met Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getest op</th><td>Alleen op een Samsung Galaxy S23+ met Android 17, met AirPods 5 met draadloos oplaaddoosje (versie 0.8.1). Versie 0.8.2 is nog niet op een telefoon getest.</td></tr>
+      <tr><th scope="row">Getest op</th><td>Samsung Galaxy S23+ met Android 17, met AirPods 5 met draadloos oplaaddoosje</td></tr>
     </tbody>
   </table>
   <p><strong>Heb je versie 0.7.0?</strong> Installeer dan 0.8.2. Daarin is ook een fout hersteld waardoor Podbalk je AirPods kon terughalen naar je telefoon als je ze met een ander apparaat verbond.</p>
@@ -204,7 +203,7 @@ permalink: /downloads/
   <h3 id="vooraf">Wat je vooraf moet weten</h3>
   <ul>
     <li><strong>Geen officiële functie.</strong> De rechtstreekse verbinding met je AirPods gebruikt een verborgen Android-functie. Google biedt die niet officieel aan voor apps.</li>
-    <li><strong>Beperkt getest.</strong> Op andere telefoons, Android-versies en AirPods kan het verbinden mislukken.</li>
+    <li><strong>Verbinden lukt niet altijd.</strong> Op sommige telefoons, Android-versies en met sommige AirPods kan het mislukken.</li>
     <li><strong>Een update van Android kan de verbinding laten stoppen.</strong> Google kan de verborgen functie veranderen of weghalen.</li>
     <li><strong>Als verbinden niet lukt,</strong> toont de app de batterij per 10%. De geluidsmodi en andere extra functies werken dan niet.</li>
     <li><strong>Geen automatische updates.</strong> Nieuwe versies haal je op deze pagina.</li>

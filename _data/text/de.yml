@@ -62,7 +62,7 @@ home:
   ubuntu_link: Zum Download
   faq: Gut zu wissen
   q1: Funktioniert Podbalk mit meinen AirPods?
-  a1: 'Podbalk wurde mit AirPods 5 mit kabellosem Ladecase getestet: unter Ubuntu 26.04 mit GNOME 50, unter Windows 11 in einer virtuellen Maschine und auf einem Samsung Galaxy S23+ mit Android 17. Andere Modelle wurden nicht getestet.'
+  a1: 'Podbalk wurde mit AirPods 5 mit kabellosem Ladecase getestet: unter Ubuntu 26.04 mit GNOME 50, unter Windows 11 in einer virtuellen Maschine und auf einem Samsung Galaxy S23+ mit Android 17.'
   q2: Warum sehe ich keinen Akkustand für das Case?
   a2: Das Case meldet seinen Stand nur, wenn ein AirPod darin liegt. Lege kurz einen hinein, um zu messen. Podbalk merkt sich danach den letzten Stand und zeigt, wie alt er ist.
   q3: Warum zeigt Android den Akkustand manchmal in 10-%-Schritten?

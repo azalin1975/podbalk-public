@@ -62,7 +62,7 @@ home:
   ubuntu_link: Ir a la descarga
   faq: Conviene saber
   q1: ¿Funciona Podbalk con mis AirPods?
-  a1: 'Podbalk se ha probado con unos AirPods 5 con estuche de carga inalámbrica: en Ubuntu 26.04 con GNOME 50, en Windows 11 en una máquina virtual y en un Samsung Galaxy S23+ con Android 17. No se han probado otros modelos.'
+  a1: 'Podbalk se ha probado con unos AirPods 5 con estuche de carga inalámbrica: en Ubuntu 26.04 con GNOME 50, en Windows 11 en una máquina virtual y en un Samsung Galaxy S23+ con Android 17.'
   q2: ¿Por qué no aparece la batería del estuche?
   a2: El estuche solo comunica su nivel cuando hay un AirPod dentro. Mete uno un momento para medirlo. Después, Podbalk recuerda el último nivel e indica su antigüedad.
   q3: ¿Por qué en Android la batería va a veces de 10 % en 10 %?
