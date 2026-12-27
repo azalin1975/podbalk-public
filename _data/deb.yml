@@ -1,5 +1,5 @@
 # Het .deb-pakket op de downloadpagina's. Werk alles hier tegelijk bij met een nieuwe release.
-version: "1.5.2"
-file: podbalk_1.5.2_e565045_all.deb
-url: https://github.com/azalin1975/podbalk-public/releases/download/ubuntu-v1.5.2/podbalk_1.5.2_e565045_all.deb
-sha256: de72b6bc598d23a9bc6227c7ee92fa83ee3fba249ce7bb1ec898ce11c296dc18
+version: "1.6.1"
+file: podbalk_1.6.1_a69d54a_all.deb
+url: https://github.com/azalin1975/podbalk-public/releases/download/ubuntu-v1.6.1/podbalk_1.6.1_a69d54a_all.deb
+sha256: 19f08c1988bb76c934772cd261f5af7df39106489bf979fb1bc7f32be46b6766

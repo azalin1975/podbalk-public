@@ -117,8 +117,8 @@ html:not([data-bs-theme=dark]) .dark-only, [data-bs-theme=dark] .light-only { di
 }
 .facts { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; padding: 0; margin: 1.75rem 0 0; list-style: none; color: var(--pod-dim); font-size: .95rem; }
 .hero-art { display: flex; align-items: center; justify-content: center; gap: 1.25rem; }
-.hero-art .shot { flex: 0 1 25rem; min-width: 0; }
-.hero-art .phone { flex: 0 1 11.5rem; min-width: 0; }
+.hero-art .shot { flex: 0 1 19rem; min-width: 0; }
+.hero-art .phone { flex: 0 1 15rem; min-width: 0; }
 .shot { display: block; border: 1px solid var(--pod-line); border-radius: .75rem; }
 .phone { display: block; border: 6px solid #2b3238; border-radius: 1.6rem; background: #111318; }
 .window { display: block; }
