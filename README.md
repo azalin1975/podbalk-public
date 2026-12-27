@@ -35,6 +35,7 @@ Die heeft geen versienummer en geen ingangsdatum: de tijd bij "Laatst gewijzigd"
 - Noem alleen versies die echt zijn uitgebracht. Google Play loopt niet gelijk met deze website.
 - Zet bij een versie of onderdeel niet of het getest is, en ook geen verzoek om te laten weten of het werkt. Daarvoor staat
   één melding bovenaan Downloads. "Getest op" in de tabellen mag, als gewoon gegeven zonder versienummer.
+  Dit geldt ook voor de opmerkingen bij de releases op GitHub.
 - De privacypagina bevat geen versienieuws. Bovenaan staat één zin over de laatste verandering voor de gegevens van de
   lezer. Werk die bij als er andere gegevens worden gebruikt.
 
