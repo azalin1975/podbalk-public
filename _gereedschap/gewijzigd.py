@@ -23,6 +23,7 @@ BESTAND = '_data/gewijzigd.yml'
 KOP = '# Gemaakt door _gereedschap/gewijzigd.py. Niet met de hand wijzigen.\n'
 IN_FOOTER = {'home', 'notfound'}   # ook in _layouts/default.html
 SPELING = dt.timedelta(minutes=10)   # tussen het bijwerken en de commit
+HOOK = dt.timedelta(minutes=1)   # git legt de committijd soms al vast voordat de hook de tijd zet
 MAANDEN = dict(
     nl='januari februari maart april mei juni juli augustus september oktober november december',
     en='January February March April May June July August September October November December',
@@ -203,7 +204,7 @@ def main():
         nu, fout = lees(bron), controleer(bron)
         for a, (_, _, t, geschreven, commit) in sorted(geschiedenis(bron).items()):
             staat = dt.datetime.fromisoformat(nu[a]['tijd']) if a in nu else None
-            goed = staat is not None and geschreven - SPELING <= staat <= t
+            goed = staat is not None and geschreven - SPELING <= staat <= t + HOOK
             print('ok  ' if goed else 'FOUT', a, nu.get(a, {}).get('tijd'), commit, t.astimezone(ZONE).isoformat())
             if not goed: fout.append(f'{a}: tijd past niet bij commit {commit}')
         stop(fout)
