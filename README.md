@@ -51,10 +51,12 @@ onder de titel en de inleiding en vóór de inhoud. Alleen op de homepage en de 
 - Inhoud is wat de bezoeker ziet: tekst, links, afbeeldingen, titel en omschrijving. Teksten en downloadgegevens uit `_data`
   tellen dus mee. Menu, footer, opmaak en de tijd zelf tellen niet mee. De plek van de tijd telt wel mee.
 - Zet na het klonen één keer de git-hooks aan: `git config core.hooksPath _gereedschap/hooks`. Daarna werkt elke commit
-  de tijden zelf bij. Een push gaat niet door als er een tijd niet klopt.
+  de tijden zelf bij. Een push gaat niet door als een van de twee controles hieronder faalt.
+- Draai vóór elke push `python3 _gereedschap/gewijzigd.py --controleer` en `python3 _gereedschap/gewijzigd.py --geschiedenis`,
+  en push pas als beide slagen. De hook doet dat vanzelf. Een fout op GitHub stuurt de eigenaar van de repo een e-mail.
 - Zet op een nieuwe pagina `{% include gewijzigd.html %}` onder de titel en de inleiding. De controle faalt als de tijd
   ontbreekt of ergens anders staat.
-- GitHub controleert elke push ook, voor wie de hooks niet gebruikt of in de browser wijzigt.
+- GitHub controleert elke push naar een branch ook, voor wie de hooks niet gebruikt of in de browser wijzigt.
 - Zonder hooks: voer `python3 _gereedschap/gewijzigd.py` uit voor je commit. Wijzig `_data/gewijzigd.yml` niet met de hand.
 - `python3 _gereedschap/gewijzigd.py --geschiedenis` vergelijkt alle tijden met de git-geschiedenis.
 

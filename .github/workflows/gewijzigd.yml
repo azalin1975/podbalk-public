@@ -1,6 +1,7 @@
 name: Laatst gewijzigd
 on:
   push:
+    branches: ['**']   # niet bij tags: die commits zijn op main al gecontroleerd
   pull_request:
 permissions:
   contents: read
