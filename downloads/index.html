@@ -26,11 +26,12 @@ permalink: /downloads/
 
   <h2 id="ubuntu">Podbalk voor Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download het .deb-pakket</a></p>
+  <p class="notice"><strong>Nieuw in deze versie: een melding als een batterij bijna leeg is.</strong> Die is nog niet met echte AirPods getest. Laat de maker weten of hij bij jou werkt, via <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> of per <a href="mailto:alexvanniel@gmail.com">e-mail</a>.</p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>27,3 kB (27.292 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>30,0 kB (30.006 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Ubuntu 25.04 of nieuwer, met GNOME 48, 49 of 50. Voor nieuwere versies van GNOME is de widget nog niet geschikt.</td></tr>
@@ -59,13 +60,14 @@ permalink: /downloads/
 
   <h2 id="windows">Podbalk voor Windows 11</h2>
   <p>Podbalk toont de batterij van je AirPods per 10%, of <a href="#sleutel">per 1% met een sleutel</a> uit Podbalk op Ubuntu of Android. Er is een pictogram bij de klok en een venster. Je muziek kan pauzeren als je een oortje uitdoet. Bekijk <a href="{{ '/functies/' | relative_url }}#windows">alle functies</a>.</p>
-  <p class="notice"><strong>Zonder driver kan deze versie minder dan die voor Ubuntu en Android.</strong> Geluidsmodi kiezen, gespreksdetectie en meldingen bij een lage batterij werken alleen met een <a href="#driver">experimentele driver</a>. Daarvoor moet je beveiliging van Windows uitzetten. Voor de meeste mensen raden we Podbalk zonder driver aan.</p>
+  <p class="notice"><strong>Zonder driver kan deze versie minder dan die voor Ubuntu en Android.</strong> Geluidsmodi kiezen en gespreksdetectie werken alleen met een <a href="#driver">experimentele driver</a>. Daarvoor moet je beveiliging van Windows uitzetten. Voor de meeste mensen raden we Podbalk zonder driver aan.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download voor Windows 11</a></p>
+  <p class="notice"><strong>Nieuw in deze versie: een melding als een batterij bijna leeg is.</strong> Die is nog niet met echte AirPods getest. Laat de maker weten of hij bij jou werkt, via <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> of per <a href="mailto:alexvanniel@gmail.com">e-mail</a>. Zonder sleutel of driver komt de melding alleen als het geluid van Windows naar je AirPods gaat.</p>
   <table>
     <tbody>
       <tr><th scope="row">Versie</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Bestand</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Grootte</th><td>76,2 MB (76.180.476 bytes)</td></tr>
+      <tr><th scope="row">Grootte</th><td>76,2 MB (76.211.992 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Talen</th><td>Nederlands, Engels, Duits, Frans en Spaans</td></tr>
       <tr><th scope="row">Nodig</th><td>Windows 11 (64-bits, x64), op een pc met Bluetooth Low Energy</td></tr>
@@ -105,7 +107,7 @@ permalink: /downloads/
   <p>Beide manieren, met Ubuntu en met Android 0.6.0, zijn getest met AirPods 5 met draadloos oplaaddoosje. De sleutel bleef daarop gelijk na opnieuw koppelen. Andere modellen en terugzetten naar fabrieksinstellingen zijn niet getest.</p>
 
   <h3 id="driver">Geluidsmodi op Windows (experimenteel)</h3>
-  <p>Podbalk 1.3.1 bevat ook een experimentele driver voor geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#windows-driver">wat er met de driver kan</a>. Je kiest zelf of je hem installeert. Zonder driver blijft Podbalk gewoon werken, en voor de meeste mensen is dat de beste keuze.</p>
+  <p>Podbalk 1.4.0 bevat ook een experimentele driver voor geluidsmodi en gespreksdetectie. Bekijk <a href="{{ '/functies/' | relative_url }}#windows-driver">wat er met de driver kan</a>. Je kiest zelf of je hem installeert. Zonder driver blijft Podbalk gewoon werken, en voor de meeste mensen is dat de beste keuze.</p>
   <p class="notice"><strong>Met deze driver is je pc minder goed beschermd tegen schadelijke software.</strong> Doe dit niet op een pc van je werk of met gevoelige gegevens. Een fout in een driver kan Windows laten vastlopen.</p>
   <h4>Wat je vooraf moet weten</h4>
   <ul>
@@ -126,7 +128,7 @@ permalink: /downloads/
     <li>Open Podbalk en klik onder in het venster op <strong>Geluidsmodi op Windows (experimenteel)</strong>. Klik daarna op <strong>Driver installeren</strong>.</li>
     <li>Verbind je AirPods met je pc.</li>
   </ol>
-  <p id="driver-opnieuw"><strong>Had je de driver van 1.3.0 al?</strong> Installeer hem dan in Podbalk 1.3.1 één keer opnieuw, via <strong>Geluidsmodi op Windows (experimenteel)</strong>. Bij een latere versie van Podbalk moet dat ook.</p>
+  <p id="driver-opnieuw"><strong>Had je de driver van 1.3.0 of 1.3.1 al?</strong> Installeer hem dan in Podbalk 1.4.0 één keer opnieuw, via <strong>Geluidsmodi op Windows (experimenteel)</strong>. Bij een latere versie van Podbalk moet dat ook.</p>
   <h4>Verwijderen en beveiliging weer aanzetten</h4>
   <ol>
     <li>Klik in Podbalk op <strong>Geluidsmodi op Windows (experimenteel)</strong> en daarna op <strong>Driver verwijderen</strong>. Dat haalt de driver en het testcertificaat weg. Podbalk zelf blijft in Program Files staan en werkt verder zonder driver.</li>
@@ -145,7 +147,8 @@ permalink: /downloads/
     <li>Kies in hetzelfde menu <strong>Afsluiten</strong>.</li>
     <li>Verwijder het gedownloade bestand en de map <code>%LOCALAPPDATA%\Podbalk</code>.</li>
     <li>Heb je de driver gebruikt, verwijder dan ook de map <code>C:\Program Files\Podbalk</code>. Windows vraagt daarvoor beheerdersrechten.</li>
-    <li>Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>.</li>
+    <li>Heb je <strong>Pauzeren bij uitdoen</strong> of de melding bij een bijna lege batterij ooit gewijzigd, verwijder dan met de Register-editor de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>.</li>
+    <li>Heb je ooit een melding over een bijna lege batterij gehad, verwijder dan ook de sleutel <code>HKEY_CURRENT_USER\Software\Classes\AppUserModelId\Podbalk</code>.</li>
     <li>Verwijder in <code>%TEMP%\.net</code> de map waarvan de naam met <code>podbalk</code> begint. Daarin staan uitgepakte onderdelen van het programma.</li>
   </ol>
   <p>In de <a href="{{ '/privacy/' | relative_url }}#windows">privacyverklaring</a> lees je wat Podbalk op je pc bewaart.</p>

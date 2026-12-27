@@ -25,7 +25,7 @@ permalink: /de/features/
       <tr><th scope="row">Gesprächserkennung</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nur mit dem experimentellen Treiber</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Seriennummern und Firmware</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Nur mit dem experimentellen Treiber</td><td data-label="Android">Ja</td></tr>
       <tr><th scope="row">Pause beim Herausnehmen</th><td data-label="Ubuntu">Ja</td><td data-label="Windows">Ja, mit Playern, die auf die Medientasten reagieren</td><td data-label="Android">Ja, mit direkter Verbindung und Playern, die auf Kopfhörertasten reagieren</td></tr>
-      <tr><th scope="row">Hinweis bei niedrigem Akkustand</th><td data-label="Ubuntu">Bei 20 % und 10 %</td><td data-label="Windows">Nur mit dem experimentellen Treiber</td><td data-label="Android">Nein</td></tr>
+      <tr><th scope="row">Hinweis bei niedrigem Akkustand</th><td data-label="Ubuntu">Ja, mit eigener Grenze</td><td data-label="Windows">Ja, mit eigener Grenze</td><td data-label="Android">Nein</td></tr>
     </tbody>
   </table>
 
@@ -36,7 +36,7 @@ permalink: /de/features/
   <ul>
     <li><strong>In der oberen Leiste.</strong> Du siehst links und rechts, solange deine AirPods verbunden sind. Klicke darauf, um das Case und die Bedienung zu sehen.</li>
     <li><strong>Hörzeit.</strong> Podbalk beginnt mit den Angaben von Apple oder einer Schätzung und passt sie an den gemessenen Verbrauch an, für jeden Klangmodus einzeln.</li>
-    <li><strong>Hinweis.</strong> Du bekommst eine Benachrichtigung, sobald der leerere AirPod 20 % und dann 10 % erreicht.</li>
+    <li><strong>Hinweis.</strong> Du bekommst einen stillen Hinweis, wenn ein AirPod oder das Case fast leer ist. Für links, rechts und das Case wählst du eine eigene Grenze von 5 bis 50 % oder <strong>Aus</strong>. Standard ist 10 % oder weniger. Du bekommst einen Hinweis pro Entladung und keinen während des Ladens. Das Case meldet seinen Stand nur, solange ein AirPod darin liegt. Mit <strong>Hinweis bei niedrigem Akkustand</strong> schaltest du alles aus.</li>
     <li><strong>Schlüssel für Windows.</strong> Du kannst eine Schlüsseldatei speichern, mit der <a href="{{ '/de/downloads/' | relative_url }}#sleutel">Podbalk unter Windows</a> den Akkustand auf 1 % genau zeigt.</li>
   </ul>
 
@@ -69,20 +69,21 @@ permalink: /de/features/
     <li><strong>Case.</strong> Du siehst, wie lange die Messung des Case her ist.</li>
     <li><strong>Mit Windows starten.</strong> Das schaltest du im Menü des Symbols ein.</li>
     <li><strong>Hell und dunkel.</strong> Das Fenster richtet sich nach dem Modus von Windows. Auf einem kleinen Bildschirm kannst du darin scrollen.</li>
+    <li><strong>Hinweis.</strong> Du bekommst einen stillen Hinweis, wenn ein AirPod oder das Case fast leer ist. Für links, rechts und das Case wählst du eine eigene Grenze von 5 bis 50 % oder <strong>Aus</strong>. Standard ist 10 % oder weniger. Du bekommst einen Hinweis pro Entladung und keinen während des Ladens. Das Case meldet seinen Stand nur, solange ein AirPod darin liegt. Mit <strong>Hinweis bei niedrigem Akkustand</strong> schaltest du alles aus. Ohne Schlüssel oder Treiber kommt der Hinweis nur, wenn der Ton von Windows an deine AirPods geht. Sonst könnte das Signal von fremden AirPods stammen. Misst Podbalk in Schritten von 10 %, wirkt eine Grenze von 5 % wie 10 %.</li>
     <li><strong>Eine Datei.</strong> Du musst nichts installieren und brauchst keine Administratorrechte. Für den experimentellen Treiber gilt das nicht.</li>
     <li><strong>Fünf Sprachen.</strong> Podbalk gibt es auf Niederländisch, Englisch, Deutsch, Französisch und Spanisch. Es richtet sich nach der Sprache von Windows.</li>
   </ul>
-  <p class="notice"><strong>Nur mit dem experimentellen Treiber:</strong> Geräuschmodi wählen, Gesprächserkennung, Seriennummern und Firmware sowie Hinweise bei niedrigem Akkustand. Windows lässt gewöhnliche Programme keine direkte Verbindung zu den AirPods herstellen.</p>
+  <p class="notice"><strong>Nur mit dem experimentellen Treiber:</strong> Geräuschmodi wählen, Gesprächserkennung sowie Seriennummern und Firmware. Windows lässt gewöhnliche Programme keine direkte Verbindung zu den AirPods herstellen.</p>
 
   <h3 id="windows-driver">Geräuschmodi unter Windows (experimentell)</h3>
-  <p>Podbalk 1.3.1 enthält einen experimentellen Treiber, den du selbst installieren kannst. Den meisten empfehlen wir Podbalk ohne Treiber.</p>
+  <p>Podbalk 1.4.0 enthält einen experimentellen Treiber, den du selbst installieren kannst. Den meisten empfehlen wir Podbalk ohne Treiber.</p>
   <p class="notice"><strong>Mit diesem Treiber ist dein PC schlechter vor Schadsoftware geschützt.</strong> Der Treiber hat keine Signatur von Microsoft. Windows lädt ihn nur, wenn Secure Boot aus und der Testmodus an ist. Mach das nicht auf einem Arbeits-PC oder mit sensiblen Daten. Ein Fehler in einem Treiber kann Windows abstürzen lassen. Lies zuerst <a href="{{ '/de/downloads/' | relative_url }}#driver">die Risiken, die Schritte und wie du alles rückgängig machst</a>.</p>
   <p>Sind deine AirPods mit deinem PC verbunden, kann Podbalk mit dem Treiber auch das:</p>
   <ul>
     <li><strong>Geräuschmodus.</strong> Wähle Aus, ANC, Transparenz oder Adaptiv. Bei Adaptiv wählst du aus drei Stufen für Umgebungsgeräusche.</li>
     <li><strong>Gesprächserkennung.</strong> Der Ton wird leiser, wenn du zu sprechen beginnst, und kommt danach zurück.</li>
     <li><strong>Akkustand auf 1 % genau.</strong> Dafür ist dann keine Schlüsseldatei nötig. Die App kann den Schlüssel auch selbst von deinen AirPods abrufen, für die Zeit ohne Verbindung.</li>
-    <li><strong>Hinweis.</strong> Du bekommst einen Hinweis, sobald der leerste AirPod 20 % und 10 % erreicht.</li>
+    <li><strong>Hinweis.</strong> Der Hinweis bei niedrigem Akkustand kommt dann auch, wenn der Ton von Windows nicht an deine AirPods geht.</li>
     <li><strong>Hörzeit.</strong> Bei AirPods 5 mit kabellosem Ladecase lernt Podbalk für jeden Geräuschmodus, wie lange eine volle Ladung reicht.</li>
     <li><strong>Seriennummern und Firmware.</strong> Du siehst auch die Modellnummer.</li>
   </ul>

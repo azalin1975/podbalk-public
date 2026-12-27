@@ -25,7 +25,7 @@ permalink: /en/features/
       <tr><th scope="row">Conversation detection</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">Only with the experimental driver</td><td data-label="Android">Yes</td></tr>
       <tr><th scope="row">Serial numbers and firmware</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">Only with the experimental driver</td><td data-label="Android">Yes</td></tr>
       <tr><th scope="row">Pause when taken out</th><td data-label="Ubuntu">Yes</td><td data-label="Windows">Yes, with players that respond to the media keys</td><td data-label="Android">Yes, with a direct connection and players that respond to headphone buttons</td></tr>
-      <tr><th scope="row">Low battery notification</th><td data-label="Ubuntu">At 20% and 10%</td><td data-label="Windows">Only with the experimental driver</td><td data-label="Android">No</td></tr>
+      <tr><th scope="row">Low battery notification</th><td data-label="Ubuntu">Yes, with your own limit</td><td data-label="Windows">Yes, with your own limit</td><td data-label="Android">No</td></tr>
     </tbody>
   </table>
 
@@ -36,7 +36,7 @@ permalink: /en/features/
   <ul>
     <li><strong>In the top bar.</strong> You see the left and right level for as long as your AirPods are connected. Click for the case and the controls.</li>
     <li><strong>Listening time.</strong> Podbalk starts with Apple’s figures or an estimate and adjusts them to your measured use, separately for each sound mode.</li>
-    <li><strong>Notification.</strong> You get a notification when the emptier AirPod reaches 20% and again at 10%.</li>
+    <li><strong>Notification.</strong> You get a silent notification when an AirPod or the case is almost empty. For left, right and the case you choose your own limit from 5 to 50%, or <strong>Off</strong>. The default is 10% or lower. You get one notification each time a battery runs down, and none while it is charging. The case only reports its level while there is an AirPod in it. You turn everything off with <strong>Low battery notification</strong>.</li>
     <li><strong>Key for Windows.</strong> You can save a key file that lets <a href="{{ '/en/downloads/' | relative_url }}#sleutel">Podbalk on Windows</a> show the battery level to the nearest 1%.</li>
   </ul>
 
@@ -69,20 +69,21 @@ permalink: /en/features/
     <li><strong>Case.</strong> You see how long ago the case was measured.</li>
     <li><strong>Start with Windows.</strong> You turn this on in the icon’s menu.</li>
     <li><strong>Light and dark.</strong> The window follows the Windows mode. On a small screen, you can scroll in it.</li>
+    <li><strong>Notification.</strong> You get a silent notification when an AirPod or the case is almost empty. For left, right and the case you choose your own limit from 5 to 50%, or <strong>Off</strong>. The default is 10% or lower. You get one notification each time a battery runs down, and none while it is charging. The case only reports its level while there is an AirPod in it. You turn everything off with <strong>Low battery notification</strong>. Without a key or the driver, the notification only appears when the sound of Windows goes to your AirPods. Otherwise the signal could be from someone else’s AirPods. If Podbalk measures in steps of 10%, a limit of 5% works as 10%.</li>
     <li><strong>One file.</strong> There is nothing to install and you do not need administrator rights. The experimental driver is different.</li>
     <li><strong>Five languages.</strong> Podbalk is available in Dutch, English, German, French and Spanish and follows the language of Windows.</li>
   </ul>
-  <p class="notice"><strong>Only with the experimental driver:</strong> choosing sound modes, conversation detection, serial numbers and firmware, and low battery notifications. Windows does not let ordinary programs connect directly to AirPods.</p>
+  <p class="notice"><strong>Only with the experimental driver:</strong> choosing sound modes, conversation detection, serial numbers and firmware. Windows does not let ordinary programs connect directly to AirPods.</p>
 
   <h3 id="windows-driver">Sound modes on Windows (experimental)</h3>
-  <p>Podbalk 1.3.1 contains an experimental driver that you can choose to install. For most people, we recommend Podbalk without the driver.</p>
+  <p>Podbalk 1.4.0 contains an experimental driver that you can choose to install. For most people, we recommend Podbalk without the driver.</p>
   <p class="notice"><strong>With this driver, your PC is less protected against malicious software.</strong> The driver is not signed by Microsoft. Windows only loads it with Secure Boot off and test mode on. Do not do this on a work PC or one with sensitive data. A fault in a driver can crash Windows. First read <a href="{{ '/en/downloads/' | relative_url }}#driver">the risks, the steps and how to undo everything</a>.</p>
   <p>When your AirPods are connected to your PC, the driver also lets Podbalk do this:</p>
   <ul>
     <li><strong>Sound mode.</strong> Choose off, ANC, transparent or adaptive. With adaptive, you choose from three levels of ambient sound.</li>
     <li><strong>Conversation detection.</strong> The sound gets quieter when you start talking and comes back afterwards.</li>
     <li><strong>Battery level to the nearest 1%.</strong> You do not need a key file for this. The app can also get the key from your AirPods itself, for when they are not connected.</li>
-    <li><strong>Notification.</strong> You get a notification when the emptiest AirPod reaches 20% and 10%.</li>
+    <li><strong>Notification.</strong> The low battery notification then also appears when the sound of Windows does not go to your AirPods.</li>
     <li><strong>Listening time.</strong> With AirPods 5 with a wireless charging case, Podbalk learns how long a full charge lasts in each sound mode.</li>
     <li><strong>Serial numbers and firmware.</strong> You also see the model number.</li>
   </ul>

@@ -25,7 +25,7 @@ permalink: /es/features/
       <tr><th scope="row">Detección de conversaciones</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">Solo con el controlador experimental</td><td data-label="Android">Sí</td></tr>
       <tr><th scope="row">Números de serie y firmware</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">Solo con el controlador experimental</td><td data-label="Android">Sí</td></tr>
       <tr><th scope="row">Pausa al quitártelos</th><td data-label="Ubuntu">Sí</td><td data-label="Windows">Sí, con reproductores que responden a las teclas multimedia</td><td data-label="Android">Sí, con una conexión directa y reproductores que responden a los botones de unos auriculares</td></tr>
-      <tr><th scope="row">Aviso de batería baja</th><td data-label="Ubuntu">Al 20 % y al 10 %</td><td data-label="Windows">Solo con el controlador experimental</td><td data-label="Android">No</td></tr>
+      <tr><th scope="row">Aviso de batería baja</th><td data-label="Ubuntu">Sí, con tu propio límite</td><td data-label="Windows">Sí, con tu propio límite</td><td data-label="Android">No</td></tr>
     </tbody>
   </table>
 
@@ -36,7 +36,7 @@ permalink: /es/features/
   <ul>
     <li><strong>En la barra superior.</strong> Ves el izquierdo y el derecho mientras tus AirPods están conectados. Haz clic para ver el estuche y los controles.</li>
     <li><strong>Tiempo de escucha.</strong> Podbalk parte de las cifras de Apple o de una estimación y las adapta al consumo medido, por separado para cada modo de sonido.</li>
-    <li><strong>Aviso.</strong> Recibes una notificación cuando el AirPod con menos batería llega al 20 % y al 10 %.</li>
+    <li><strong>Aviso.</strong> Recibes un aviso silencioso cuando un AirPod o el estuche está casi vacío. Para izquierda, derecha y estuche eliges un límite propio del 5 al 50 %, o <strong>Desactivado</strong>. De forma predeterminada es el 10 % o menos. Recibes un solo aviso cada vez que se agota una batería, y ninguno durante la carga. El estuche solo comunica su nivel si hay un AirPod dentro. Todo se desactiva con <strong>Aviso de batería baja</strong>.</li>
     <li><strong>Clave para Windows.</strong> Puedes guardar un archivo de clave con el que <a href="{{ '/es/downloads/' | relative_url }}#sleutel">Podbalk en Windows</a> muestra la batería con una precisión del 1 %.</li>
   </ul>
 
@@ -69,20 +69,21 @@ permalink: /es/features/
     <li><strong>Estuche.</strong> Ves cuánto hace que se midió el estuche.</li>
     <li><strong>Iniciar con Windows.</strong> Se activa en el menú del icono.</li>
     <li><strong>Claro y oscuro.</strong> La ventana sigue el modo de Windows. En una pantalla pequeña puedes desplazarte por ella.</li>
+    <li><strong>Aviso.</strong> Recibes un aviso silencioso cuando un AirPod o el estuche está casi vacío. Para izquierda, derecha y estuche eliges un límite propio del 5 al 50 %, o <strong>Desactivado</strong>. De forma predeterminada es el 10 % o menos. Recibes un solo aviso cada vez que se agota una batería, y ninguno durante la carga. El estuche solo comunica su nivel si hay un AirPod dentro. Todo se desactiva con <strong>Aviso de batería baja</strong>. Sin clave ni controlador, el aviso solo aparece si el sonido de Windows va a tus AirPods. De lo contrario, la señal podría ser de los AirPods de otra persona. Si Podbalk mide en pasos del 10 %, un límite del 5 % funciona como el 10 %.</li>
     <li><strong>Un solo archivo.</strong> No hay que instalar nada ni necesitas permisos de administrador. Con el controlador experimental es distinto.</li>
     <li><strong>Cinco idiomas.</strong> Podbalk está disponible en neerlandés, inglés, alemán, francés y español y sigue el idioma de Windows.</li>
   </ul>
-  <p class="notice"><strong>Solo con el controlador experimental:</strong> elegir el modo de sonido, la detección de conversaciones, los números de serie y el firmware, y los avisos de batería baja. Windows no permite que los programas normales se conecten directamente a los AirPods.</p>
+  <p class="notice"><strong>Solo con el controlador experimental:</strong> elegir el modo de sonido, la detección de conversaciones, los números de serie y el firmware. Windows no permite que los programas normales se conecten directamente a los AirPods.</p>
 
   <h3 id="windows-driver">Modos de sonido en Windows (experimental)</h3>
-  <p>Podbalk 1.3.1 contiene un controlador experimental que puedes instalar si quieres. A la mayoría le recomendamos Podbalk sin el controlador.</p>
+  <p>Podbalk 1.4.0 contiene un controlador experimental que puedes instalar si quieres. A la mayoría le recomendamos Podbalk sin el controlador.</p>
   <p class="notice"><strong>Con este controlador, tu PC queda menos protegido frente al software malicioso.</strong> El controlador no está firmado por Microsoft. Windows solo lo carga con Secure Boot desactivado y el modo de prueba activado. No lo hagas en un PC del trabajo o con datos sensibles. Un fallo en un controlador puede bloquear Windows. Lee primero <a href="{{ '/es/downloads/' | relative_url }}#driver">los riesgos, los pasos y cómo deshacerlo todo</a>.</p>
   <p>Si tus AirPods están conectados a tu PC, el controlador también permite esto:</p>
   <ul>
     <li><strong>Modo de sonido.</strong> Elige Desactivado, ANC, Ambiente o Adaptativo. En Adaptativo eliges entre tres niveles de sonido ambiente.</li>
     <li><strong>Detección de conversaciones.</strong> El sonido baja cuando empiezas a hablar y después vuelve.</li>
     <li><strong>Batería con una precisión del 1 %.</strong> Para ello no hace falta un archivo de clave. La aplicación también puede obtener la clave de tus AirPods, para cuando no estén conectados.</li>
-    <li><strong>Aviso.</strong> Recibes un aviso cuando el AirPod con menos batería llega al 20 % y al 10 %.</li>
+    <li><strong>Aviso.</strong> El aviso de batería baja aparece entonces también cuando el sonido de Windows no va a tus AirPods.</li>
     <li><strong>Tiempo de escucha.</strong> Con los AirPods 5 con estuche de carga inalámbrica, Podbalk aprende cuánto dura una carga completa en cada modo de sonido.</li>
     <li><strong>Números de serie y firmware.</strong> También ves el número de modelo.</li>
   </ul>
