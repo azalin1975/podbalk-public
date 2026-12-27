@@ -26,12 +26,12 @@ permalink: /de/downloads/
 
   <h2 id="ubuntu">Podbalk für Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">.deb-Paket herunterladen</a></p>
-  <p class="notice"><strong>Neu in dieser Version: ein Hinweis, wenn ein Akku fast leer ist.</strong> Er wurde noch nicht mit echten AirPods getestet. Sag dem Anbieter, ob er bei dir funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
+  <p class="notice"><strong>Neu in 1.5.1: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Diese Version ist auf dem Laptop des Anbieters installiert, aber der Hinweis wurde noch nicht mit echten AirPods getestet. Sag dem Anbieter, ob der Hinweis bei dir funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">Datei</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Größe</th><td>30,0 kB (30.006 Bytes)</td></tr>
+      <tr><th scope="row">Größe</th><td>30,5 kB (30.452 Bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
       <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Ubuntu 25.04 oder neuer, mit GNOME 48, 49 oder 50. Neuere Versionen von GNOME unterstützt das Widget noch nicht.</td></tr>
@@ -62,16 +62,16 @@ permalink: /de/downloads/
   <p>Podbalk zeigt den Akkustand deiner AirPods in Schritten von 10 %, oder <a href="#sleutel">auf 1 % genau mit einem Schlüssel</a> aus Podbalk unter Ubuntu oder Android. Es gibt ein Symbol neben der Uhr und ein Fenster. Deine Musik kann pausieren, wenn du einen AirPod herausnimmst. Hier siehst du <a href="{{ '/de/features/' | relative_url }}#windows">alle Funktionen</a>.</p>
   <p class="notice"><strong>Ohne Treiber kann diese Version weniger als die für Ubuntu und Android.</strong> Geräuschmodi wählen und Gesprächserkennung funktionieren nur mit einem <a href="#driver">experimentellen Treiber</a>. Dafür musst du Schutzfunktionen von Windows ausschalten. Den meisten empfehlen wir Podbalk ohne Treiber.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Für Windows 11 herunterladen</a></p>
-  <p class="notice"><strong>Neu in dieser Version: ein Hinweis, wenn ein Akku fast leer ist.</strong> Er wurde noch nicht mit echten AirPods getestet. Sag dem Anbieter, ob er bei dir funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>. Ohne Schlüssel oder Treiber kommt der Hinweis nur, wenn der Ton von Windows an deine AirPods geht.</p>
+  <p class="notice"><strong>Neu in 1.4.1: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Diese Version wurde auf einem Windows-Rechner von GitHub getestet, nicht mit echten AirPods. Sag dem Anbieter, ob der Hinweis bei dir funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>. Ohne Schlüssel oder Treiber kommt der Hinweis nur, wenn der Ton von Windows an deine AirPods geht.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">Datei</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Größe</th><td>76,2 MB (76.211.992 Bytes)</td></tr>
+      <tr><th scope="row">Größe</th><td>76,2 MB (76.212.236 Bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Windows 11 (64 Bit, x64), auf einem PC mit Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getestet auf</th><td>Windows 11 in einer virtuellen Maschine, mit AirPods 5 mit kabellosem Ladecase</td></tr>
+      <tr><th scope="row">Getestet auf</th><td>Windows 11 in einer virtuellen Maschine, mit AirPods 5 mit kabellosem Ladecase (eine frühere Version). Version 1.4.1 wurde auf einem Windows-Rechner von GitHub getestet, nicht mit echten AirPods.</td></tr>
     </tbody>
   </table>
   <p>Podbalk richtet sich nach der Sprache von Windows. Unterstützt Podbalk diese Sprache nicht, erscheint es auf Englisch.</p>
@@ -95,7 +95,7 @@ permalink: /de/downloads/
   <p>Speichere zuerst den Schlüssel. Wähle einen dieser beiden Wege:</p>
   <ul>
     <li><strong>Unter Ubuntu.</strong> Installiere <a href="#ubuntu">Podbalk 1.4.0 oder neuer</a> und verbinde deine AirPods. Öffne <strong>Podbalk</strong> und wähle bei <strong>Erweiterte Einstellungen</strong> den Eintrag <strong>Schlüssel für Windows speichern</strong>.</li>
-    <li><strong>Unter Android.</strong> Installiere <a href="#android">Podbalk volledig 0.6.0 oder neuer</a> und verbinde deine AirPods mit deinem Telefon. Tippe unter <strong>Gesprächserkennung</strong> auf <strong>Schlüssel für Windows speichern</strong> und danach auf <strong>Speichern</strong>. Wähle einen Ordner auf dem Telefon selbst, keinen Cloud-Ordner. Die Schaltfläche gibt es nur, wenn die App direkt mit deinen AirPods verbunden ist. Das klappt nicht auf jedem Gerät.</li>
+    <li><strong>Unter Android.</strong> Installiere <a href="#android">Podbalk volledig 0.6.0 oder neuer</a> und verbinde deine AirPods mit deinem Telefon. Tippe ganz unten, unter den Informationen zu deinen AirPods, auf <strong>Schlüssel für Windows speichern</strong> und danach auf <strong>Speichern</strong>. In Version 0.6.0 bis 0.8.1 steht diese Schaltfläche unter <strong>Gesprächserkennung</strong>. Wähle einen Ordner auf dem Telefon selbst, keinen Cloud-Ordner. Die Schaltfläche gibt es nur, wenn die App direkt mit deinen AirPods verbunden ist. Das klappt nicht auf jedem Gerät.</li>
   </ul>
   <p>Danach geht es so weiter:</p>
   <ol>
@@ -107,7 +107,7 @@ permalink: /de/downloads/
   <p>Beide Wege, mit Ubuntu und mit Android 0.6.0, wurden mit AirPods 5 mit kabellosem Ladecase getestet. Der Schlüssel blieb dabei nach erneutem Koppeln gleich. Andere Modelle und das Zurücksetzen auf Werkseinstellungen wurden nicht getestet.</p>
 
   <h3 id="driver">Geräuschmodi unter Windows (experimentell)</h3>
-  <p>Podbalk 1.4.0 enthält auch einen experimentellen Treiber für Geräuschmodi und Gesprächserkennung. Hier siehst du, <a href="{{ '/de/features/' | relative_url }}#windows-driver">was mit dem Treiber möglich ist</a>. Du entscheidest selbst, ob du ihn installierst. Ohne Treiber funktioniert Podbalk wie gewohnt, und für die meisten ist das die beste Wahl.</p>
+  <p>Podbalk 1.4.1 enthält auch einen experimentellen Treiber für Geräuschmodi und Gesprächserkennung. Hier siehst du, <a href="{{ '/de/features/' | relative_url }}#windows-driver">was mit dem Treiber möglich ist</a>. Du entscheidest selbst, ob du ihn installierst. Ohne Treiber funktioniert Podbalk wie gewohnt, und für die meisten ist das die beste Wahl.</p>
   <p class="notice"><strong>Mit diesem Treiber ist dein PC schlechter vor Schadsoftware geschützt.</strong> Mach das nicht auf einem Arbeits-PC oder mit sensiblen Daten. Ein Fehler in einem Treiber kann Windows abstürzen lassen.</p>
   <h4>Was du vorab wissen solltest</h4>
   <ul>
@@ -128,7 +128,7 @@ permalink: /de/downloads/
     <li>Öffne Podbalk und klicke unten im Fenster auf <strong>Geräuschmodi unter Windows (experimentell)</strong>. Klicke dann auf <strong>Treiber installieren</strong>.</li>
     <li>Verbinde deine AirPods mit deinem PC.</li>
   </ol>
-  <p id="driver-opnieuw"><strong>Hattest du den Treiber von 1.3.0 oder 1.3.1 schon?</strong> Installiere ihn dann in Podbalk 1.4.0 einmal erneut, über <strong>Geräuschmodi unter Windows (experimentell)</strong>. Bei einer späteren Version von Podbalk ist das auch nötig.</p>
+  <p id="driver-opnieuw"><strong>Hattest du den Treiber von 1.3.0, 1.3.1 oder 1.4.0 schon?</strong> Installiere ihn dann in Podbalk 1.4.1 einmal erneut, über <strong>Geräuschmodi unter Windows (experimentell)</strong>. Bei einer späteren Version von Podbalk ist das auch nötig.</p>
   <h4>Entfernen und Schutz wieder einschalten</h4>
   <ol>
     <li>Klicke in Podbalk auf <strong>Geräuschmodi unter Windows (experimentell)</strong> und dann auf <strong>Treiber entfernen</strong>. Das entfernt den Treiber und das Testzertifikat. Podbalk selbst bleibt in Program Files und funktioniert ohne Treiber weiter.</li>
@@ -154,9 +154,9 @@ permalink: /de/downloads/
   <p>In der <a href="{{ '/de/privacy/' | relative_url }}#windows">Datenschutzerklärung</a> steht, was Podbalk auf deinem PC speichert.</p>
 
   <h2 id="testers">Podbalk für Android mittesten</h2>
-  <p><strong>Podbalk 0.8.1 wird gerade über Google Play getestet.</strong> Wer mittestet, bekommt dort diese Version. Andere können die App dort noch nicht finden. Zuerst müssen mindestens 12 Personen 14 Tage am Stück mittesten. Erst danach kann der Anbieter bei Google beantragen, die App für alle verfügbar zu machen.</p>
+  <p><strong>Podbalk 0.8.2 wird gerade über Google Play getestet.</strong> Wer mittestet, bekommt dort diese Version. Andere können die App dort noch nicht finden. Zuerst müssen mindestens 12 Personen 14 Tage am Stück mittesten. Erst danach kann der Anbieter bei Google beantragen, die App für alle verfügbar zu machen.</p>
   <p class="my-4"><a class="btn btn-primary" href="mailto:alexvanniel@gmail.com?subject=Podbalk%20f%C3%BCr%20Android%20mittesten">Per E-Mail anmelden</a></p>
-  <p class="notice"><strong>Neu in 0.8.1: deutliche Auswahllisten für die Grenzen des Akkuhinweises.</strong> Ansonsten entspricht die App der Version 0.8.0. Sag dem Anbieter, ob bei dir alles funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
+  <p class="notice"><strong>Neu in 0.8.2: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Die Schaltfläche für den Windows-Schlüssel steht jetzt ganz unten. Diese Version wurde noch nicht auf einem Telefon getestet. Sag dem Anbieter, ob bei dir alles funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
 
   <h3>Was du brauchst</h3>
   <ul>
@@ -164,7 +164,7 @@ permalink: /de/downloads/
     <li>AirPods</li>
     <li>Ein Google-Konto</li>
   </ul>
-  <p>Die Teilnahme ist kostenlos. Die App heißt Podbalk (<code>nl.podbalk</code>) und hat dieselben Funktionen wie Podbalk volledig 0.8.1.</p>
+  <p>Die Teilnahme ist kostenlos. Die App heißt Podbalk (<code>nl.podbalk</code>) und hat dieselben Funktionen wie Podbalk volledig 0.8.2.</p>
 
   <h3>So machst du mit</h3>
   <ol>
@@ -184,7 +184,7 @@ permalink: /de/downloads/
 
   <h2 id="android">Podbalk volledig für Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">APK herunterladen</a></p>
-  <p class="notice"><strong>Neu in 0.8.1: deutliche Auswahllisten für die Grenzen des Akkuhinweises.</strong> Ansonsten entspricht die App der Version 0.8.0. Sag dem Anbieter, ob bei dir alles funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
+  <p class="notice"><strong>Neu in 0.8.2: eine Grenze für beide AirPods und eine für das Case, beim Hinweis bei niedrigem Akkustand.</strong> Die Schaltfläche für den Windows-Schlüssel steht jetzt ganz unten. Diese Version wurde noch nicht auf einem Telefon getestet. Sag dem Anbieter, ob bei dir alles funktioniert, über <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> oder per <a href="mailto:alexvanniel@gmail.com">E-Mail</a>.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.apk.version }}</td></tr>
@@ -194,10 +194,10 @@ permalink: /de/downloads/
       <tr><th scope="row">App-ID</th><td><code>nl.podbalk.volledig</code></td></tr>
       <tr><th scope="row">Sprachen</th><td>Niederländisch, Englisch, Deutsch, Französisch und Spanisch</td></tr>
       <tr><th scope="row">Voraussetzungen</th><td>Android 12 oder neuer, mit Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Getestet auf</th><td>Nur auf einem Samsung Galaxy S23+ mit Android 17, mit AirPods 5 mit kabellosem Ladecase (Version 0.8.1)</td></tr>
+      <tr><th scope="row">Getestet auf</th><td>Nur auf einem Samsung Galaxy S23+ mit Android 17, mit AirPods 5 mit kabellosem Ladecase (Version 0.8.1). Version 0.8.2 wurde noch nicht auf einem Telefon getestet.</td></tr>
     </tbody>
   </table>
-  <p><strong>Hast du Version 0.7.0?</strong> Dann installiere 0.8.1. Sie behebt auch einen Fehler, durch den Podbalk deine AirPods auf dein Telefon zurückholen konnte, wenn du sie mit einem anderen Gerät verbunden hast.</p>
+  <p><strong>Hast du Version 0.7.0?</strong> Dann installiere 0.8.2. Sie behebt auch einen Fehler, durch den Podbalk deine AirPods auf dein Telefon zurückholen konnte, wenn du sie mit einem anderen Gerät verbunden hast.</p>
   <p>Auf deinem Telefon heißt diese App <strong>Podbalk volledig</strong>. „Volledig“ ist Niederländisch für „vollständig“. Sie zeigt den Akkustand auf 1 % genau und steuert die Klangmodi und die Gesprächserkennung. Hier siehst du <a href="{{ '/de/features/' | relative_url }}#android">alle Funktionen</a>. Die App, die gerade über Google Play <a href="#testers">getestet</a> wird, hat bei gleicher Versionsnummer dieselben Funktionen. Eine neue Version kann bei Google Play später erscheinen als hier. Nutze nicht beide nebeneinander: Zwei Apps, die sich gleichzeitig mit denselben AirPods verbinden, machen Probleme.</p>
   <p>Die App richtet sich nach der Sprache deines Telefons. Unterstützt die App diese Sprache nicht, erscheint sie auf Englisch. Ab Android 13 kannst du in den Android-Einstellungen auch eine eigene Sprache für die App wählen.</p>
 

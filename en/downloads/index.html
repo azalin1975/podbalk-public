@@ -26,12 +26,12 @@ permalink: /en/downloads/
 
   <h2 id="ubuntu">Podbalk for Ubuntu</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.deb.url }}">Download the .deb package</a></p>
-  <p class="notice"><strong>New in this version: a notification when a battery is almost empty.</strong> It has not been tested with real AirPods yet. Let the developer know whether it works for you, through <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> or by <a href="mailto:alexvanniel@gmail.com">email</a>.</p>
+  <p class="notice"><strong>New in 1.5.1: one limit for both AirPods and one for the case, for the low battery notification.</strong> This version is installed on the developer’s laptop, but the notification has not been tested with real AirPods yet. Let the developer know whether the notification works for you, through <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> or by <a href="mailto:alexvanniel@gmail.com">email</a>.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.deb.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.deb.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>30.0 kB (30,006 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>30.5 kB (30,452 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.deb.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Ubuntu 25.04 or later, with GNOME 48, 49 or 50. The widget does not support newer versions of GNOME yet.</td></tr>
@@ -62,16 +62,16 @@ permalink: /en/downloads/
   <p>Podbalk shows the battery level of your AirPods in steps of 10%, or <a href="#sleutel">to the nearest 1% with a key</a> from Podbalk on Ubuntu or Android. There is an icon next to the clock and a window. Your music can pause when you take an AirPod out. See <a href="{{ '/en/features/' | relative_url }}#windows">all features</a>.</p>
   <p class="notice"><strong>Without a driver, this version does less than the ones for Ubuntu and Android.</strong> Choosing sound modes and conversation detection only work with an <a href="#driver">experimental driver</a>. You have to turn off Windows security features for it. For most people, we recommend Podbalk without the driver.</p>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.windows.url }}">Download for Windows 11</a></p>
-  <p class="notice"><strong>New in this version: a notification when a battery is almost empty.</strong> It has not been tested with real AirPods yet. Let the developer know whether it works for you, through <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> or by <a href="mailto:alexvanniel@gmail.com">email</a>. Without a key or the driver, the notification only appears when the sound of Windows goes to your AirPods.</p>
+  <p class="notice"><strong>New in 1.4.1: one limit for both AirPods and one for the case, for the low battery notification.</strong> This version has been tested on a Windows machine at GitHub, not with real AirPods. Let the developer know whether the notification works for you, through <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> or by <a href="mailto:alexvanniel@gmail.com">email</a>. Without a key or the driver, the notification only appears when the sound of Windows goes to your AirPods.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.windows.version }}</td></tr>
       <tr><th scope="row">File</th><td><code>{{ site.data.windows.file }}</code></td></tr>
-      <tr><th scope="row">Size</th><td>76.2 MB (76,211,992 bytes)</td></tr>
+      <tr><th scope="row">Size</th><td>76.2 MB (76,212,236 bytes)</td></tr>
       <tr><th scope="row">SHA-256</th><td><code>{{ site.data.windows.sha256 }}</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Windows 11 (64-bit, x64), on a PC with Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Tested on</th><td>Windows 11 on a virtual machine, using AirPods 5 with a wireless charging case</td></tr>
+      <tr><th scope="row">Tested on</th><td>Windows 11 on a virtual machine, using AirPods 5 with a wireless charging case (an earlier version). Version 1.4.1 has been tested on a Windows machine at GitHub, not with real AirPods.</td></tr>
     </tbody>
   </table>
   <p>Podbalk follows the language of Windows. If Podbalk does not support that language, it is in English.</p>
@@ -95,7 +95,7 @@ permalink: /en/downloads/
   <p>First save the key. Choose one of these two ways:</p>
   <ul>
     <li><strong>On Ubuntu.</strong> Install <a href="#ubuntu">Podbalk 1.4.0 or later</a> and connect your AirPods. Open <strong>Podbalk</strong> and, under <strong>Advanced settings</strong>, choose <strong>Save key for Windows</strong>.</li>
-    <li><strong>On Android.</strong> Install <a href="#android">Podbalk volledig 0.6.0 or later</a> and connect your AirPods to your phone. Below <strong>Conversation detection</strong>, tap <strong>Save key for Windows</strong> and then <strong>Save</strong>. Choose a folder on your phone itself, not a cloud folder. The button is only there when the app is directly connected to your AirPods. That does not work on every device.</li>
+    <li><strong>On Android.</strong> Install <a href="#android">Podbalk volledig 0.6.0 or later</a> and connect your AirPods to your phone. At the very bottom, below the information about your AirPods, tap <strong>Save key for Windows</strong> and then <strong>Save</strong>. In versions 0.6.0 to 0.8.1, that button is below <strong>Conversation detection</strong>. Choose a folder on your phone itself, not a cloud folder. The button is only there when the app is directly connected to your AirPods. That does not work on every device.</li>
   </ul>
   <p>Then continue like this:</p>
   <ol>
@@ -107,7 +107,7 @@ permalink: /en/downloads/
   <p>Both ways, with Ubuntu and with Android 0.6.0, have been tested with AirPods 5 with a wireless charging case. On those, the key stayed the same after pairing them again. Other models and a factory reset have not been tested.</p>
 
   <h3 id="driver">Sound modes on Windows (experimental)</h3>
-  <p>Podbalk 1.4.0 also contains an experimental driver for sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#windows-driver">what the driver makes possible</a>. You decide whether to install it. Without the driver, Podbalk keeps working as usual, and for most people that is the best choice.</p>
+  <p>Podbalk 1.4.1 also contains an experimental driver for sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#windows-driver">what the driver makes possible</a>. You decide whether to install it. Without the driver, Podbalk keeps working as usual, and for most people that is the best choice.</p>
   <p class="notice"><strong>With this driver, your PC is less protected against malicious software.</strong> Do not do this on a work PC or one with sensitive data. A fault in a driver can crash Windows.</p>
   <h4>What you should know first</h4>
   <ul>
@@ -128,7 +128,7 @@ permalink: /en/downloads/
     <li>Open Podbalk and click <strong>Sound modes on Windows (experimental)</strong> at the bottom of the window. Then click <strong>Install driver</strong>.</li>
     <li>Connect your AirPods to your PC.</li>
   </ol>
-  <p id="driver-opnieuw"><strong>Already have the driver from 1.3.0 or 1.3.1?</strong> Install it once more in Podbalk 1.4.0, using <strong>Sound modes on Windows (experimental)</strong>. You also need to do this with a later version of Podbalk.</p>
+  <p id="driver-opnieuw"><strong>Already have the driver from 1.3.0, 1.3.1 or 1.4.0?</strong> Install it once more in Podbalk 1.4.1, using <strong>Sound modes on Windows (experimental)</strong>. You also need to do this with a later version of Podbalk.</p>
   <h4>Removing it and turning security back on</h4>
   <ol>
     <li>In Podbalk, click <strong>Sound modes on Windows (experimental)</strong> and then <strong>Remove driver</strong>. This removes the driver and the test certificate. Podbalk itself stays in Program Files and keeps working without the driver.</li>
@@ -154,9 +154,9 @@ permalink: /en/downloads/
   <p>The <a href="{{ '/en/privacy/' | relative_url }}#windows">privacy policy</a> explains what Podbalk keeps on your PC.</p>
 
   <h2 id="testers">Become an Android tester</h2>
-  <p><strong>Podbalk 0.8.1 is now being tested through Google Play.</strong> As a tester, you get this version there. Other people cannot find the app there yet. At least 12 testers first have to take part for 14 days in a row. Only then can the developer ask Google to make the app available to everyone.</p>
+  <p><strong>Podbalk 0.8.2 is now being tested through Google Play.</strong> As a tester, you get this version there. Other people cannot find the app there yet. At least 12 testers first have to take part for 14 days in a row. Only then can the developer ask Google to make the app available to everyone.</p>
   <p class="my-4"><a class="btn btn-primary" href="mailto:alexvanniel@gmail.com?subject=Tester%20for%20Podbalk%20on%20Android">Sign up by email</a></p>
-  <p class="notice"><strong>New in 0.8.1: clear drop-down lists for the limits of the battery notification.</strong> Otherwise, the app is the same as 0.8.0. Let the developer know whether everything works for you, through <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> or by <a href="mailto:alexvanniel@gmail.com">email</a>.</p>
+  <p class="notice"><strong>New in 0.8.2: one limit for both AirPods and one for the case, for the low battery notification.</strong> The button for the Windows key is now at the very bottom. This version has not been tested on a phone yet. Let the developer know whether everything works for you, through <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> or by <a href="mailto:alexvanniel@gmail.com">email</a>.</p>
 
   <h3>What you need</h3>
   <ul>
@@ -164,7 +164,7 @@ permalink: /en/downloads/
     <li>AirPods</li>
     <li>A Google account</li>
   </ul>
-  <p>Taking part is free. The app is called Podbalk (<code>nl.podbalk</code>) and has the same features as Podbalk volledig 0.8.1.</p>
+  <p>Taking part is free. The app is called Podbalk (<code>nl.podbalk</code>) and has the same features as Podbalk volledig 0.8.2.</p>
 
   <h3>How to take part</h3>
   <ol>
@@ -184,7 +184,7 @@ permalink: /en/downloads/
 
   <h2 id="android">Podbalk volledig for Android</h2>
   <p class="my-4"><a class="btn btn-primary" href="{{ site.data.apk.url }}">Download the APK</a></p>
-  <p class="notice"><strong>New in 0.8.1: clear drop-down lists for the limits of the battery notification.</strong> Otherwise, the app is the same as 0.8.0. Let the developer know whether everything works for you, through <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> or by <a href="mailto:alexvanniel@gmail.com">email</a>.</p>
+  <p class="notice"><strong>New in 0.8.2: one limit for both AirPods and one for the case, for the low battery notification.</strong> The button for the Windows key is now at the very bottom. This version has not been tested on a phone yet. Let the developer know whether everything works for you, through <a href="https://github.com/azalin1975/podbalk-public/issues">GitHub</a> or by <a href="mailto:alexvanniel@gmail.com">email</a>.</p>
   <table>
     <tbody>
       <tr><th scope="row">Version</th><td>{{ site.data.apk.version }}</td></tr>
@@ -194,10 +194,10 @@ permalink: /en/downloads/
       <tr><th scope="row">App ID</th><td><code>nl.podbalk.volledig</code></td></tr>
       <tr><th scope="row">Languages</th><td>Dutch, English, German, French and Spanish</td></tr>
       <tr><th scope="row">Requires</th><td>Android 12 or later, with Bluetooth Low Energy</td></tr>
-      <tr><th scope="row">Tested on</th><td>Only on a Samsung Galaxy S23+ with Android 17, using AirPods 5 with a wireless charging case (version 0.8.1)</td></tr>
+      <tr><th scope="row">Tested on</th><td>Only on a Samsung Galaxy S23+ with Android 17, using AirPods 5 with a wireless charging case (version 0.8.1). Version 0.8.2 has not been tested on a phone yet.</td></tr>
     </tbody>
   </table>
-  <p><strong>Do you have version 0.7.0?</strong> Then install 0.8.1. It also fixes an error that could make Podbalk pull your AirPods back to your phone when you connected them to another device.</p>
+  <p><strong>Do you have version 0.7.0?</strong> Then install 0.8.2. It also fixes an error that could make Podbalk pull your AirPods back to your phone when you connected them to another device.</p>
   <p>On your phone this app is called <strong>Podbalk volledig</strong>. ‘Volledig’ is Dutch for ‘full’. It shows the battery level to the nearest 1% and controls the sound modes and conversation detection. See <a href="{{ '/en/features/' | relative_url }}#android">all features</a>. The app now being <a href="#testers">tested</a> through Google Play has the same features at the same version number. A new version may appear on Google Play later than here. Do not use them side by side: two apps connecting to the same AirPods at once cause problems.</p>
   <p>The app follows your phone’s language. If the app does not support that language, it is in English. From Android 13, you can also choose a separate language for the app in Android’s settings.</p>
 

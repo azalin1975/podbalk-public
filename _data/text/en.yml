@@ -57,7 +57,7 @@ home:
   available: Availability
   android_status: Available as an APK. The Google Play version is now being tested.
   android_needs: For Android 12 or later, on a device with Bluetooth Low Energy.
-  ubuntu_status: Version 1.5.0 is available.
+  ubuntu_status: Version 1.5.1 is available.
   ubuntu_needs: Podbalk is made for Ubuntu 25.04 or later, with GNOME 48, 49 or 50.
   ubuntu_link: Go to the download
   faq: Good to know
@@ -81,6 +81,6 @@ home:
   ex4: The window on Windows 11
   ex4_a: You see the battery level in steps of 10%, or to the nearest 1% with a key from Podbalk on Ubuntu or Android. You also see whether an AirPod is in your ear, what your AirPods are doing and when the case was measured. Next to the clock is an icon with two bars, for left and right.
   ex4_b: Your music pauses when you take an AirPod out. You can turn that off. Sound modes and conversation detection only work with an experimental driver. You have to turn off Windows security features for it, so first read the risks on the downloads page.
-  windows_status: Version 1.4.0 is available.
+  windows_status: Version 1.4.1 is available.
   windows_needs: For Windows 11 (64-bit, x64) on a PC with Bluetooth Low Energy. Shows the battery level and can pause your music. Sound modes only work with an experimental driver, for which you have to turn off Windows security features.
   windows_link: Go to the Windows version

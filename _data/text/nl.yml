@@ -68,7 +68,7 @@ home:
   support_text: Podbalk begon als hulpmiddel voor eigen gebruik. Heb je er iets aan, dan kun je een bijdrage geven via Ko-fi. Dat is vrijwillig en je krijgt er geen extra functies voor.
   download: Downloaden
   features: Bekijk de functies
-  ubuntu_status: Versie 1.5.0 is beschikbaar.
+  ubuntu_status: Versie 1.5.1 is beschikbaar.
   ubuntu_link: Naar de download
   a4: Nee. De Android-apps vragen geen internetrecht. De versies voor Ubuntu en Windows maken zelf geen internetverbinding.
   a4_link: Lees de privacyverklaring.
@@ -81,6 +81,6 @@ home:
   ex4: Het venster op Windows 11
   ex4_a: Je ziet de batterij per 10%, of per 1% met een sleutel uit Podbalk op Ubuntu of Android. Ook zie je of een oortje in je oor zit, wat je AirPods doen en wanneer het doosje is gemeten. Bij de klok staat een pictogram met twee staafjes, voor links en rechts.
   ex4_b: Je muziek pauzeert als je een oortje uitdoet. Dat kun je uitzetten. Geluidsmodi en gespreksdetectie werken alleen met een experimentele driver. Daarvoor moet je beveiliging van Windows uitzetten. Lees daarom eerst de risico's op de downloadpagina.
-  windows_status: Versie 1.4.0 is beschikbaar.
+  windows_status: Versie 1.4.1 is beschikbaar.
   windows_needs: Voor Windows 11 (64-bits, x64) op een pc met Bluetooth Low Energy. Toont de batterij en kan je muziek pauzeren. Geluidsmodi werken alleen met een experimentele driver, waarvoor je beveiliging van Windows moet uitzetten.
   windows_link: Naar de Windows-versie

@@ -1,5 +1,5 @@
 # De Windows-app op de downloadpagina's. Werk alles hier tegelijk bij met een nieuwe release.
-version: "1.4.0"
-file: podbalk-windows-1.4.0-b4d955c.exe
-url: https://github.com/azalin1975/podbalk-public/releases/download/windows-v1.4.0/podbalk-windows-1.4.0-b4d955c.exe
-sha256: ef47ded26715063e41e2bdd24dd2072a08fca9a47af9b323f21607b04bf349c7
+version: "1.4.1"
+file: podbalk-windows-1.4.1-4935d49.exe
+url: https://github.com/azalin1975/podbalk-public/releases/download/windows-v1.4.1/podbalk-windows-1.4.1-4935d49.exe
+sha256: 7a6956fc3937d5ee089dc01e23c3d9e4dfeeb81f09f56db8bafebd031e0da163
