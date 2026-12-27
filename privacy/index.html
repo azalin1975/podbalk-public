@@ -9,13 +9,13 @@ permalink: /privacy/
 <article class="container reading">
   <h1>Privacyverklaring</h1>
   {% include gewijzigd.html %}
-  <p>Laatste verandering voor je gegevens: op Windows laat de <a href="#driver">experimentele driver</a> vanaf versie 1.3.1 alleen nog Podbalk zelf toe en geen andere programma's.</p>
+  <p>Laatste verandering voor je gegevens: Podbalk op Ubuntu (vanaf 1.5.0) en Windows (vanaf 1.4.0) bewaart ook je keuzes voor de melding bij een bijna lege batterij, alleen op je eigen computer.</p>
 
   <div class="summary">
     <p><strong>In het kort</strong></p>
     <ul>
       <li>Podbalk stuurt geen gegevens naar de maker of naar anderen.</li>
-      <li>Podbalk bewaart de laatste stand van je AirPods en de geleerde batterijduur op je eigen apparaat. Op Android komt daar vanaf versie 0.7.0 één instelling bij. Op Ubuntu komen daar één instelling en het Bluetooth-adres van je AirPods bij. Op Windows bewaart Podbalk de laatste stand, je instellingen en, als je die instelt, de sleutel van je AirPods.</li>
+      <li>Podbalk bewaart de laatste stand van je AirPods en de geleerde batterijduur op je eigen apparaat. Op Android komt daar vanaf versie 0.7.0 één instelling bij. Op Ubuntu komen daar je instellingen en het Bluetooth-adres van je AirPods bij. Op Windows bewaart Podbalk de laatste stand, je instellingen en, als je die instelt, de sleutel van je AirPods.</li>
       <li>Je hebt geen account nodig. Er is geen reclame en de app bevat geen analytics.</li>
       <li>De Android-apps gebruiken je locatie niet.</li>
       <li>Deze website telt paginaweergaven zonder cookies.</li>
@@ -123,7 +123,7 @@ permalink: /privacy/
   <table>
     <thead><tr><th scope="col">Bestand in je thuismap</th><th scope="col">Inhoud</th><th scope="col">Hoe lang</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><code>~/.config/podbalk/settings.json</code></th><td data-label="Inhoud">Of pauzeren bij uitdoen aan staat</td><td data-label="Hoe lang">Tot jij het bestand wist</td></tr>
+      <tr><th scope="row"><code>~/.config/podbalk/settings.json</code></th><td data-label="Inhoud">Of pauzeren bij uitdoen aan staat. Vanaf versie 1.5.0 ook of de melding bij een bijna lege batterij aan staat, en de grens voor links, rechts en het doosje.</td><td data-label="Hoe lang">Tot jij het bestand wist</td></tr>
       <tr><th scope="row"><code>~/.local/state/podbalk/state.json</code></th><td data-label="Inhoud">De geleerde batterijduur per geluidsmodus. Per Bluetooth-adres van je AirPods de laatste stand van het doosje met het tijdstip.</td><td data-label="Hoe lang">Een nieuwe meting vervangt de vorige. Het bestand blijft staan tot jij het wist.</td></tr>
     </tbody>
   </table>
@@ -155,7 +155,7 @@ permalink: /privacy/
   <ul>
     <li><strong>Bluetooth-signalen.</strong> Podbalk ontvangt signalen van Apple-apparaten in de buurt en gebruikt alleen die van AirPods. De rest wordt meteen genegeerd en niet bewaard. Met het venster open luistert Podbalk doorlopend, op de achtergrond ongeveer 8 seconden per halve minuut. Staat <strong>Pauzeren bij uitdoen</strong> aan, dan luistert Podbalk ook doorlopend zolang er muziek op je AirPods speelt of Podbalk wacht om die te hervatten.</li>
     <li><strong>Gekoppelde modellen.</strong> Podbalk leest in het Windows-register welke modelnummers van Apple aan je pc zijn gekoppeld. Zo negeert het AirPods van een ander model. Deze modelnummers blijven alleen in het werkgeheugen.</li>
-    <li><strong>Gekoppelde AirPods.</strong> Voor <strong>Pauzeren bij uitdoen</strong> leest Podbalk in het register ook het apparaatnummer (ContainerID) van je gekoppelde AirPods. Zo ziet het of je AirPods de geluidsuitgang van Windows zijn. Het nummer blijft alleen in het werkgeheugen. De registersleutels waar dit nummer in staat, hebben het Bluetooth-adres in hun naam. Podbalk gebruikt en bewaart het adres uit die namen niet.</li>
+    <li><strong>Gekoppelde AirPods.</strong> Voor <strong>Pauzeren bij uitdoen</strong> en de melding bij een bijna lege batterij leest Podbalk in het register ook het apparaatnummer (ContainerID) van je gekoppelde AirPods. Zo ziet het of je AirPods de geluidsuitgang van Windows zijn. Het nummer blijft alleen in het werkgeheugen. De registersleutels waar dit nummer in staat, hebben het Bluetooth-adres in hun naam. Podbalk gebruikt en bewaart het adres uit die namen niet.</li>
     <li><strong>Sleutel van je AirPods.</strong> Kies je een <a href="#sleutel">sleutelbestand</a>, dan leest Podbalk de twee sleutels daarin. Podbalk vergelijkt daarmee het Bluetooth-adres in ontvangen signalen van AirPods en ontsleutelt de batterij van je eigen AirPods. Dat adres blijft alleen in het werkgeheugen en wordt niet bewaard.</li>
     <li><strong>Licht of donker.</strong> Podbalk leest of Windows de lichte of donkere modus gebruikt, voor de kleuren van het pictogram en het venster.</li>
   </ul>
@@ -186,7 +186,10 @@ permalink: /privacy/
       <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\state.json</code></th><td data-label="Inhoud">De laatste stand: modelcode, batterij van links, rechts en doosje, of ze opladen, of de oortjes in zijn, of de batterij per 1% of per 10% is gemeten, signaalsterkte, wat de AirPods doen (bijvoorbeeld geluid afspelen of een gesprek), of het deksel van het doosje open is, het tijdstip van de laatste stand en van de doosjesmeting, en alleen met de experimentele driver de geleerde batterijduur per geluidsmodus</td><td data-label="Hoe lang">Een nieuwe stand vervangt de vorige. Het bestand blijft staan tot jij het wist.</td></tr>
       <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\sleutel.dat</code>, alleen als je een sleutelbestand kiest of de sleutel ophaalt</th><td data-label="Inhoud">De twee sleutels van je AirPods, versleuteld voor jouw Windows-gebruiker (DPAPI)</td><td data-label="Hoe lang">Tot je in het venster bij <strong>Batterij per 1%</strong> op <strong>Verwijderen</strong> klikt of de map wist</td></tr>
       <tr><th scope="row">Register van je gebruikersaccount, alleen als <strong>Starten met Windows</strong> aan staat</th><td data-label="Inhoud">De plek van het programma op je pc. Daar kan je gebruikersnaam in staan.</td><td data-label="Hoe lang">Tot je <strong>Starten met Windows</strong> uitzet</td></tr>
-      <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Podbalk</code> in het register, pas als je <strong>Pauzeren bij uitdoen</strong> wijzigt</th><td data-label="Inhoud">Of <strong>Pauzeren bij uitdoen</strong> aan staat (<code>EarPause</code>)</td><td data-label="Hoe lang">Tot jij de sleutel verwijdert</td></tr>
+      <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Podbalk</code> in het register, pas als je <strong>Pauzeren bij uitdoen</strong> of de melding bij een bijna lege batterij wijzigt</th><td data-label="Inhoud">Of <strong>Pauzeren bij uitdoen</strong> aan staat (<code>EarPause</code>). Vanaf versie 1.4.0 ook of de melding aan staat, en de grens voor links, rechts en het doosje (<code>LowAlert</code>, <code>Low_left</code>, <code>Low_right</code>, <code>Low_case</code>).</td><td data-label="Hoe lang">Tot jij de sleutel verwijdert</td></tr>
+      <tr><th scope="row"><code>HKEY_CURRENT_USER\Software\Classes\AppUserModelId\Podbalk</code> in het register, vanaf versie 1.4.0 en pas na de eerste melding</th><td data-label="Inhoud">De naam Podbalk en de plek van het pictogram, zodat Windows die bij de melding toont. In die plek kan je gebruikersnaam staan.</td><td data-label="Hoe lang">Tot jij de sleutel verwijdert</td></tr>
+      <tr><th scope="row"><code>%LOCALAPPDATA%\Podbalk\podbalk.png</code>, vanaf versie 1.4.0 en pas na de eerste melding</th><td data-label="Inhoud">Het pictogram van Podbalk</td><td data-label="Hoe lang">Tot jij de map wist</td></tr>
+      <tr><th scope="row">Berichtencentrum van Windows, vanaf versie 1.4.0</th><td data-label="Inhoud">De laatste melding, met de batterijstand</td><td data-label="Hoe lang">Hoogstens een uur</td></tr>
       <tr><th scope="row"><code>%TEMP%\.net</code></th><td data-label="Inhoud">Onderdelen van het programma zelf, die bij het starten worden uitgepakt. Er staan geen gegevens over jou of je AirPods in.</td><td data-label="Hoe lang">Tot jij of Windows ze opruimt</td></tr>
     </tbody>
   </table>
@@ -200,10 +203,10 @@ permalink: /privacy/
   <p>Windows kan een gedownload programma laten controleren door Microsoft. Microsoft verwerkt daarbij gegevens volgens de <a href="https://privacy.microsoft.com/nl-nl/privacystatement">privacyverklaring van Microsoft</a>.</p>
 
   <h3>Wissen</h3>
-  <p>Heb je de <a href="#driver">experimentele driver</a> geïnstalleerd, verwijder die dan eerst in de app. Zet daarna <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Staat er een map <code>C:\Program Files\Podbalk</code>, verwijder die dan ook. Windows vraagt daarvoor beheerdersrechten. Met de eerste map is ook de sleutel van je AirPods weg. Heb je het opgeslagen sleutelbestand nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
+  <p>Heb je de <a href="#driver">experimentele driver</a> geïnstalleerd, verwijder die dan eerst in de app. Zet daarna <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Staat er een map <code>C:\Program Files\Podbalk</code>, verwijder die dan ook. Windows vraagt daarvoor beheerdersrechten. Met de eerste map is ook de sleutel van je AirPods weg. Heb je het opgeslagen sleutelbestand nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> of de melding bij een bijna lege batterij ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. Heb je ooit een melding over een bijna lege batterij gehad, verwijder dan ook de sleutel <code>HKEY_CURRENT_USER\Software\Classes\AppUserModelId\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
 
   <h2 id="koppelingen">Koppelingen in de apps</h2>
-  <p>Vanaf Android 0.5.0 en Ubuntu 1.3.0, en in elke versie voor Windows, heeft Podbalk een scherm Over Podbalk. Daarin staan koppelingen naar deze website, deze privacyverklaring en de meldingenpagina op GitHub. Op Ubuntu en Windows staat er ook een koppeling naar LibrePods.</p>
+  <p>Vanaf Android 0.5.0 en Ubuntu 1.3.0, en in elke versie voor Windows, heeft Podbalk een scherm Over Podbalk. Daarin staan koppelingen naar deze website, deze privacyverklaring en de meldingenpagina op GitHub. Op Ubuntu en Windows staat er ook een koppeling naar LibrePods, en vanaf Ubuntu 1.5.0 en Windows 1.4.0 ook naar de broncode op GitHub.</p>
   <p>Ze openen in je browser, en pas als jij erop tikt of klikt. Podbalk stuurt daarbij geen gegevens over jou of je AirPods mee. Wat er daarna gebeurt, lees je onder <a href="#website">Deze website</a> en <a href="#contact">Als je contact opneemt</a>.</p>
 
   <h2 id="website">Deze website</h2>
