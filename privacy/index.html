@@ -9,13 +9,13 @@ permalink: /privacy/
 <article class="container reading">
   <h1>Privacyverklaring</h1>
   {% include gewijzigd.html %}
-  <p>Laatste verandering voor je gegevens: Podbalk op Ubuntu (vanaf 1.5.0) en Windows (vanaf 1.4.0) bewaart ook je keuzes voor de melding bij een bijna lege batterij, alleen op je eigen computer.</p>
+  <p>Laatste verandering voor je gegevens: Podbalk op Android (vanaf 0.8.0), Ubuntu (vanaf 1.5.0) en Windows (vanaf 1.4.0) bewaart ook je keuzes voor de melding bij een bijna lege batterij, alleen op je eigen apparaat.</p>
 
   <div class="summary">
     <p><strong>In het kort</strong></p>
     <ul>
       <li>Podbalk stuurt geen gegevens naar de maker of naar anderen.</li>
-      <li>Podbalk bewaart de laatste stand van je AirPods en de geleerde batterijduur op je eigen apparaat. Op Android komt daar vanaf versie 0.7.0 één instelling bij. Op Ubuntu komen daar je instellingen en het Bluetooth-adres van je AirPods bij. Op Windows bewaart Podbalk de laatste stand, je instellingen en, als je die instelt, de sleutel van je AirPods.</li>
+      <li>Podbalk bewaart de laatste stand van je AirPods en de geleerde batterijduur op je eigen apparaat. Op Android komen daar vanaf versie 0.7.0 je instellingen bij. Op Ubuntu komen daar je instellingen en het Bluetooth-adres van je AirPods bij. Op Windows bewaart Podbalk de laatste stand, je instellingen en, als je die instelt, de sleutel van je AirPods.</li>
       <li>Je hebt geen account nodig. Er is geen reclame en de app bevat geen analytics.</li>
       <li>De Android-apps gebruiken je locatie niet.</li>
       <li>Deze website telt paginaweergaven zonder cookies.</li>
@@ -45,7 +45,7 @@ permalink: /privacy/
   <p>Gewone vragen en fouten kun je ook melden via <a href="https://github.com/azalin1975/podbalk-public/issues">de meldingenpagina op GitHub</a>. Daarvoor heb je een GitHub-account nodig. Meldingen zijn openbaar, dus zet er geen privégegevens in.</p>
 
   <h2 id="android">Android</h2>
-  <p>Dit deel geldt voor beide Android-apps. Ze hebben dezelfde functies, vragen dezelfde rechten en gebruiken dezelfde gegevens. Alleen de plek waar je ze vandaan haalt, verschilt:</p>
+  <p>Dit deel geldt voor beide Android-apps. Bij hetzelfde versienummer hebben ze dezelfde functies, vragen ze dezelfde rechten en gebruiken ze dezelfde gegevens. Alleen de plek waar je ze vandaan haalt, verschilt:</p>
   <table>
     <thead><tr><th scope="col">App</th><th scope="col">App-ID</th><th scope="col">Herkomst</th></tr></thead>
     <tbody>
@@ -68,6 +68,8 @@ permalink: /privacy/
       <tr><th scope="row">Geleerde batterijduur: het aantal uren per volle lading, per geluidsmodus (vanaf versie 0.5.0)</th><td data-label="Waarvoor">De luistertijd beter schatten</td><td data-label="Waar en hoe lang">Op je toestel, tot een nieuwe meting het aantal aanpast of jij de gegevens wist</td></tr>
       <tr><th scope="row">Of je al om het meldingsrecht is gevraagd</th><td data-label="Waarvoor">Niet steeds opnieuw vragen</td><td data-label="Waar en hoe lang">Op je toestel, tot jij de gegevens wist</td></tr>
       <tr><th scope="row">Of Pauzeren bij uitdoen aan staat (vanaf versie 0.7.0)</th><td data-label="Waarvoor">Je keuze onthouden</td><td data-label="Waar en hoe lang">Op je toestel, zodra je de schakelaar wijzigt, tot jij de gegevens wist</td></tr>
+      <tr><th scope="row">Of de melding bij een bijna lege batterij aan staat, en de grens voor links, rechts en het doosje (vanaf versie 0.8.0)</th><td data-label="Waarvoor">Je keuze onthouden</td><td data-label="Waar en hoe lang">Op je toestel, zodra je iets wijzigt, tot jij de gegevens wist</td></tr>
+      <tr><th scope="row">Voor links, rechts en het doosje: of je al een melding over een bijna lege batterij hebt gehad (vanaf versie 0.8.0)</th><td data-label="Waarvoor">Niet twee keer hetzelfde melden</td><td data-label="Waar en hoe lang">Op je toestel, tot de batterij weer voller is of jij de gegevens wist</td></tr>
     </tbody>
   </table>
   <p>Van je AirPods bewaart Podbalk alleen de laatste stand en de geleerde batterijduur en bouwt geen geschiedenis op. De app bewaart geen Bluetooth-adres, serienummer of naam van je AirPods.</p>
@@ -97,7 +99,7 @@ permalink: /privacy/
       <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Waarom">Het signaal van AirPods opvangen. Podbalk heeft bij Android aangegeven dit recht niet te gebruiken om je locatie te bepalen (<code>neverForLocation</code>).</td></tr>
       <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Waarom">Zien of er AirPods met je telefoon verbonden zijn, er rechtstreeks verbinding mee maken, en vragen om Bluetooth aan te zetten als het uit staat.</td></tr>
       <tr><th scope="row"><code>FOREGROUND_SERVICE</code> en <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code></th><td data-label="Waarom">De verbinding met je AirPods op de achtergrond openhouden.</td></tr>
-      <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Waarom">Een melding tonen met de batterij en de geluidsmodi. De app werkt ook als je dit weigert.</td></tr>
+      <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Waarom">Een melding tonen met de batterij en de geluidsmodi, en vanaf versie 0.8.0 ook een melding als een batterij bijna leeg is. De app werkt ook als je dit weigert.</td></tr>
     </tbody>
   </table>
   <p>Android vraagt je om de twee Bluetooth-rechten onder de naam ‘Apparaten in de buurt’. Je kunt de toestemming altijd intrekken in de instellingen van Android. De app kan dan geen nieuwe standen meer ophalen. Podbalk vraagt geen toegang tot je locatie, microfoon, contacten, bestanden of camera.</p>
@@ -206,7 +208,7 @@ permalink: /privacy/
   <p>Heb je de <a href="#driver">experimentele driver</a> geïnstalleerd, verwijder die dan eerst in de app. Zet daarna <strong>Starten met Windows</strong> uit en sluit Podbalk af via het menu van het pictogram. Verwijder daarna het programma en de map <code>%LOCALAPPDATA%\Podbalk</code>. Staat er een map <code>C:\Program Files\Podbalk</code>, verwijder die dan ook. Windows vraagt daarvoor beheerdersrechten. Met de eerste map is ook de sleutel van je AirPods weg. Heb je het opgeslagen sleutelbestand nog, verwijder dat dan ook. Heb je <strong>Pauzeren bij uitdoen</strong> of de melding bij een bijna lege batterij ooit gewijzigd, verwijder dan met de Register-editor ook de sleutel <code>HKEY_CURRENT_USER\Software\Podbalk</code>. Heb je ooit een melding over een bijna lege batterij gehad, verwijder dan ook de sleutel <code>HKEY_CURRENT_USER\Software\Classes\AppUserModelId\Podbalk</code>. In <code>%TEMP%\.net</code> kun je ook de map weghalen waarvan de naam met <code>podbalk</code> begint.</p>
 
   <h2 id="koppelingen">Koppelingen in de apps</h2>
-  <p>Vanaf Android 0.5.0 en Ubuntu 1.3.0, en in elke versie voor Windows, heeft Podbalk een scherm Over Podbalk. Daarin staan koppelingen naar deze website, deze privacyverklaring en de meldingenpagina op GitHub. Op Ubuntu en Windows staat er ook een koppeling naar LibrePods, en vanaf Ubuntu 1.5.0 en Windows 1.4.0 ook naar de broncode op GitHub.</p>
+  <p>Vanaf Android 0.5.0 en Ubuntu 1.3.0, en in elke versie voor Windows, heeft Podbalk een scherm Over Podbalk. Daarin staan koppelingen naar deze website, deze privacyverklaring en de meldingenpagina op GitHub. Op Ubuntu en Windows staat er ook een koppeling naar LibrePods, en vanaf Ubuntu 1.5.0 en Windows 1.4.0 ook naar de broncode op GitHub. Op Android staat de koppeling naar de broncode er vanaf versie 0.8.0.</p>
   <p>Ze openen in je browser, en pas als jij erop tikt of klikt. Podbalk stuurt daarbij geen gegevens over jou of je AirPods mee. Wat er daarna gebeurt, lees je onder <a href="#website">Deze website</a> en <a href="#contact">Als je contact opneemt</a>.</p>
 
   <h2 id="website">Deze website</h2>

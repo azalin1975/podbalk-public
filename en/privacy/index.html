@@ -9,12 +9,12 @@ permalink: /en/privacy/
 <article class="container reading">
   <h1>Privacy policy</h1>
   {% include gewijzigd.html %}
-  <p>Latest change for your data: Podbalk on Ubuntu (from 1.5.0) and Windows (from 1.4.0) also stores your choices for the low battery notification, only on your own computer.</p>
+  <p>Latest change for your data: Podbalk on Android (from 0.8.0), Ubuntu (from 1.5.0) and Windows (from 1.4.0) also stores your choices for the low battery notification, only on your own device.</p>
   <div class="summary">
   <p><strong>In short</strong></p>
   <ul>
     <li>Podbalk does not send any data to the developer or to anyone else.</li>
-    <li>Podbalk keeps the latest reading from your AirPods and the learned battery life on your own device. On Android it also keeps one setting from version 0.7.0. On Ubuntu it also keeps your settings and the Bluetooth address of your AirPods. On Windows, Podbalk keeps the latest reading, your settings and, if you set it, the key of your AirPods.</li>
+    <li>Podbalk keeps the latest reading from your AirPods and the learned battery life on your own device. On Android it also keeps your settings from version 0.7.0. On Ubuntu it also keeps your settings and the Bluetooth address of your AirPods. On Windows, Podbalk keeps the latest reading, your settings and, if you set it, the key of your AirPods.</li>
     <li>You do not need an account. There are no ads and the app contains no analytics.</li>
     <li>The Android apps do not use your location.</li>
     <li>This website counts page views without cookies.</li>
@@ -43,7 +43,7 @@ permalink: /en/privacy/
   <p>You can also report general questions and bugs on <a href="https://github.com/azalin1975/podbalk-public/issues">the GitHub issues page</a>. You need a GitHub account for that. Issues are public, so do not include private information.</p>
 
   <h2 id="android">Android</h2>
-  <p>This section applies to both Android apps. They have the same features, ask for the same permissions and use the same data. The only difference is where you get them:</p>
+  <p>This section applies to both Android apps. At the same version number, they have the same features, ask for the same permissions and use the same data. The only difference is where you get them:</p>
   <table>
     <thead><tr><th scope="col">App</th><th scope="col">App ID</th><th scope="col">Source</th></tr></thead>
     <tbody>
@@ -66,6 +66,8 @@ permalink: /en/privacy/
       <tr><th scope="row">Learned battery life: the number of hours per full charge, for each sound mode (from version 0.5.0)</th><td data-label="Purpose">Estimating the listening time better</td><td data-label="Where and how long">On your device, until a new measurement adjusts the number or you delete the data</td></tr>
       <tr><th scope="row">Whether you have already been asked for the notification permission</th><td data-label="Purpose">Not asking again and again</td><td data-label="Where and how long">On your device, until you delete the data</td></tr>
       <tr><th scope="row">Whether Pause when taken out is on (from version 0.7.0)</th><td data-label="Purpose">Remembering your choice</td><td data-label="Where and how long">On your device, once you change the switch, until you delete the data</td></tr>
+      <tr><th scope="row">Whether the low battery notification is on, and the limit for left, right and the case (from version 0.8.0)</th><td data-label="Purpose">Remembering your choice</td><td data-label="Where and how long">On your device, once you change something, until you delete the data</td></tr>
+      <tr><th scope="row">For left, right and the case: whether you have already had a low battery notification (from version 0.8.0)</th><td data-label="Purpose">Not notifying you twice</td><td data-label="Where and how long">On your device, until the battery is fuller again or you delete the data</td></tr>
     </tbody>
   </table>
   <p>Of your AirPods, Podbalk only keeps the latest reading and the learned battery life and does not build up a history. The app does not store the Bluetooth address, serial number or name of your AirPods.</p>
@@ -95,7 +97,7 @@ permalink: /en/privacy/
       <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Why">To pick up the signal from AirPods. Podbalk has declared to Android that it does not use this permission to determine your location (<code>neverForLocation</code>).</td></tr>
       <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Why">To see whether AirPods are connected to your phone, to connect to them directly, and to ask you to turn on Bluetooth when it is off.</td></tr>
       <tr><th scope="row"><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code></th><td data-label="Why">To keep the connection to your AirPods open in the background.</td></tr>
-      <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Why">To show a notification with the battery level and sound modes. The app also works if you refuse this.</td></tr>
+      <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Why">To show a notification with the battery level and sound modes and, from version 0.8.0, a notification when a battery is almost empty. The app also works if you refuse this.</td></tr>
     </tbody>
   </table>
   <p>Android asks for the two Bluetooth permissions under the name ‘Nearby devices’. You can withdraw them at any time in Android’s settings. The app can then no longer get new readings. Podbalk does not ask for access to your location, microphone, contacts, files or camera.</p>
@@ -204,7 +206,7 @@ permalink: /en/privacy/
   <p>If you installed the <a href="#driver">experimental driver</a>, remove it in the app first. Then turn off <strong>Start with Windows</strong> and quit Podbalk from the icon’s menu. Then delete the program and the folder <code>%LOCALAPPDATA%\Podbalk</code>. If there is a folder <code>C:\Program Files\Podbalk</code>, delete that too. Windows asks for administrator rights for this. Deleting the first folder also deletes the key of your AirPods. If you still have the key file you saved, delete that too. If you have ever changed <strong>Pause when taken out</strong> or the low battery notification, also delete the key <code>HKEY_CURRENT_USER\Software\Podbalk</code> with Registry Editor. If you have ever had a low battery notification, also delete the key <code>HKEY_CURRENT_USER\Software\Classes\AppUserModelId\Podbalk</code>. In <code>%TEMP%\.net</code> you can also remove the folder whose name starts with <code>podbalk</code>.</p>
 
   <h2 id="koppelingen">Links in the apps</h2>
-  <p>From Android 0.5.0 and Ubuntu 1.3.0, and in every version for Windows, Podbalk has an About Podbalk screen. It has links to this website, this privacy policy and the issues page on GitHub. On Ubuntu and Windows there is also a link to LibrePods and, from Ubuntu 1.5.0 and Windows 1.4.0, to the source code on GitHub.</p>
+  <p>From Android 0.5.0 and Ubuntu 1.3.0, and in every version for Windows, Podbalk has an About Podbalk screen. It has links to this website, this privacy policy and the issues page on GitHub. On Ubuntu and Windows there is also a link to LibrePods and, from Ubuntu 1.5.0 and Windows 1.4.0, to the source code on GitHub. On Android, the link to the source code is there from version 0.8.0.</p>
   <p>They open in your browser, and only when you tap or click them. Podbalk does not send any data about you or your AirPods along. What happens next is described under <a href="#website">This website</a> and <a href="#contact">When you get in touch</a>.</p>
 
   <h2 id="website">This website</h2>

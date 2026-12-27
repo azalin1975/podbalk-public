@@ -9,12 +9,12 @@ permalink: /es/privacy/
 <article class="container reading">
   <h1>Política de privacidad</h1>
   {% include gewijzigd.html %}
-  <p>Último cambio para tus datos: Podbalk en Ubuntu (desde la 1.5.0) y Windows (desde la 1.4.0) guarda también tus opciones para el aviso de batería baja, solo en tu propio ordenador.</p>
+  <p>Último cambio para tus datos: Podbalk en Android (desde la 0.8.0), Ubuntu (desde la 1.5.0) y Windows (desde la 1.4.0) guarda también tus opciones para el aviso de batería baja, solo en tu propio dispositivo.</p>
   <div class="summary">
   <p><strong>En pocas palabras</strong></p>
   <ul>
     <li>Podbalk no envía datos a su responsable ni a terceros.</li>
-    <li>Podbalk guarda la última lectura de tus AirPods y la duración aprendida de la batería en tu propio dispositivo. En Android guarda además un ajuste desde la versión 0.7.0. En Ubuntu se añaden tus ajustes y la dirección Bluetooth de tus AirPods. En Windows, Podbalk guarda la última lectura, tus ajustes y, si la configuras, la clave de tus AirPods.</li>
+    <li>Podbalk guarda la última lectura de tus AirPods y la duración aprendida de la batería en tu propio dispositivo. En Android guarda además tus ajustes desde la versión 0.7.0. En Ubuntu se añaden tus ajustes y la dirección Bluetooth de tus AirPods. En Windows, Podbalk guarda la última lectura, tus ajustes y, si la configuras, la clave de tus AirPods.</li>
     <li>No necesitas cuenta. No hay publicidad y la aplicación no contiene herramientas de análisis.</li>
     <li>Las aplicaciones para Android no utilizan tu ubicación.</li>
     <li>Este sitio web cuenta las páginas vistas sin cookies.</li>
@@ -43,7 +43,7 @@ permalink: /es/privacy/
   <p>También puedes enviar preguntas generales y errores en <a href="https://github.com/azalin1975/podbalk-public/issues">la página de incidencias de GitHub</a>. Para ello necesitas una cuenta de GitHub. Las incidencias son públicas, así que no incluyas datos privados.</p>
 
   <h2 id="android">Android</h2>
-  <p>Esta sección se aplica a las dos aplicaciones para Android. Tienen las mismas funciones, piden los mismos permisos y utilizan los mismos datos. Solo cambia de dónde se obtienen:</p>
+  <p>Esta sección se aplica a las dos aplicaciones para Android. Con el mismo número de versión, tienen las mismas funciones, piden los mismos permisos y utilizan los mismos datos. Solo cambia de dónde se obtienen:</p>
   <table>
     <thead><tr><th scope="col">Aplicación</th><th scope="col">ID</th><th scope="col">Procedencia</th></tr></thead>
     <tbody>
@@ -66,6 +66,8 @@ permalink: /es/privacy/
       <tr><th scope="row">Duración aprendida de la batería: las horas por carga completa, para cada modo de sonido (desde la versión 0.5.0)</th><td data-label="Finalidad">Estimar mejor el tiempo de escucha</td><td data-label="Dónde y durante cuánto tiempo">En tu dispositivo, hasta que una nueva medición ajuste el valor o borres los datos</td></tr>
       <tr><th scope="row">Si ya se te pidió el permiso de notificaciones</th><td data-label="Finalidad">No volver a pedirlo una y otra vez</td><td data-label="Dónde y durante cuánto tiempo">En tu dispositivo, hasta que borres los datos</td></tr>
       <tr><th scope="row">Si Pausar al quitártelos está activado (desde la versión 0.7.0)</th><td data-label="Finalidad">Recordar tu elección</td><td data-label="Dónde y durante cuánto tiempo">En tu dispositivo, en cuanto cambias el interruptor, hasta que borres los datos</td></tr>
+      <tr><th scope="row">Si está activado el aviso de batería baja y el límite para izquierda, derecha y estuche (desde la versión 0.8.0)</th><td data-label="Finalidad">Recordar tu elección</td><td data-label="Dónde y durante cuánto tiempo">En tu dispositivo, en cuanto cambias algo, hasta que borres los datos</td></tr>
+      <tr><th scope="row">Para izquierda, derecha y estuche: si ya has recibido un aviso de batería baja (desde la versión 0.8.0)</th><td data-label="Finalidad">No avisarte dos veces</td><td data-label="Dónde y durante cuánto tiempo">En tu dispositivo, hasta que la batería vuelva a subir o borres los datos</td></tr>
     </tbody>
   </table>
   <p>De tus AirPods, Podbalk solo guarda la última lectura y la duración aprendida de la batería y no crea ningún historial. La aplicación no guarda la dirección Bluetooth, el número de serie ni el nombre de tus AirPods.</p>
@@ -95,7 +97,7 @@ permalink: /es/privacy/
       <tr><th scope="row"><code>BLUETOOTH_SCAN</code></th><td data-label="Por qué">Captar la señal de los AirPods. Podbalk ha declarado a Android que no utiliza este permiso para determinar tu ubicación (<code>neverForLocation</code>).</td></tr>
       <tr><th scope="row"><code>BLUETOOTH_CONNECT</code></th><td data-label="Por qué">Ver si hay AirPods conectados a tu teléfono, conectarse directamente a ellos y pedirte que actives el Bluetooth si está desactivado.</td></tr>
       <tr><th scope="row"><code>FOREGROUND_SERVICE</code> y <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code></th><td data-label="Por qué">Mantener abierta en segundo plano la conexión con tus AirPods.</td></tr>
-      <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Por qué">Mostrar una notificación con la batería y los modos de sonido. La aplicación también funciona si lo rechazas.</td></tr>
+      <tr><th scope="row"><code>POST_NOTIFICATIONS</code></th><td data-label="Por qué">Mostrar una notificación con la batería y los modos de sonido y, desde la versión 0.8.0, un aviso cuando una batería está casi vacía. La aplicación también funciona si lo rechazas.</td></tr>
     </tbody>
   </table>
   <p>Android te pide los dos permisos de Bluetooth con el nombre «Dispositivos cercanos». Puedes retirarlos en cualquier momento en los ajustes de Android. En ese caso, la aplicación ya no podrá obtener nuevas lecturas. Podbalk no pide acceso a tu ubicación, micrófono, contactos, archivos ni cámara.</p>
@@ -204,7 +206,7 @@ permalink: /es/privacy/
   <p>Si has instalado el <a href="#driver">controlador experimental</a>, elimínalo primero en la aplicación. Después, desactiva <strong>Iniciar con Windows</strong> y cierra Podbalk desde el menú del icono. Después, borra el programa y la carpeta <code>%LOCALAPPDATA%\Podbalk</code>. Si existe una carpeta <code>C:\Program Files\Podbalk</code>, bórrala también. Windows pide para ello permisos de administrador. Al borrar la primera carpeta también se borra la clave de tus AirPods. Si aún tienes el archivo de clave que guardaste, bórralo también. Si alguna vez has cambiado <strong>Pausar al quitártelos</strong> o el aviso de batería baja, borra también la clave <code>HKEY_CURRENT_USER\Software\Podbalk</code> con el Editor del Registro. Si alguna vez has recibido un aviso de batería baja, borra también la clave <code>HKEY_CURRENT_USER\Software\Classes\AppUserModelId\Podbalk</code>. En <code>%TEMP%\.net</code> también puedes eliminar la carpeta cuyo nombre empieza por <code>podbalk</code>.</p>
 
   <h2 id="koppelingen">Enlaces en las aplicaciones</h2>
-  <p>Desde Android 0.5.0 y Ubuntu 1.3.0, y en todas las versiones para Windows, Podbalk tiene una pantalla «Acerca de Podbalk». Contiene enlaces a este sitio web, a esta política de privacidad y a la página de incidencias en GitHub. En Ubuntu y Windows también hay un enlace a LibrePods y, desde Ubuntu 1.5.0 y Windows 1.4.0, al código fuente en GitHub.</p>
+  <p>Desde Android 0.5.0 y Ubuntu 1.3.0, y en todas las versiones para Windows, Podbalk tiene una pantalla «Acerca de Podbalk». Contiene enlaces a este sitio web, a esta política de privacidad y a la página de incidencias en GitHub. En Ubuntu y Windows también hay un enlace a LibrePods y, desde Ubuntu 1.5.0 y Windows 1.4.0, al código fuente en GitHub. En Android, el enlace al código fuente está desde la versión 0.8.0.</p>
   <p>Se abren en tu navegador, y solo cuando los tocas o haces clic en ellos. Podbalk no envía con ellos ningún dato sobre ti ni sobre tus AirPods. Lo que ocurre después se explica en <a href="#website">Este sitio web</a> y <a href="#contact">Si te pones en contacto</a>.</p>
 
   <h2 id="website">Este sitio web</h2>
